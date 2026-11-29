@@ -1,6 +1,6 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-11-29T01:43:32Z",
+ "checked_at": "2026-11-29T02:05:03Z",
  "et_date": "2026-11-28",
  "healthy": false,
  "broken": 1,
@@ -10,7 +10,7 @@
    "key": "day:ncaaf:game_lines_liked",
    "severity": "BROKEN",
    "what": "the ncaaf game lines liked say 2026-11-28 and carry rows on 2026-11-29",
-   "why": "the single-day filter (ledger rule 101) is not reaching this list \u26d4 `card-fb` has now been run 3 times against this exact finding without clearing it, so it is withdrawn: a repair that cannot fix something must not keep the finding out of the escalation list.",
+   "why": "the single-day filter (ledger rule 101) is not reaching this list \u26d4 `card-fb` was withdrawn after 3 failed attempt(s) and stays withdrawn while this finding persists.",
    "repair": null,
    "repair_attempts": 3,
    "repair_withdrawn": "card-fb"
@@ -41,7 +41,7 @@
   "pulled_at": "2026-11-28T20:03:46Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 5.7,
+  "reading_age_hours": 6.0,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-11-28T20:03:46Z",
   "source": "data/2026-11-28/props-pitcher/2003.json.gz",
