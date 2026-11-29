@@ -1,18 +1,19 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-11-29T01:17:01Z",
+ "checked_at": "2026-11-29T01:43:32Z",
  "et_date": "2026-11-28",
  "healthy": false,
  "broken": 1,
- "degraded": 1,
+ "degraded": 2,
  "findings": [
   {
    "key": "day:ncaaf:game_lines_liked",
    "severity": "BROKEN",
    "what": "the ncaaf game lines liked say 2026-11-28 and carry rows on 2026-11-29",
-   "why": "the single-day filter (ledger rule 101) is not reaching this list",
-   "repair": "card-fb",
-   "repair_attempts": 2
+   "why": "the single-day filter (ledger rule 101) is not reaching this list \u26d4 `card-fb` has now been run 3 times against this exact finding without clearing it, so it is withdrawn: a repair that cannot fix something must not keep the finding out of the escalation list.",
+   "repair": null,
+   "repair_attempts": 3,
+   "repair_withdrawn": "card-fb"
   },
   {
    "key": "late:cfb-teams:ncaaf",
@@ -20,12 +21,19 @@
    "what": "ncaaf cfb-teams was built 76 minutes after it was due",
    "why": "due 2026-11-22T14:35Z, built 2026-11-22T15:51Z. GitHub started the run late; there is nothing to repair, and this clears when the next cfb-teams build is on time (within 60 minutes).",
    "repair": null
+  },
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1831s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4196, 2026-11-23T07:26). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "repair": null
   }
  ],
- "repairs": [
-  "card-fb"
+ "repairs": [],
+ "unrepairable": [
+  "day"
  ],
- "unrepairable": [],
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
@@ -33,7 +41,7 @@
   "pulled_at": "2026-11-28T20:03:46Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 5.2,
+  "reading_age_hours": 5.7,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-11-28T20:03:46Z",
   "source": "data/2026-11-28/props-pitcher/2003.json.gz",
@@ -72,6 +80,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 2 hours old"
+  "jobs_measured": 447,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1831s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4196, 2026-11-23T07:26)"
  }
 }
