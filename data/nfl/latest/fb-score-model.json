@@ -2,7 +2,7 @@
  "league": "nfl",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-11-28T15:33:24Z",
+ "built_at": "2026-11-29T01:10:15Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
@@ -139,16 +139,16 @@
    "margin": -2.8,
    "total": 45.9,
    "line": {
-    "spread": -5.75,
+    "spread": -5.5,
     "total": 42.0
    },
    "score_curve": {
-    "spread": 58.9,
+    "spread": 58.2,
     "total": 60.9,
     "moneyline": 41.6
    },
    "calibrated": {
-    "spread": 53.0,
+    "spread": 52.8,
     "total": 53.7,
     "moneyline": 41.6
    },
@@ -157,7 +157,7 @@
     "total": 56.3,
     "moneyline": 32.6
    },
-   "fb_model_ml_curve_spread": 49.5
+   "fb_model_ml_curve_spread": 48.7
   },
   {
    "game_id": "2026_12_NYJ_MIA",
@@ -838,6 +838,40 @@
     "moneyline": 42.8
    },
    "fb_model_ml_curve_spread": 56.4
+  },
+  {
+   "game_id": "2026_13_DAL_SEA",
+   "day": "2026-12-07",
+   "kick": "2026-12-07T20:15",
+   "home": "SEA",
+   "away": "DAL",
+   "neutral": false,
+   "score": {
+    "home": 30.0,
+    "away": 25.0
+   },
+   "margin": 5.1,
+   "total": 55.0,
+   "line": {
+    "spread": 6.25,
+    "total": 51.5
+   },
+   "score_curve": {
+    "spread": 46.4,
+    "total": 59.8,
+    "moneyline": 65.0
+   },
+   "calibrated": {
+    "spread": 48.8,
+    "total": 53.3,
+    "moneyline": 64.3
+   },
+   "fb_model": {
+    "spread": 47.2,
+    "total": 52.4,
+    "moneyline": 65.7
+   },
+   "fb_model_ml_curve_spread": 47.2
   }
  ],
  "backtest": {
