@@ -2,19 +2,19 @@
  "league": "ncaaf",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-11-29T01:02:16Z",
+ "built_at": "2026-11-29T13:09:42Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
   "home_edge_points": 3.34,
   "matchup_points_per_unit": {
-   "pass_yds": -0.0111,
-   "rush_yds": -0.0006,
-   "plays": 0.0389
+   "pass_yds": -0.0107,
+   "rush_yds": -0.0015,
+   "plays": 0.0418
   },
   "sigma": {
-   "margin": 16.41,
-   "total": 16.31
+   "margin": 16.4,
+   "total": 16.28
   },
   "k": {
    "spread": 3.0,
@@ -24,380 +24,6 @@
  },
  "upcoming": [
   {
-   "game_id": "401856765",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T00:00:00.000Z",
-   "home": "Vanderbilt",
-   "away": "Tennessee",
-   "neutral": false,
-   "score": {
-    "home": 19.0,
-    "away": 30.7
-   },
-   "margin": -11.7,
-   "total": 49.7,
-   "line": {
-    "spread": -12.5,
-    "total": 43.5
-   },
-   "score_curve": {
-    "spread": 51.9,
-    "total": 64.8,
-    "moneyline": 23.8
-   },
-   "calibrated": {
-    "spread": 50.6,
-    "total": 55.1,
-    "moneyline": 23.8
-   },
-   "fb_model": {
-    "spread": 50.8,
-    "total": 50.3,
-    "moneyline": 20.7
-   },
-   "fb_model_ml_curve_spread": 48.9
-  },
-  {
-   "game_id": "401858538",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T00:00:00.000Z",
-   "home": "Indiana",
-   "away": "Purdue",
-   "neutral": false,
-   "score": {
-    "home": 39.2,
-    "away": 12.5
-   },
-   "margin": 26.7,
-   "total": 51.7,
-   "line": {
-    "spread": 23.5,
-    "total": 52.5
-   },
-   "score_curve": {
-    "spread": 57.7,
-    "total": 48.0,
-    "moneyline": 94.8
-   },
-   "calibrated": {
-    "spread": 52.6,
-    "total": 49.3,
-    "moneyline": 94.8
-   },
-   "fb_model": {
-    "spread": 50.4,
-    "total": 50.1,
-    "moneyline": 94.7
-   },
-   "fb_model_ml_curve_spread": 55.3
-  },
-  {
-   "game_id": "401856757",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T00:30:00.000Z",
-   "home": "Alabama",
-   "away": "Auburn",
-   "neutral": false,
-   "score": {
-    "home": 34.6,
-    "away": 19.5
-   },
-   "margin": 15.1,
-   "total": 54.1,
-   "line": {
-    "spread": 14.5,
-    "total": 50.5
-   },
-   "score_curve": {
-    "spread": 51.4,
-    "total": 58.8,
-    "moneyline": 82.0
-   },
-   "calibrated": {
-    "spread": 50.5,
-    "total": 53.0,
-    "moneyline": 82.0
-   },
-   "fb_model": {
-    "spread": 50.8,
-    "total": 50.2,
-    "moneyline": 83.2
-   },
-   "fb_model_ml_curve_spread": 51.8
-  },
-  {
-   "game_id": "401858315",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T00:30:00.000Z",
-   "home": "California",
-   "away": "Pittsburgh",
-   "neutral": false,
-   "score": {
-    "home": 19.7,
-    "away": 31.8
-   },
-   "margin": -12.1,
-   "total": 51.4,
-   "line": {
-    "spread": -9.5,
-    "total": 47.5
-   },
-   "score_curve": {
-    "spread": 43.7,
-    "total": 59.5,
-    "moneyline": 23.1
-   },
-   "calibrated": {
-    "spread": 47.9,
-    "total": 53.2,
-    "moneyline": 23.1
-   },
-   "fb_model": {
-    "spread": 51.1,
-    "total": 50.2,
-    "moneyline": 22.3
-   },
-   "fb_model_ml_curve_spread": 43.6
-  },
-  {
-   "game_id": "401858541",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T00:30:00.000Z",
-   "home": "Oregon",
-   "away": "Washington",
-   "neutral": false,
-   "score": {
-    "home": 32.8,
-    "away": 18.3
-   },
-   "margin": 14.5,
-   "total": 51.0,
-   "line": {
-    "spread": 12.5,
-    "total": 49.5
-   },
-   "score_curve": {
-    "spread": 54.9,
-    "total": 53.7,
-    "moneyline": 81.1
-   },
-   "calibrated": {
-    "spread": 51.6,
-    "total": 51.2,
-    "moneyline": 81.1
-   },
-   "fb_model": {
-    "spread": 50.6,
-    "total": 50.1,
-    "moneyline": 82.4
-   },
-   "fb_model_ml_curve_spread": 55.6
-  },
-  {
-   "game_id": "401856873",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T02:00:00.000Z",
-   "home": "Arizona",
-   "away": "Arizona State",
-   "neutral": false,
-   "score": {
-    "home": 33.3,
-    "away": 21.7
-   },
-   "margin": 11.6,
-   "total": 55.0,
-   "line": {
-    "spread": 4.5,
-    "total": 52.5
-   },
-   "score_curve": {
-    "spread": 66.6,
-    "total": 56.0,
-    "moneyline": 75.9
-   },
-   "calibrated": {
-    "spread": 55.7,
-    "total": 52.0,
-    "moneyline": 75.9
-   },
-   "fb_model": {
-    "spread": 49.9,
-    "total": 50.2,
-    "moneyline": 76.9
-   },
-   "fb_model_ml_curve_spread": 67.4
-  },
-  {
-   "game_id": "401864548",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T02:00:00.000Z",
-   "home": "UNLV",
-   "away": "Nevada",
-   "neutral": false,
-   "score": {
-    "home": 26.2,
-    "away": 19.4
-   },
-   "margin": 6.8,
-   "total": 45.6,
-   "line": {
-    "spread": 4.5,
-    "total": 44.5
-   },
-   "score_curve": {
-    "spread": 55.5,
-    "total": 52.8,
-    "moneyline": 66.0
-   },
-   "calibrated": {
-    "spread": 51.8,
-    "total": 50.9,
-    "moneyline": 66.0
-   },
-   "fb_model": {
-    "spread": 50.5,
-    "total": 50.1,
-    "moneyline": 67.9
-   },
-   "fb_model_ml_curve_spread": 57.2
-  },
-  {
-   "game_id": "401856874",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T02:30:00.000Z",
-   "home": "Houston",
-   "away": "Baylor",
-   "neutral": false,
-   "score": {
-    "home": 28.3,
-    "away": 23.3
-   },
-   "margin": 5.0,
-   "total": 51.7,
-   "line": {
-    "spread": 3.5,
-    "total": 56.5
-   },
-   "score_curve": {
-    "spread": 53.6,
-    "total": 38.4,
-    "moneyline": 61.9
-   },
-   "calibrated": {
-    "spread": 51.2,
-    "total": 46.1,
-    "moneyline": 61.9
-   },
-   "fb_model": {
-    "spread": 50.8,
-    "total": 49.9,
-    "moneyline": 58.9
-   },
-   "fb_model_ml_curve_spread": 50.1
-  },
-  {
-   "game_id": "401860928",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T02:30:00.000Z",
-   "home": "Utah State",
-   "away": "Texas State",
-   "neutral": false,
-   "score": {
-    "home": 23.4,
-    "away": 30.2
-   },
-   "margin": -6.8,
-   "total": 53.6,
-   "line": {
-    "spread": -7.5,
-    "total": 54.0
-   },
-   "score_curve": {
-    "spread": 51.6,
-    "total": 49.0,
-    "moneyline": 33.9
-   },
-   "calibrated": {
-    "spread": 50.5,
-    "total": 49.7,
-    "moneyline": 33.9
-   },
-   "fb_model": {
-    "spread": 50.9,
-    "total": 50.1,
-    "moneyline": 29.8
-   },
-   "fb_model_ml_curve_spread": 47.8
-  },
-  {
-   "game_id": "401860927",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T03:00:00.000Z",
-   "home": "Fresno State",
-   "away": "Oregon State",
-   "neutral": false,
-   "score": {
-    "home": 29.7,
-    "away": 27.1
-   },
-   "margin": 2.6,
-   "total": 56.8,
-   "line": {
-    "spread": 2.5,
-    "total": 58.5
-   },
-   "score_curve": {
-    "spread": 50.1,
-    "total": 45.8,
-    "moneyline": 56.2
-   },
-   "calibrated": {
-    "spread": 50.0,
-    "total": 48.6,
-    "moneyline": 56.2
-   },
-   "fb_model": {
-    "spread": 51.1,
-    "total": 50.1,
-    "moneyline": 51.4
-   },
-   "fb_model_ml_curve_spread": 45.1
-  },
-  {
-   "game_id": "401864547",
-   "day": "2026-11-29",
-   "kick": "2026-11-29T04:00:00.000Z",
-   "home": "Hawai'i",
-   "away": "Sacramento State",
-   "neutral": false,
-   "score": {
-    "home": 28.3,
-    "away": 14.2
-   },
-   "margin": 14.1,
-   "total": 42.5,
-   "line": {
-    "spread": 13.5,
-    "total": 39.5
-   },
-   "score_curve": {
-    "spread": 51.5,
-    "total": 57.2,
-    "moneyline": 80.5
-   },
-   "calibrated": {
-    "spread": 50.5,
-    "total": 52.4,
-    "moneyline": 80.5
-   },
-   "fb_model": {
-    "spread": 50.6,
-    "total": 50.2,
-    "moneyline": 83.0
-   },
-   "fb_model_ml_curve_spread": 54.1
-  },
-  {
    "game_id": "401869535",
    "day": "2026-12-05",
    "kick": "2026-12-05T00:00:00.000Z",
@@ -405,31 +31,31 @@
    "away": "Jacksonville State",
    "neutral": false,
    "score": {
-    "home": 29.5,
+    "home": 29.2,
     "away": 18.6
    },
-   "margin": 10.9,
-   "total": 48.0,
+   "margin": 10.7,
+   "total": 47.8,
    "line": {
-    "spread": null,
-    "total": null
+    "spread": 14.0,
+    "total": 52.5
    },
    "score_curve": {
-    "spread": null,
-    "total": null,
-    "moneyline": 74.6
+    "spread": 41.9,
+    "total": 38.6,
+    "moneyline": 74.2
    },
    "calibrated": {
-    "spread": null,
-    "total": null,
-    "moneyline": 74.6
+    "spread": 47.3,
+    "total": 46.1,
+    "moneyline": 74.2
    },
    "fb_model": {
-    "spread": null,
-    "total": null,
-    "moneyline": 73.3
+    "spread": 51.4,
+    "total": 50.1,
+    "moneyline": 73.2
    },
-   "fb_model_ml_curve_spread": null
+   "fb_model_ml_curve_spread": 39.6
   },
   {
    "game_id": "401869533",
@@ -439,29 +65,29 @@
    "away": "Texas Tech",
    "neutral": true,
    "score": {
-    "home": 31.4,
-    "away": 28.7
+    "home": 31.2,
+    "away": 28.4
    },
-   "margin": 2.7,
-   "total": 60.0,
+   "margin": 2.8,
+   "total": 59.6,
    "line": {
     "spread": 2.5,
-    "total": 60.0
+    "total": 60.5
    },
    "score_curve": {
-    "spread": 50.5,
-    "total": 50.1,
-    "moneyline": 56.5
+    "spread": 50.6,
+    "total": 47.8,
+    "moneyline": 56.7
    },
    "calibrated": {
     "spread": 50.2,
-    "total": 50.0,
-    "moneyline": 56.5
+    "total": 49.3,
+    "moneyline": 56.7
    },
    "fb_model": {
     "spread": 49.8,
     "total": 45.2,
-    "moneyline": 55.2
+    "moneyline": 55.3
    },
    "fb_model_ml_curve_spread": 49.0
   },
@@ -473,31 +99,31 @@
    "away": "San Diego State",
    "neutral": false,
    "score": {
-    "home": 36.4,
-    "away": 22.1
+    "home": 36.0,
+    "away": 21.5
    },
-   "margin": 14.3,
-   "total": 58.5,
+   "margin": 14.5,
+   "total": 57.5,
    "line": {
-    "spread": 15.5,
+    "spread": 16.5,
     "total": 58.5
    },
    "score_curve": {
-    "spread": 47.1,
-    "total": 50.1,
-    "moneyline": 80.8
+    "spread": 45.1,
+    "total": 47.7,
+    "moneyline": 81.1
    },
    "calibrated": {
-    "spread": 49.0,
-    "total": 50.0,
-    "moneyline": 80.8
+    "spread": 48.4,
+    "total": 49.2,
+    "moneyline": 81.1
    },
    "fb_model": {
-    "spread": 50.9,
-    "total": 50.1,
-    "moneyline": 82.8
+    "spread": 51.0,
+    "total": 50.2,
+    "moneyline": 82.9
    },
-   "fb_model_ml_curve_spread": 48.7
+   "fb_model_ml_curve_spread": 46.3
   },
   {
    "game_id": "401858318",
@@ -507,31 +133,31 @@
    "away": "Wake Forest",
    "neutral": true,
    "score": {
-    "home": 28.5,
-    "away": 29.2
+    "home": 28.2,
+    "away": 29.6
    },
-   "margin": -0.7,
+   "margin": -1.5,
    "total": 57.8,
    "line": {
-    "spread": 2.5,
-    "total": 57.5
+    "spread": 3.5,
+    "total": 58.5
    },
    "score_curve": {
-    "spread": 42.2,
-    "total": 50.7,
-    "moneyline": 48.2
+    "spread": 38.1,
+    "total": 48.4,
+    "moneyline": 46.5
    },
    "calibrated": {
-    "spread": 47.4,
-    "total": 50.2,
-    "moneyline": 48.2
+    "spread": 46.0,
+    "total": 49.5,
+    "moneyline": 46.5
    },
    "fb_model": {
-    "spread": 50.3,
-    "total": 45.3,
-    "moneyline": 46.3
+    "spread": 50.5,
+    "total": 45.2,
+    "moneyline": 45.2
    },
-   "fb_model_ml_curve_spread": 40.1
+   "fb_model_ml_curve_spread": 36.6
   },
   {
    "game_id": "401869536",
@@ -541,90 +167,90 @@
    "away": "Toledo",
    "neutral": true,
    "score": {
-    "home": 19.9,
-    "away": 28.2
+    "home": 20.0,
+    "away": 28.3
    },
    "margin": -8.3,
-   "total": 48.1,
+   "total": 48.3,
    "line": {
-    "spread": -7.25,
-    "total": 50.0
+    "spread": -7.5,
+    "total": 50.5
    },
    "score_curve": {
-    "spread": 47.4,
-    "total": 45.4,
-    "moneyline": 30.6
+    "spread": 47.9,
+    "total": 44.6,
+    "moneyline": 30.5
    },
    "calibrated": {
-    "spread": 49.1,
-    "total": 48.5,
-    "moneyline": 30.6
+    "spread": 49.3,
+    "total": 48.2,
+    "moneyline": 30.5
    },
    "fb_model": {
     "spread": 50.1,
     "total": 45.1,
     "moneyline": 26.0
    },
-   "fb_model_ml_curve_spread": 42.7
+   "fb_model_ml_curve_spread": 43.2
   }
  ],
  "backtest": {
-  "games_predicted": 1508,
+  "games_predicted": 1524,
   "first": "2025-08-30",
-  "last": "2026-11-28",
+  "last": "2026-11-29",
   "point_error": {
-   "games": 1414,
+   "games": 1430,
    "margin": {
     "score_model": {
-     "mae": 12.88,
-     "rmse": 16.36
+     "mae": 12.86,
+     "rmse": 16.35
     },
     "fb_model_own_ratings": {
-     "mae": 12.4,
+     "mae": 12.39,
      "rmse": 15.74
     },
     "closing_line": {
-     "mae": 11.83,
-     "rmse": 15.05
+     "mae": 11.82,
+     "rmse": 15.06
     }
    },
    "total": {
     "score_model": {
-     "mae": 13.08,
-     "rmse": 16.19
+     "mae": 13.04,
+     "rmse": 16.15
     },
     "fb_model_own_ratings": {
-     "mae": 12.86,
-     "rmse": 15.94
+     "mae": 12.83,
+     "rmse": 15.9
     },
     "closing_line": {
-     "mae": 12.29,
-     "rmse": 15.3
+     "mae": 12.26,
+     "rmse": 15.27
     }
    }
   },
   "log_loss": {
    "spread": {
-    "score_curve": 0.7283,
-    "calibrated": 0.705,
+    "score_curve": 0.7278,
+    "calibrated": 0.7049,
     "fb_model": 0.6933,
-    "ml_curve": 0.7245,
-    "ml_curve_games": 1275,
+    "ml_curve": 0.7238,
+    "ml_curve_games": 1291,
     "fb_model_on_ml_curve_games": 0.6933,
-    "games": 1275
+    "games": 1291
    },
    "total": {
-    "score_curve": 0.7334,
-    "calibrated": 0.7057,
-    "fb_model": 0.6948,
-    "games": 1291
+    "score_curve": 0.733,
+    "calibrated": 0.7055,
+    "fb_model": 0.6947,
+    "games": 1307
    },
    "moneyline": {
-    "score_curve": 0.5631,
-    "calibrated": 0.5631,
-    "fb_model": 0.5527,
-    "books_devigged": 0.5288,
-    "games": 1291
+    "score_curve": 0.5647,
+    "calibrated": 0.5647,
+    "fb_model": 0.5544,
+    "books_devigged": 0.5307,
+    "games": 1307
    }
   },
   "calibration": {
@@ -632,15 +258,15 @@
     "score_curve": [
      {
       "band": "50-55",
-      "games": 446,
+      "games": 456,
       "stated": 52.4,
-      "hit": 54.3
+      "hit": 53.5
      },
      {
       "band": "55-60",
-      "games": 353,
-      "stated": 57.3,
-      "hit": 48.2
+      "games": 358,
+      "stated": 57.2,
+      "hit": 48.3
      },
      {
       "band": "60-65",
@@ -650,9 +276,9 @@
      },
      {
       "band": "65-70",
-      "games": 113,
+      "games": 114,
       "stated": 67.2,
-      "hit": 50.4
+      "hit": 50.9
      },
      {
       "band": "70+",
@@ -664,15 +290,15 @@
     "calibrated": [
      {
       "band": "50-55",
-      "games": 963,
+      "games": 978,
       "stated": 52.1,
-      "hit": 51.0
+      "hit": 50.7
      },
      {
       "band": "55-60",
-      "games": 198,
+      "games": 199,
       "stated": 56.8,
-      "hit": 51.5
+      "hit": 51.8
      },
      {
       "band": "60-65",
@@ -696,9 +322,9 @@
     "fb_model": [
      {
       "band": "50-55",
-      "games": 1275,
+      "games": 1291,
       "stated": 50.5,
-      "hit": 50.0
+      "hit": 49.8
      },
      {
       "band": "55-60",
@@ -728,15 +354,15 @@
     "ml_curve": [
      {
       "band": "50-55",
-      "games": 494,
+      "games": 506,
       "stated": 52.4,
       "hit": 49.0
      },
      {
       "band": "55-60",
-      "games": 384,
+      "games": 387,
       "stated": 57.4,
-      "hit": 48.4
+      "hit": 48.3
      },
      {
       "band": "60-65",
@@ -746,9 +372,9 @@
      },
      {
       "band": "65-70",
-      "games": 84,
-      "stated": 67.0,
-      "hit": 51.2
+      "games": 85,
+      "stated": 67.1,
+      "hit": 51.8
      },
      {
       "band": "70+",
@@ -762,27 +388,27 @@
     "score_curve": [
      {
       "band": "50-55",
-      "games": 409,
+      "games": 417,
       "stated": 52.4,
-      "hit": 52.3
+      "hit": 52.0
      },
      {
       "band": "55-60",
-      "games": 370,
+      "games": 375,
       "stated": 57.3,
-      "hit": 43.2
+      "hit": 43.5
      },
      {
       "band": "60-65",
-      "games": 265,
+      "games": 267,
       "stated": 62.3,
-      "hit": 48.7
+      "hit": 48.3
      },
      {
       "band": "65-70",
-      "games": 153,
+      "games": 154,
       "stated": 67.3,
-      "hit": 43.8
+      "hit": 44.2
      },
      {
       "band": "70+",
@@ -794,15 +420,15 @@
     "calibrated": [
      {
       "band": "50-55",
-      "games": 965,
+      "games": 979,
       "stated": 52.2,
-      "hit": 48.3
+      "hit": 48.2
      },
      {
       "band": "55-60",
-      "games": 226,
+      "games": 228,
       "stated": 56.5,
-      "hit": 44.2
+      "hit": 44.3
      },
      {
       "band": "60-65",
@@ -826,9 +452,9 @@
     "fb_model": [
      {
       "band": "50-55",
-      "games": 1288,
+      "games": 1304,
       "stated": 50.9,
-      "hit": 46.3
+      "hit": 46.5
      },
      {
       "band": "55-60",
@@ -860,97 +486,97 @@
     "score_curve": [
      {
       "band": "50-55",
-      "games": 172,
+      "games": 173,
       "stated": 52.5,
-      "hit": 56.4
+      "hit": 56.6
      },
      {
       "band": "55-60",
-      "games": 183,
+      "games": 185,
       "stated": 57.7,
-      "hit": 55.2
+      "hit": 54.6
      },
      {
       "band": "60-65",
-      "games": 180,
+      "games": 183,
       "stated": 62.4,
-      "hit": 67.8
+      "hit": 68.3
      },
      {
       "band": "65-70",
-      "games": 173,
+      "games": 175,
       "stated": 67.5,
-      "hit": 65.3
+      "hit": 65.1
      },
      {
       "band": "70+",
-      "games": 583,
+      "games": 591,
       "stated": 81.4,
-      "hit": 83.0
+      "hit": 82.7
      }
     ],
     "calibrated": [
      {
       "band": "50-55",
-      "games": 172,
+      "games": 173,
       "stated": 52.5,
-      "hit": 56.4
+      "hit": 56.6
      },
      {
       "band": "55-60",
-      "games": 183,
+      "games": 185,
       "stated": 57.7,
-      "hit": 55.2
+      "hit": 54.6
      },
      {
       "band": "60-65",
-      "games": 180,
+      "games": 183,
       "stated": 62.4,
-      "hit": 67.8
+      "hit": 68.3
      },
      {
       "band": "65-70",
-      "games": 173,
+      "games": 175,
       "stated": 67.5,
-      "hit": 65.3
+      "hit": 65.1
      },
      {
       "band": "70+",
-      "games": 583,
+      "games": 591,
       "stated": 81.4,
-      "hit": 83.0
+      "hit": 82.7
      }
     ],
     "fb_model": [
      {
       "band": "50-55",
-      "games": 156,
+      "games": 158,
       "stated": 52.7,
-      "hit": 55.8
+      "hit": 55.7
      },
      {
       "band": "55-60",
-      "games": 163,
+      "games": 165,
       "stated": 57.7,
       "hit": 56.4
      },
      {
       "band": "60-65",
-      "games": 176,
+      "games": 178,
       "stated": 62.6,
-      "hit": 60.8
+      "hit": 61.2
      },
      {
       "band": "65-70",
-      "games": 169,
+      "games": 171,
       "stated": 67.5,
-      "hit": 64.5
+      "hit": 64.3
      },
      {
       "band": "70+",
-      "games": 627,
+      "games": 635,
       "stated": 81.5,
-      "hit": 84.2
+      "hit": 83.9
      }
     ]
    }
@@ -959,157 +585,157 @@
    "spread": {
     "books": {
      "score_curve": {
-      "picks": 723,
-      "wins": 359,
-      "hit_rate": 49.7,
-      "roi": -4.0,
+      "picks": 738,
+      "wins": 366,
+      "hit_rate": 49.6,
+      "roi": -4.2,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 721,
-      "wins": 355,
-      "hit_rate": 49.2,
-      "roi": -4.5,
+      "picks": 736,
+      "wins": 360,
+      "hit_rate": 48.9,
+      "roi": -5.2,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 719,
-      "wins": 360,
-      "hit_rate": 50.1,
-      "roi": -2.9,
+      "picks": 734,
+      "wins": 365,
+      "hit_rate": 49.7,
+      "roi": -3.5,
       "price_assumed": 0
      },
      "ml_curve": {
-      "picks": 723,
-      "wins": 343,
-      "hit_rate": 47.4,
-      "roi": -8.2,
+      "picks": 739,
+      "wins": 351,
+      "hit_rate": 47.5,
+      "roi": -8.1,
       "price_assumed": 0
      }
     },
     "closing": {
      "score_curve": {
-      "picks": 1258,
-      "wins": 638,
+      "picks": 1273,
+      "wins": 646,
       "hit_rate": 50.7,
-      "roi": -3.2,
-      "price_assumed": 1258
+      "roi": -3.1,
+      "price_assumed": 1273
      },
      "calibrated": {
-      "picks": 1258,
-      "wins": 638,
+      "picks": 1273,
+      "wins": 646,
       "hit_rate": 50.7,
-      "roi": -3.2,
-      "price_assumed": 1258
+      "roi": -3.1,
+      "price_assumed": 1273
      },
      "fb_model": {
-      "picks": 1389,
-      "wins": 683,
-      "hit_rate": 49.2,
-      "roi": -6.1,
-      "price_assumed": 1389
+      "picks": 1404,
+      "wins": 689,
+      "hit_rate": 49.1,
+      "roi": -6.3,
+      "price_assumed": 1404
      },
      "ml_curve": {
-      "picks": 1389,
-      "wins": 688,
-      "hit_rate": 49.5,
-      "roi": -5.4,
-      "price_assumed": 1389
+      "picks": 1404,
+      "wins": 697,
+      "hit_rate": 49.6,
+      "roi": -5.2,
+      "price_assumed": 1404
      }
     }
    },
    "total": {
     "books": {
      "score_curve": {
-      "picks": 739,
-      "wins": 359,
+      "picks": 755,
+      "wins": 367,
       "hit_rate": 48.6,
-      "roi": -6.8,
+      "roi": -6.7,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 739,
-      "wins": 354,
+      "picks": 755,
+      "wins": 362,
       "hit_rate": 47.9,
-      "roi": -7.6,
+      "roi": -7.5,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 739,
-      "wins": 336,
-      "hit_rate": 45.5,
-      "roi": -12.2,
+      "picks": 755,
+      "wins": 346,
+      "hit_rate": 45.8,
+      "roi": -11.6,
       "price_assumed": 0
      }
     },
     "closing": {
      "score_curve": {
-      "picks": 1315,
-      "wins": 623,
-      "hit_rate": 47.4,
+      "picks": 1331,
+      "wins": 630,
+      "hit_rate": 47.3,
       "roi": -9.6,
-      "price_assumed": 1315
+      "price_assumed": 1331
      },
      "calibrated": {
-      "picks": 1315,
-      "wins": 623,
-      "hit_rate": 47.4,
+      "picks": 1331,
+      "wins": 630,
+      "hit_rate": 47.3,
       "roi": -9.6,
-      "price_assumed": 1315
+      "price_assumed": 1331
      },
      "fb_model": {
-      "picks": 1462,
-      "wins": 689,
-      "hit_rate": 47.1,
-      "roi": -10.0,
-      "price_assumed": 1462
+      "picks": 1478,
+      "wins": 700,
+      "hit_rate": 47.4,
+      "roi": -9.6,
+      "price_assumed": 1478
      }
     }
    },
    "moneyline": {
     "books": {
      "score_curve": {
-      "picks": 1294,
-      "wins": 919,
-      "hit_rate": 71.0,
-      "roi": -1.4,
+      "picks": 1310,
+      "wins": 929,
+      "hit_rate": 70.9,
+      "roi": -1.5,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 1294,
-      "wins": 919,
-      "hit_rate": 71.0,
-      "roi": -1.4,
+      "picks": 1310,
+      "wins": 929,
+      "hit_rate": 70.9,
+      "roi": -1.5,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 1387,
-      "wins": 990,
-      "hit_rate": 71.4,
-      "roi": -2.0,
+      "picks": 1403,
+      "wins": 1000,
+      "hit_rate": 71.3,
+      "roi": -2.1,
       "price_assumed": 0
      }
     },
     "closing": {
      "score_curve": {
-      "picks": 1290,
-      "wins": 915,
-      "hit_rate": 70.9,
-      "roi": -1.7,
+      "picks": 1306,
+      "wins": 925,
+      "hit_rate": 70.8,
+      "roi": -1.9,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 1290,
-      "wins": 915,
-      "hit_rate": 70.9,
-      "roi": -1.7,
+      "picks": 1306,
+      "wins": 925,
+      "hit_rate": 70.8,
+      "roi": -1.9,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 1423,
-      "wins": 1015,
-      "hit_rate": 71.3,
-      "roi": -2.2,
+      "picks": 1439,
+      "wins": 1025,
+      "hit_rate": 71.2,
+      "roi": -2.3,
       "price_assumed": 0
      }
     }
@@ -1118,19 +744,19 @@
   "coin_flip_log_loss": 0.6931,
   "coherence": {
    "fb_model": {
-    "games": 1423,
+    "games": 1439,
     "cover_above_win": 158
    },
    "ml_curve": {
-    "games": 1423,
+    "games": 1439,
     "cover_above_win": 0
    },
    "score_curve": {
-    "games": 1290,
+    "games": 1306,
     "cover_above_win": 0
    },
    "calibrated": {
-    "games": 1290,
+    "games": 1306,
     "cover_above_win": 83
    }
   }
@@ -1143,23 +769,23 @@
   },
   "rush_yds": {
    "defences": 138,
-   "max_gap": 12.9,
+   "max_gap": 11.7,
    "median_gap": 0.0
   }
  },
  "fb_model_opposite_picks": {
   "books": {
-   "games_with_both": 282,
+   "games_with_both": 286,
    "cannot_both_hit": 0,
    "games": []
   },
   "closing": {
-   "games_with_both": 486,
+   "games_with_both": 488,
    "cannot_both_hit": 0,
    "games": []
   },
   "this_week": {
-   "games_with_both": 3,
+   "games_with_both": 2,
    "cannot_both_hit": 0,
    "games": []
   }
