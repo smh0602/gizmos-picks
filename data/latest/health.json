@@ -1,11 +1,18 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-01T07:59:39Z",
+ "checked_at": "2026-12-01T09:00:59Z",
  "et_date": "2026-12-01",
  "healthy": false,
  "broken": 0,
- "degraded": 1,
+ "degraded": 2,
  "findings": [
+  {
+   "key": "fresh:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl tabs are showing data older than promised (fb-scores)",
+   "why": "the freshness contract says 1 artifact(s) are stale. \u26a0\ufe0f The converge loop repairs this on its own; it is reported so a PERSISTENT staleness becomes visible.",
+   "repair": null
+  },
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
@@ -23,7 +30,7 @@
   "pulled_at": "2026-11-30T20:02:18Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 12.0,
+  "reading_age_hours": 13.0,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-11-30T20:02:18Z",
   "source": "data/2026-11-30/props-pitcher/2002.json.gz",
@@ -62,7 +69,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 399,
+  "jobs_measured": 401,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4422, 2026-11-29T07:01)"
