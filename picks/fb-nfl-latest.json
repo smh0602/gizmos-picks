@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "league": "nfl",
- "generated_at": "2026-11-30T17:05:37Z",
+ "generated_at": "2026-12-01T00:03:31Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
  "odds_pulled_at": "2026-11-30T15:15:48Z",
@@ -30,17 +30,17 @@
    "home": "Tampa Bay Buccaneers",
    "commence": "2026-12-01T01:15:00Z",
    "book": "fanduel",
-   "price": -178,
+   "price": -176,
    "link": null,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 72,
-   "break_even": 64.0,
-   "edge": 8.4,
+   "break_even": 63.8,
+   "edge": 8.6,
    "why": [
-    "The game model gives Tampa Bay Buccaneers 72% to win; the price -178 needs 64.0%."
+    "The game model gives Tampa Bay Buccaneers 72% to win; the price -176 needs 63.8%."
    ],
-   "priced_at": "2026-11-30T12:03:18Z",
+   "priced_at": "2026-11-30T18:22:09Z",
    "rank": 1
   },
   {
@@ -57,18 +57,18 @@
    "away": "Carolina Panthers",
    "home": "Tampa Bay Buccaneers",
    "commence": "2026-12-01T01:15:00Z",
-   "book": "draftkings",
-   "price": -105,
+   "book": "fanduel",
+   "price": 100,
    "link": null,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 63,
-   "break_even": 51.2,
-   "edge": 11.7,
+   "break_even": 50.0,
+   "edge": 12.9,
    "why": [
-    "The game model gives Tampa Bay Buccaneers 63% to cover -3.5; the price -105 needs 51.2%."
+    "The game model gives Tampa Bay Buccaneers 63% to cover -3.5; the price +100 needs 50.0%."
    ],
-   "priced_at": "2026-11-30T12:03:18Z",
+   "priced_at": "2026-11-30T18:22:09Z",
    "rank": 2
   },
   {
@@ -96,9 +96,9 @@
    "why": [
     "The game model gives Tampa Bay Buccaneers 51% to cover -7.5; the best price, +186 at FanDuel, needs 35.0%."
    ],
-   "priced_at": "2026-11-30T12:03:18Z",
+   "priced_at": "2026-11-30T18:22:09Z",
    "main_line": -3.5,
-   "sched_id": "2026_12_CAR_TB",
+   "sched_id": null,
    "rank": 3
   }
  ],
@@ -132,9 +132,9 @@
     "The Tampa Bay Buccaneers score 22.3 and allow 20.9 points a game this season (10 games).",
     "Against teams the model rates above average this season: Carolina Panthers 1-4, Tampa Bay Buccaneers 0-6."
    ],
-   "priced_at": "2026-11-30T12:03:18Z",
+   "priced_at": "2026-11-30T18:22:09Z",
    "main_line": -3.5,
-   "sched_id": "2026_12_CAR_TB",
+   "sched_id": null,
    "rank": 1,
    "why_card": [
     "The game model gives Tampa Bay Buccaneers 51% to cover -7.5; the best price, +186 at FanDuel, needs 35.0%."
@@ -149,8 +149,8 @@
   "price_floor": -400,
   "min_confidence": 50,
   "model_cap": 25,
-  "model_built_at": "2026-11-30T17:05:15Z",
-  "ladder_built_at": "2026-11-30T17:05:19Z",
+  "model_built_at": "2026-12-01T00:03:18Z",
+  "ladder_built_at": "2026-12-01T00:03:20Z",
   "alt_spreads": 1
  },
  "scores_shown": [
@@ -199,7 +199,7 @@
    "home": "Chicago Bears",
    "score": {
     "home": 24,
-    "away": 25
+    "away": 26
    }
   },
   {
@@ -394,7 +394,7 @@
    {
     "legs": [
      "Tez Johnson o0.5 rec",
-     "Kenny Gainwell o22.5 rush yds"
+     "Tampa Bay Buccaneers -3.5 spread"
     ],
     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
     "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
@@ -404,11 +404,77 @@
      -220,
      -110
     ],
-    "line_best_book": null,
-    "line_best_price": null,
+    "line_best_book": "fanduel",
+    "line_best_price": 100,
     "n_legs": 2,
-    "n_line_legs": 0,
+    "n_line_legs": 1,
     "multiplier": 2.777,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 60,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     60
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Kenny Gainwell o22.5 rush yds",
+     "Tampa Bay Buccaneers -3.5 spread"
+    ],
+    "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+    "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -110,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": 100,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.645,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     56
+    ],
+    "band_floor": 1.8
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Tez Johnson o0.5 rec",
+     "Kenny Gainwell o22.5 rush yds",
+     "Tampa Bay Buccaneers -3.5 spread"
+    ],
+    "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+    "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -220,
+     -110,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": 100,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 5.301,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
@@ -421,109 +487,39 @@
      60,
      56
     ],
-    "band_floor": 1.8
-   },
-   {
-    "legs": [
-     "Kenny Gainwell o22.5 rush yds",
-     "Ted Hurst III u24.5 rec yds"
-    ],
-    "game": "Carolina Panthers @ Tampa Bay Buccaneers",
-    "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "same_game": true,
-    "book": "hardrockbet",
-    "prices": [
-     -110,
-     -115
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 2,
-    "n_line_legs": 0,
-    "multiplier": 3.569,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 55,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     56,
-     55
-    ],
-    "band_floor": 1.8
-   }
-  ],
-  "3": [
-   {
-    "legs": [
-     "Tez Johnson o0.5 rec",
-     "Kenny Gainwell o22.5 rush yds",
-     "Ted Hurst III u24.5 rec yds"
-    ],
-    "game": "Carolina Panthers @ Tampa Bay Buccaneers",
-    "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-    "same_game": true,
-    "book": "hardrockbet",
-    "prices": [
-     -220,
-     -110,
-     -115
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 3,
-    "n_line_legs": 0,
-    "multiplier": 5.192,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 55,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     60,
-     56,
-     55
-    ],
     "band_floor": 3.0
    },
    {
     "legs": [
-     "Ted Hurst III u23.5 rec yds",
-     "Emeka Egbuka o3.5 rec",
-     "Chuba Hubbard o64.5 rush yds"
+     "Kenny Gainwell o22.5 rush yds",
+     "Ted Hurst III u24.5 rec yds",
+     "Tampa Bay Buccaneers -3.5 spread"
     ],
     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
     "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
     "same_game": true,
-    "book": "draftkings",
+    "book": "hardrockbet",
     "prices": [
-     -109,
-     -109,
-     -115
+     -110,
+     -115,
+     -110
     ],
-    "line_best_book": null,
-    "line_best_price": null,
+    "line_best_book": "fanduel",
+    "line_best_price": 100,
     "n_legs": 3,
-    "n_line_legs": 0,
-    "multiplier": 6.874,
+    "n_line_legs": 1,
+    "multiplier": 6.814,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 54,
+    "weakest_leg": 55,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     55,
-     54,
-     54
+     56,
+     55
     ],
     "band_floor": 3.0
    }
@@ -531,12 +527,12 @@
  },
  "sgp_meta": {
   "games_with_rated_legs": 1,
-  "games_with_a_line_row": 0,
+  "games_with_a_line_row": 1,
   "games_used": 1,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 25,
-   "mixed_book": 122,
+   "same_player": 28,
+   "mixed_book": 152,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -544,7 +540,7 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "1 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "1 game(s) on this card carry a rated leg and 1 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
