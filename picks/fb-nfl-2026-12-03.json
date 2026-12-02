@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
  "league": "nfl",
- "generated_at": "2026-12-01T15:34:43Z",
+ "generated_at": "2026-12-02T11:13:39Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
- "odds_pulled_at": "2026-12-01T15:03:22Z",
+ "odds_pulled_at": "2026-12-02T11:13:20Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own",
  "props_model_used": true,
@@ -118,7 +118,7 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-01T15:34:24Z",
-  "ladder_built_at": "2026-12-01T15:34:27Z",
+  "ladder_built_at": "2026-12-02T11:13:25Z",
   "alt_spreads": 0
  },
  "scores_shown": [
@@ -254,7 +254,7 @@
    "book": "fanduel",
    "price": -114,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046070&selectionId=102817407",
-   "n_books": 1,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "why": [],
@@ -275,24 +275,24 @@
  "top_plays_excluded": {
   "below_payable_floor": 0,
   "same_player_already_listed": 4,
-  "same_game_already_listed": 46,
+  "same_game_already_listed": 59,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 51,
+  "pool_after_price_gate": 64,
   "cap": 10,
   "distinct_games": 1,
   "shared_with_board_head": 1,
   "board_head_size": 10
  },
- "top_plays_rule": "The 1 most likely to hit for 2026-12-03 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 46 row(s) were held back because their game was already represented and 4 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
+ "top_plays_rule": "The 1 most likely to hit for 2026-12-03 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 59 row(s) were held back because their game was already represented and 4 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
   "2": [],
   "3": [],
   "4": []
  },
  "parlay_meta": {
-  "pool": 19,
-  "rated_legs": 51,
+  "pool": 26,
+  "rated_legs": 64,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -301,18 +301,18 @@
    },
    {
     "decimal": "1.3-1.6",
-    "available": 2,
-    "taken": 2
+    "available": 8,
+    "taken": 8
    },
    {
     "decimal": "1.6-2",
-    "available": 44,
+    "available": 50,
     "taken": 12
    },
    {
     "decimal": "2-3",
-    "available": 5,
-    "taken": 5
+    "available": 6,
+    "taken": 6
    },
    {
     "decimal": "3-99",
@@ -321,19 +321,19 @@
    }
   ],
   "rejected": {
-   "same_game": 5016,
+   "same_game": 17875,
    "same_player": 0,
    "mixed_book": 0,
    "out_of_band": 0
   },
-  "note": "51 rated legs, 19 in the stratified pool. Rejected: 5016 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "64 rated legs, 26 in the stratified pool. Rejected: 17875 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
    {
     "legs": [
      "Emmett Johnson o20.5 rush yds",
-     "Los Angeles Rams +2.5 spread"
+     "Konata Mumpfield u46.5 rec yds"
     ],
     "game": "Kansas City Chiefs @ Los Angeles Rams",
     "game_id": "06e52a676b516186989e3b181a37c8a7",
@@ -341,54 +341,56 @@
     "book": "fanduel",
     "prices": [
      -114,
-     -110
+     -114
     ],
-    "line_best_book": "hardrockbet_oh",
-    "line_best_price": -105,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 2,
-    "n_line_legs": 1,
-    "multiplier": 3.584,
+    "n_line_legs": 0,
+    "multiplier": 3.524,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 64,
+    "weakest_leg": 58,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     64
+     64,
+     58
     ],
     "band_floor": 1.8
    },
    {
     "legs": [
-     "Emmett Johnson o21.5 rush yds",
-     "Los Angeles Rams +2.5 spread"
+     "Emmett Johnson o20.5 rush yds",
+     "Tutu Atwell o0.5 rec"
     ],
     "game": "Kansas City Chiefs @ Los Angeles Rams",
     "game_id": "06e52a676b516186989e3b181a37c8a7",
     "same_game": true,
-    "book": "hardrockbet",
+    "book": "fanduel",
     "prices": [
-     -110,
-     -105
+     -114,
+     -188
     ],
-    "line_best_book": "hardrockbet_oh",
-    "line_best_price": -105,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 2,
-    "n_line_legs": 1,
-    "multiplier": 3.727,
+    "n_line_legs": 0,
+    "multiplier": 2.876,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 63,
+    "weakest_leg": 58,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     63
+     64,
+     58
     ],
     "band_floor": 1.8
    }
@@ -397,8 +399,8 @@
    {
     "legs": [
      "Emmett Johnson o20.5 rush yds",
-     "Konata Mumpfield u50.5 rec yds",
-     "Los Angeles Rams +2.5 spread"
+     "Konata Mumpfield u46.5 rec yds",
+     "Tutu Atwell o0.5 rec"
     ],
     "game": "Kansas City Chiefs @ Los Angeles Rams",
     "game_id": "06e52a676b516186989e3b181a37c8a7",
@@ -407,32 +409,33 @@
     "prices": [
      -114,
      -114,
-     -110
+     -188
     ],
-    "line_best_book": "hardrockbet_oh",
-    "line_best_price": -105,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 3,
-    "n_line_legs": 1,
-    "multiplier": 6.727,
+    "n_line_legs": 0,
+    "multiplier": 5.398,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 59,
+    "weakest_leg": 58,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
      64,
-     59
+     58,
+     58
     ],
     "band_floor": 3.0
    },
    {
     "legs": [
-     "Konata Mumpfield u50.5 rec yds",
-     "Emmett Johnson o1.5 rec",
-     "Los Angeles Rams +2.5 spread"
+     "Emmett Johnson o20.5 rush yds",
+     "Konata Mumpfield u46.5 rec yds",
+     "Xavier Smith u1.5 rec"
     ],
     "game": "Kansas City Chiefs @ Los Angeles Rams",
     "game_id": "06e52a676b516186989e3b181a37c8a7",
@@ -440,25 +443,26 @@
     "book": "fanduel",
     "prices": [
      -114,
-     -225,
-     -110
+     -114,
+     -235
     ],
-    "line_best_book": "hardrockbet_oh",
-    "line_best_price": -105,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 3,
-    "n_line_legs": 1,
-    "multiplier": 5.177,
+    "n_line_legs": 0,
+    "multiplier": 5.023,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 59,
+    "weakest_leg": 58,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     59,
-     59
+     64,
+     58,
+     58
     ],
     "band_floor": 3.0
    }
@@ -466,12 +470,12 @@
  },
  "sgp_meta": {
   "games_with_rated_legs": 1,
-  "games_with_a_line_row": 1,
+  "games_with_a_line_row": 0,
   "games_used": 1,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 80,
-   "mixed_book": 93,
+   "same_player": 71,
+   "mixed_book": 71,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -479,7 +483,7 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "1 game(s) on this card carry a rated leg and 1 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "1 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
@@ -580,17 +584,53 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 25 games this record is built from \u2014 1.8 pass TD a game."
   },
-  "Matthew Stafford|player_pass_yds|over|210.5": {
+  "Matthew Stafford|player_pass_yds|over|213.5": {
    "v": 271.2,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 31 games this record is built from \u2014 271.2 pass yds a game."
   },
-  "Matthew Stafford|player_pass_yds|under|210.5": {
+  "Matthew Stafford|player_pass_yds|under|213.5": {
    "v": 271.2,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 31 games this record is built from \u2014 271.2 pass yds a game."
+  },
+  "Matthew Stafford|player_pass_yds|over|214.5": {
+   "v": 271.2,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 271.2 pass yds a game."
+  },
+  "Matthew Stafford|player_pass_yds|under|214.5": {
+   "v": 271.2,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 271.2 pass yds a game."
+  },
+  "Patrick Mahomes|player_pass_yds|over|243.5": {
+   "v": 258.8,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
+  },
+  "Patrick Mahomes|player_pass_yds|under|243.5": {
+   "v": 258.8,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
+  },
+  "Patrick Mahomes|player_pass_yds|over|244.5": {
+   "v": 258.8,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
+  },
+  "Patrick Mahomes|player_pass_yds|under|244.5": {
+   "v": 258.8,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
   },
   "Patrick Mahomes|player_pass_yds|over|245.5": {
    "v": 258.8,
@@ -604,73 +644,61 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
   },
-  "Patrick Mahomes|player_pass_yds|over|246.5": {
-   "v": 258.8,
-   "u": "pass yds",
+  "Colby Parkinson|player_reception_yds|over|22.5": {
+   "v": 29.9,
+   "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
+   "n": "His own average over the 21 games this record is built from \u2014 29.9 rec yds a game."
   },
-  "Patrick Mahomes|player_pass_yds|under|246.5": {
-   "v": 258.8,
-   "u": "pass yds",
+  "Colby Parkinson|player_reception_yds|under|22.5": {
+   "v": 29.9,
+   "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 25 games this record is built from \u2014 258.8 pass yds a game."
+   "n": "His own average over the 21 games this record is built from \u2014 29.9 rec yds a game."
   },
-  "Josh Downs|player_reception_yds|over|34.5": {
+  "Josh Downs|player_reception_yds|over|36.5": {
    "v": 40.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game."
   },
-  "Josh Downs|player_reception_yds|under|34.5": {
+  "Josh Downs|player_reception_yds|under|36.5": {
    "v": 40.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game."
   },
-  "Josh Downs|player_reception_yds|over|35.5": {
-   "v": 40.7,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game."
-  },
-  "Josh Downs|player_reception_yds|under|35.5": {
-   "v": 40.7,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game."
-  },
-  "Kenneth Walker III|player_reception_yds|over|17.5": {
+  "Kenneth Walker III|player_reception_yds|over|14.5": {
    "v": 23.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 23.7 rec yds a game."
   },
-  "Kenneth Walker III|player_reception_yds|under|17.5": {
+  "Kenneth Walker III|player_reception_yds|under|14.5": {
    "v": 23.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 23.7 rec yds a game."
   },
-  "Konata Mumpfield|player_reception_yds|over|50.5": {
+  "Konata Mumpfield|player_reception_yds|over|45.5": {
    "v": 44.2,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 6 games this record is built from \u2014 44.2 rec yds a game."
   },
-  "Konata Mumpfield|player_reception_yds|under|50.5": {
+  "Konata Mumpfield|player_reception_yds|under|45.5": {
    "v": 44.2,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 6 games this record is built from \u2014 44.2 rec yds a game."
   },
-  "Konata Mumpfield|player_reception_yds|over|51.5": {
+  "Konata Mumpfield|player_reception_yds|over|46.5": {
    "v": 44.2,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 6 games this record is built from \u2014 44.2 rec yds a game."
   },
-  "Konata Mumpfield|player_reception_yds|under|51.5": {
+  "Konata Mumpfield|player_reception_yds|under|46.5": {
    "v": 44.2,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -688,29 +716,41 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 30 games this record is built from \u2014 20.6 rec yds a game."
   },
-  "Noah Gray|player_reception_yds|over|13.5": {
+  "Kyren Williams|player_reception_yds|over|19.5": {
+   "v": 20.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 30 games this record is built from \u2014 20.6 rec yds a game."
+  },
+  "Kyren Williams|player_reception_yds|under|19.5": {
+   "v": 20.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 30 games this record is built from \u2014 20.6 rec yds a game."
+  },
+  "Noah Gray|player_reception_yds|over|12.5": {
    "v": 18.4,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game."
   },
-  "Noah Gray|player_reception_yds|under|13.5": {
+  "Noah Gray|player_reception_yds|under|12.5": {
    "v": 18.4,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game."
   },
-  "Noah Gray|player_reception_yds|over|14.5": {
-   "v": 18.4,
+  "Rashee Rice|player_reception_yds|over|43.5": {
+   "v": 64.6,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game."
+   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
   },
-  "Noah Gray|player_reception_yds|under|14.5": {
-   "v": 18.4,
+  "Rashee Rice|player_reception_yds|under|43.5": {
+   "v": 64.6,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game."
+   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
   },
   "Rashee Rice|player_reception_yds|over|44.5": {
    "v": 64.6,
@@ -724,65 +764,41 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
   },
-  "Rashee Rice|player_reception_yds|over|46.5": {
-   "v": 64.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
-  },
-  "Rashee Rice|player_reception_yds|under|46.5": {
-   "v": 64.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
-  },
-  "Rashee Rice|player_reception_yds|over|47.5": {
-   "v": 64.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
-  },
-  "Rashee Rice|player_reception_yds|under|47.5": {
-   "v": 64.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game."
-  },
-  "Travis Kelce|player_reception_yds|over|49.5": {
+  "Travis Kelce|player_reception_yds|over|47.5": {
    "v": 54.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
   },
-  "Travis Kelce|player_reception_yds|under|49.5": {
+  "Travis Kelce|player_reception_yds|under|47.5": {
    "v": 54.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
   },
-  "Travis Kelce|player_reception_yds|over|51.5": {
+  "Travis Kelce|player_reception_yds|over|48.5": {
    "v": 54.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
   },
-  "Travis Kelce|player_reception_yds|under|51.5": {
+  "Travis Kelce|player_reception_yds|under|48.5": {
    "v": 54.7,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
   },
-  "Travis Kelce|player_reception_yds|over|52.5": {
-   "v": 54.7,
+  "Tyler Higbee|player_reception_yds|over|29.5": {
+   "v": 32.8,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
+   "n": "His own average over the 18 games this record is built from \u2014 32.8 rec yds a game."
   },
-  "Travis Kelce|player_reception_yds|under|52.5": {
-   "v": 54.7,
+  "Tyler Higbee|player_reception_yds|under|29.5": {
+   "v": 32.8,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game."
+   "n": "His own average over the 18 games this record is built from \u2014 32.8 rec yds a game."
   },
   "Xavier Worthy|player_reception_yds|over|18.5": {
    "v": 35.3,
@@ -796,17 +812,29 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 24 games this record is built from \u2014 35.3 rec yds a game."
   },
-  "Xavier Worthy|player_reception_yds|over|19.5": {
-   "v": 35.3,
-   "u": "rec yds",
+  "Colby Parkinson|player_receptions|over|2.5": {
+   "v": 3.1,
+   "u": "rec",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 24 games this record is built from \u2014 35.3 rec yds a game."
+   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
   },
-  "Xavier Worthy|player_reception_yds|under|19.5": {
-   "v": 35.3,
-   "u": "rec yds",
+  "Colby Parkinson|player_receptions|under|2.5": {
+   "v": 3.1,
+   "u": "rec",
    "b": "DESCRIPTIVE",
-   "n": "His own average over the 24 games this record is built from \u2014 35.3 rec yds a game."
+   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
+  },
+  "Colby Parkinson|player_receptions|over|3.5": {
+   "v": 3.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
+  },
+  "Colby Parkinson|player_receptions|under|3.5": {
+   "v": 3.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
   },
   "Josh Downs|player_receptions|over|3.5": {
    "v": 3.9,
@@ -832,13 +860,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 2.7 rec a game."
   },
-  "Konata Mumpfield|player_receptions|over|4.5": {
+  "Konata Mumpfield|player_receptions|over|3.5": {
    "v": 2.3,
    "u": "rec",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 6 games this record is built from \u2014 2.3 rec a game."
   },
-  "Konata Mumpfield|player_receptions|under|4.5": {
+  "Konata Mumpfield|player_receptions|under|3.5": {
    "v": 2.3,
    "u": "rec",
    "b": "DESCRIPTIVE",
@@ -880,6 +908,18 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 13 games this record is built from \u2014 5.6 rec a game."
   },
+  "Travis Kelce|player_receptions|over|3.5": {
+   "v": 4.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 4.4 rec a game."
+  },
+  "Travis Kelce|player_receptions|under|3.5": {
+   "v": 4.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 4.4 rec a game."
+  },
   "Travis Kelce|player_receptions|over|4.5": {
    "v": 4.4,
    "u": "rec",
@@ -891,6 +931,18 @@
    "u": "rec",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 4.4 rec a game."
+  },
+  "Tyler Higbee|player_receptions|over|3.5": {
+   "v": 2.9,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 2.9 rec a game."
+  },
+  "Tyler Higbee|player_receptions|under|3.5": {
+   "v": 2.9,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 2.9 rec a game."
   },
   "Xavier Worthy|player_receptions|over|2.5": {
    "v": 3.2,
@@ -904,25 +956,37 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 24 games this record is built from \u2014 3.2 rec a game."
   },
-  "Kenneth Walker III|player_rush_yds|over|66.5": {
+  "Kenneth Walker III|player_rush_yds|over|60.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
   },
-  "Kenneth Walker III|player_rush_yds|under|66.5": {
+  "Kenneth Walker III|player_rush_yds|under|60.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
   },
-  "Kenneth Walker III|player_rush_yds|over|67.5": {
+  "Kenneth Walker III|player_rush_yds|over|62.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
   },
-  "Kenneth Walker III|player_rush_yds|under|67.5": {
+  "Kenneth Walker III|player_rush_yds|under|62.5": {
+   "v": 87.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
+  },
+  "Kenneth Walker III|player_rush_yds|over|63.5": {
+   "v": 87.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
+  },
+  "Kenneth Walker III|player_rush_yds|under|63.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -964,6 +1028,18 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 31 games this record is built from \u2014 1.1 rush yds a game."
   },
+  "Patrick Mahomes|player_rush_yds|over|9.5": {
+   "v": 21.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 21.0 rush yds a game."
+  },
+  "Patrick Mahomes|player_rush_yds|under|9.5": {
+   "v": 21.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 21.0 rush yds a game."
+  },
   "Patrick Mahomes|player_rush_yds|over|10.5": {
    "v": 21.0,
    "u": "rush yds",
@@ -978,19 +1054,19 @@
   }
  },
  "name_match_rate": 0.96,
- "n_priced": 51,
+ "n_priced": 67,
  "single_day": true,
  "slate_date": "2026-12-03",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 51,
+ "n_on_slate_day": 67,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2026-12-03 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
  "empty_reason": null,
  "short_reason": null,
- "coverage": "51 priced football rows for 2026-12-03 across 1 board games; 25 shown.",
+ "coverage": "67 priced football rows for 2026-12-03 across 1 board games; 25 shown.",
  "calibration_warning": "This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 80-90%, those plays hit 40.8% (49 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 50.4% against a claimed 54.2% (-3.8 pts, n=226); 60-70 hit 46.4% against a claimed 63.1% (-16.7 pts, n=28). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 254 graded NFL plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": null,
@@ -1012,7 +1088,7 @@
    "book": "fanduel",
    "price": -114,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046070&selectionId=102817407",
-   "n_books": 1,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "why": [],
@@ -1028,114 +1104,6 @@
     "n": 3
    },
    "rank": 1
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Konata Mumpfield",
-   "market": "player_receptions",
-   "market_label": "Receptions",
-   "side": "under",
-   "line": 4.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -118,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897648%232387472649_13L88808Q1-2138696Q20",
-   "n_books": 3,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 63,
-   "raw": "6 of 6",
-   "record": "6 of 6",
-   "rate": 78,
-   "break_even": 54.1,
-   "edge": 8.9,
-   "season_detail": {
-    "h25": 1,
-    "n25": 1,
-    "h26": 5,
-    "n26": 5,
-    "w25": 0.444,
-    "p0": 0.673,
-    "weighted_n": 5.44,
-    "mean_all": 2.333
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 2.0,
-   "projection": 2.3,
-   "projection_unit": "rec",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 6 games this record is built from \u2014 2.3 rec a game.",
-   "why": [
-    "<b>Konata Mumpfield</b> went under 4.5 rec in <b>5 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 63.4,
-   "role": {
-    "snap": 0.6567,
-    "tgt_share": 0.1469,
-    "car": 0.0,
-    "n": 3
-   },
-   "rank": 2
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Konata Mumpfield",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "under",
-   "line": 51.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -109,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898152%232387502594_13L88808Q11751611336Q20",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 59,
-   "raw": "3 of 6",
-   "record": "3 of 6",
-   "rate": 56,
-   "break_even": 52.2,
-   "edge": 6.8,
-   "season_detail": {
-    "h25": 1,
-    "n25": 1,
-    "h26": 2,
-    "n26": 5,
-    "w25": 0.444,
-    "p0": 0.606,
-    "weighted_n": 5.44,
-    "mean_all": 44.167
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 10.0,
-   "projection": 44.2,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 6 games this record is built from \u2014 44.2 rec yds a game.",
-   "why": [
-    "<b>Konata Mumpfield</b> went under 51.5 rec yds in <b>2 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 59.0,
-   "role": {
-    "snap": 0.6567,
-    "tgt_share": 0.1469,
-    "car": 0.0,
-    "n": 3
-   },
-   "rank": 3
   },
   {
    "kind": "fb",
@@ -1169,7 +1137,185 @@
     "car": 20.7,
     "n": 3
    },
-   "rank": 4,
+   "rank": 2,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Konata Mumpfield",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "hardrockbet",
+   "price": 100,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8881247896853414293",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "4 of 6",
+   "record": "4 of 6",
+   "rate": 55,
+   "break_even": 50.0,
+   "edge": 8.0,
+   "season_detail": {
+    "h25": 1,
+    "n25": 1,
+    "h26": 3,
+    "n26": 5,
+    "w25": 0.444,
+    "p0": 0.518,
+    "weighted_n": 5.44,
+    "mean_all": 2.333
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.0,
+   "projection": 2.3,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 6 games this record is built from \u2014 2.3 rec a game.",
+   "why": [
+    "<b>Konata Mumpfield</b> went under 3.5 rec in <b>3 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 57.9,
+   "role": {
+    "snap": 0.6567,
+    "tgt_share": 0.1469,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 3
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Konata Mumpfield",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 46.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807367&selectionId=48013991",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "3 of 6",
+   "record": "3 of 6",
+   "rate": 53,
+   "break_even": 53.3,
+   "edge": 4.7,
+   "season_detail": {
+    "h25": 1,
+    "n25": 1,
+    "h26": 2,
+    "n26": 5,
+    "w25": 0.444,
+    "p0": 0.56,
+    "weighted_n": 5.44,
+    "mean_all": 44.167
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 10.0,
+   "projection": 44.2,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 6 games this record is built from \u2014 44.2 rec yds a game.",
+   "why": [
+    "<b>Konata Mumpfield</b> went under 46.5 rec yds in <b>2 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 57.5,
+   "role": {
+    "snap": 0.6567,
+    "tgt_share": 0.1469,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 4
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Tutu Atwell",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 0.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -188,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807382&selectionId=40916899",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 58,
+   "model_p": 58.1,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 65.3,
+   "edge": -7.3,
+   "role": {
+    "snap": 0.3567,
+    "tgt_share": 0.1196,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 5,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Xavier Smith",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 1.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -235,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630313969&selectionId=74182544",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 58,
+   "model_p": 57.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 70.1,
+   "edge": -12.1,
+   "role": {
+    "snap": 0.2633,
+    "tgt_share": 0.0415,
+    "car": 0.7,
+    "n": 3
+   },
+   "rank": 6,
    "below_price": true
   },
   {
@@ -1187,7 +1333,7 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -144,
+   "price": -176,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898180%232387450358_13L88808Q11045072483Q20",
    "n_books": 3,
    "clears_price_floor": true,
@@ -1196,15 +1342,15 @@
    "confidence": 56,
    "model_p": 55.7,
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 59.0,
-   "edge": -3.0,
+   "break_even": 63.8,
+   "edge": -7.8,
    "role": {
     "snap": 0.5367,
     "tgt_share": 0.1152,
     "car": 20.0,
     "n": 3
    },
-   "rank": 5,
+   "rank": 7,
    "below_price": true
   },
   {
@@ -1222,7 +1368,7 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -112,
+   "price": -109,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897614%232387466719_13L88808Q1-862874724Q20",
    "n_books": 3,
    "clears_price_floor": true,
@@ -1231,15 +1377,103 @@
    "confidence": 55,
    "model_p": 55.0,
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 52.8,
-   "edge": 2.2,
+   "break_even": 52.2,
+   "edge": 2.8,
    "role": {
     "snap": 0.8867,
     "tgt_share": 0.1544,
     "car": 20.7,
     "n": 3
    },
-   "rank": 6
+   "rank": 8
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Kenneth Walker III",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 14.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046073&selectionId=40975102",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "13 of 18",
+   "record": "13 of 18",
+   "rate": 63,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 8,
+    "n25": 10,
+    "h26": 5,
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.585,
+    "weighted_n": 11.33,
+    "mean_all": 23.722
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 25.5,
+   "projection": 23.7,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 23.7 rec yds a game.",
+   "why": [
+    "<b>Kenneth Walker III</b> went over 14.5 rec yds in <b>5 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 55.0,
+   "role": {
+    "snap": 0.7333,
+    "tgt_share": 0.1419,
+    "car": 17.7,
+    "n": 3
+   },
+   "rank": 9
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Tutu Atwell",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 7.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807366&selectionId=40916899",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 55,
+   "model_p": 55.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 1.7,
+   "role": {
+    "snap": 0.3567,
+    "tgt_share": 0.1196,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 10
   },
   {
    "kind": "fb",
@@ -1255,9 +1489,9 @@
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -136,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897936%232387450686_13L88808Q1-1669482518Q20",
+   "book": "fanduel",
+   "price": -122,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807385&selectionId=40915505",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
@@ -1265,15 +1499,15 @@
    "raw": "12 of 20",
    "record": "12 of 20",
    "rate": 71,
-   "break_even": 57.6,
-   "edge": -2.6,
+   "break_even": 55.0,
+   "edge": 0.0,
    "season_detail": {
     "h25": 5,
     "n25": 9,
     "h26": 7,
     "n26": 11,
     "w25": 0.267,
-    "p0": 0.799,
+    "p0": 0.798,
     "weighted_n": 13.4,
     "mean_all": 1.85
    },
@@ -1293,7 +1527,62 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 7,
+   "rank": 11,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Colby Parkinson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "hardrockbet",
+   "price": -170,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/1643873869349650843",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "12 of 21",
+   "record": "12 of 21",
+   "rate": 60,
+   "break_even": 63.0,
+   "edge": -8.0,
+   "season_detail": {
+    "h25": 7,
+    "n25": 13,
+    "h26": 5,
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.602,
+    "weighted_n": 12.33,
+    "mean_all": 3.143
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 3.38,
+   "projection": 3.1,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 21 games this record is built from \u2014 3.1 rec a game.",
+   "why": [
+    "<b>Colby Parkinson</b> went under 3.5 rec in <b>5 of 8 games</b> in 2026 and 7 of 13 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 55.2,
+   "role": {
+    "snap": 0.7533,
+    "tgt_share": 0.0899,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 12,
    "below_price": true
   },
   {
@@ -1311,7 +1600,7 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "fanduel",
-   "price": 136,
+   "price": 154,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629805030&selectionId=11889883",
    "n_books": 3,
    "clears_price_floor": true,
@@ -1320,8 +1609,8 @@
    "raw": "10 of 31",
    "record": "10 of 31",
    "rate": 55,
-   "break_even": 42.4,
-   "edge": 11.6,
+   "break_even": 39.4,
+   "edge": 14.6,
    "season_detail": {
     "h25": 7,
     "n25": 20,
@@ -1348,61 +1637,95 @@
     "car": 1.3,
     "n": 3
    },
-   "rank": 8
+   "rank": 13
   },
   {
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kenneth Walker III",
+   "player": "Xavier Smith",
    "market": "player_reception_yds",
    "market_label": "Receiving yards",
-   "side": "over",
-   "line": 17.5,
+   "side": "under",
+   "line": 9.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -109,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898858%232387676272_13L88808Q1-1870021895Q20",
+   "price": -107,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897928%232389862101_13L88808Q1-693409088Q20",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 54,
+   "model_p": 53.7,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 51.7,
+   "edge": 2.3,
+   "role": {
+    "snap": 0.2633,
+    "tgt_share": 0.0415,
+    "car": 0.7,
+    "n": 3
+   },
+   "rank": 14
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Josh Downs",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 36.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "draftkings",
+   "price": -110,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897426%232388480716_13L88808Q1582081354Q20",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
-   "raw": "12 of 18",
-   "record": "12 of 18",
-   "rate": 56,
-   "break_even": 52.2,
-   "edge": 1.8,
+   "raw": "9 of 22",
+   "record": "9 of 22",
+   "rate": 43,
+   "break_even": 52.4,
+   "edge": 1.6,
    "season_detail": {
-    "h25": 8,
-    "n25": 10,
+    "h25": 5,
+    "n25": 13,
     "h26": 4,
-    "n26": 8,
-    "w25": 0.333,
-    "p0": 0.531,
-    "weighted_n": 11.33,
-    "mean_all": 23.722
+    "n26": 9,
+    "w25": 0.308,
+    "p0": 0.436,
+    "weighted_n": 13.0,
+    "mean_all": 40.682
    },
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 25.5,
-   "projection": 23.7,
+   "own_mean": 41.62,
+   "projection": 40.7,
    "projection_unit": "rec yds",
    "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 18 games this record is built from \u2014 23.7 rec yds a game.",
+   "projection_note": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game.",
    "why": [
-    "<b>Kenneth Walker III</b> went over 17.5 rec yds in <b>4 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps."
+    "<b>Josh Downs</b> went under 36.5 rec yds in <b>4 of 9 games</b> in 2026 and 5 of 13 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 53.6,
+   "model_p": 53.8,
    "role": {
-    "snap": 0.7333,
-    "tgt_share": 0.1419,
-    "car": 17.7,
+    "snap": 0.2367,
+    "tgt_share": 0.1432,
+    "car": 0.0,
     "n": 3
    },
-   "rank": 9
+   "rank": 15
   },
   {
    "kind": "fb",
@@ -1412,31 +1735,31 @@
    "market": "player_rush_yds",
    "market_label": "Rushing yards",
    "side": "over",
-   "line": 38.5,
+   "line": 39.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -109,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897958%232387643037_13L88808Q11599198996Q20",
-   "n_books": 2,
+   "price": -110,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897958%232388966641_13L88808Q1668282432Q20",
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
-   "raw": "29 of 30",
-   "record": "29 of 30",
-   "rate": 86,
-   "break_even": 52.2,
-   "edge": 1.8,
+   "raw": "28 of 30",
+   "record": "28 of 30",
+   "rate": 85,
+   "break_even": 52.4,
+   "edge": 1.6,
    "season_detail": {
-    "h25": 20,
+    "h25": 19,
     "n25": 20,
     "h26": 9,
     "n26": 10,
     "w25": 0.286,
-    "p0": 0.761,
+    "p0": 0.75,
     "weighted_n": 15.71,
     "mean_all": 68.367
    },
@@ -1447,16 +1770,16 @@
    "projection_basis": "DESCRIPTIVE",
    "projection_note": "His own average over the 30 games this record is built from \u2014 68.4 rush yds a game.",
    "why": [
-    "<b>Kyren Williams</b> went over 38.5 rush yds in <b>9 of 10 games</b> in 2026 and 20 of 20 in 2025, when he played at least half the snaps."
+    "<b>Kyren Williams</b> went over 39.5 rush yds in <b>9 of 10 games</b> in 2026 and 19 of 20 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 54.5,
+   "model_p": 54.0,
    "role": {
     "snap": 0.5467,
     "tgt_share": 0.176,
     "car": 13.0,
     "n": 3
    },
-   "rank": 10
+   "rank": 16
   },
   {
    "kind": "fb",
@@ -1473,24 +1796,24 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -109,
+   "price": -110,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897146%232387672354_13L88808Q11058898978Q20",
-   "n_books": 3,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
    "raw": "10 of 25",
    "record": "10 of 25",
    "rate": 47,
-   "break_even": 52.2,
-   "edge": 1.8,
+   "break_even": 52.4,
+   "edge": 1.6,
    "season_detail": {
     "h25": 4,
     "n25": 14,
     "h26": 6,
     "n26": 11,
     "w25": 0.267,
-    "p0": 0.45,
+    "p0": 0.449,
     "weighted_n": 14.73,
     "mean_all": 20.96
    },
@@ -1510,17 +1833,71 @@
     "car": 1.7,
     "n": 3
    },
-   "rank": 11
+   "rank": 17
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Noah Gray",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 12.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807369&selectionId=40915505",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "12 of 20",
+   "record": "12 of 20",
+   "rate": 70,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 5,
+    "n25": 9,
+    "h26": 7,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.78,
+    "weighted_n": 13.4,
+    "mean_all": 18.4
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 14.89,
+   "projection": 18.4,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game.",
+   "why": [
+    "<b>Noah Gray</b> went over 12.5 rec yds in <b>7 of 11 games</b> in 2026 and 5 of 9 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 53.5,
+   "role": {
+    "snap": 0.6933,
+    "tgt_share": 0.1111,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 18
   },
   {
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Josh Downs",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
+   "market": "player_receptions",
+   "market_label": "Receptions",
    "side": "under",
-   "line": 35.5,
+   "line": 3.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
@@ -1528,53 +1905,53 @@
    "commence": "2026-12-04T01:15:00Z",
    "book": "fanduel",
    "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807371&selectionId=41178411",
-   "n_books": 2,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807387&selectionId=41178411",
+   "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
-   "raw": "9 of 22",
-   "record": "9 of 22",
-   "rate": 43,
+   "raw": "10 of 22",
+   "record": "10 of 22",
+   "rate": 51,
    "break_even": 53.3,
    "edge": 0.7,
    "season_detail": {
     "h25": 5,
     "n25": 13,
-    "h26": 4,
+    "h26": 5,
     "n26": 9,
     "w25": 0.308,
-    "p0": 0.428,
+    "p0": 0.518,
     "weighted_n": 13.0,
-    "mean_all": 40.682
+    "mean_all": 3.909
    },
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 41.62,
-   "projection": 40.7,
-   "projection_unit": "rec yds",
+   "own_mean": 4.08,
+   "projection": 3.9,
+   "projection_unit": "rec",
    "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 22 games this record is built from \u2014 40.7 rec yds a game.",
+   "projection_note": "His own average over the 22 games this record is built from \u2014 3.9 rec a game.",
    "why": [
-    "<b>Josh Downs</b> went under 35.5 rec yds in <b>4 of 9 games</b> in 2026 and 5 of 13 in 2025, when he played at least half the snaps."
+    "<b>Josh Downs</b> went under 3.5 rec in <b>5 of 9 games</b> in 2026 and 5 of 13 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 53.5,
+   "model_p": 54.0,
    "role": {
     "snap": 0.2367,
     "tgt_share": 0.1432,
     "car": 0.0,
     "n": 3
    },
-   "rank": 12
+   "rank": 19
   },
   {
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Travis Kelce",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "under",
-   "line": 52.5,
+   "player": "Kenneth Walker III",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 60.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
@@ -1582,43 +1959,98 @@
    "commence": "2026-12-04T01:15:00Z",
    "book": "fanduel",
    "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807373&selectionId=11802405",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046069&selectionId=40975102",
    "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
-   "raw": "11 of 27",
-   "record": "11 of 27",
-   "rate": 51,
+   "raw": "13 of 18",
+   "record": "13 of 18",
+   "rate": 65,
    "break_even": 53.3,
    "edge": 0.7,
    "season_detail": {
-    "h25": 9,
-    "n25": 17,
-    "h26": 2,
-    "n26": 10,
-    "w25": 0.286,
-    "p0": 0.764,
-    "weighted_n": 14.86,
-    "mean_all": 54.741
+    "h25": 6,
+    "n25": 10,
+    "h26": 7,
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.505,
+    "weighted_n": 11.33,
+    "mean_all": 87.167
    },
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 50.06,
-   "projection": 54.7,
-   "projection_unit": "rec yds",
+   "own_mean": 69.7,
+   "projection": 87.2,
+   "projection_unit": "rush yds",
    "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game.",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game.",
    "why": [
-    "<b>Travis Kelce</b> went under 52.5 rec yds in <b>2 of 10 games</b> in 2026 and 9 of 17 in 2025, when he played at least half the snaps."
+    "<b>Kenneth Walker III</b> went over 60.5 rush yds in <b>7 of 8 games</b> in 2026 and 6 of 10 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 53.7,
+   "model_p": 53.8,
    "role": {
-    "snap": 0.6067,
-    "tgt_share": 0.1666,
+    "snap": 0.7333,
+    "tgt_share": 0.1419,
+    "car": 17.7,
+    "n": 3
+   },
+   "rank": 20
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Tyler Higbee",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "draftkings",
+   "price": -143,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897229%232387468428_13L88808Q1-616481466Q20",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "11 of 18",
+   "record": "11 of 18",
+   "rate": 59,
+   "break_even": 58.8,
+   "edge": -4.8,
+   "season_detail": {
+    "h25": 6,
+    "n25": 9,
+    "h26": 5,
+    "n26": 9,
+    "w25": 0.308,
+    "p0": 0.602,
+    "weighted_n": 11.77,
+    "mean_all": 2.944
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.56,
+   "projection": 2.9,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 2.9 rec a game.",
+   "why": [
+    "<b>Tyler Higbee</b> went under 3.5 rec in <b>5 of 9 games</b> in 2026 and 6 of 9 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 54.1,
+   "role": {
+    "snap": 0.66,
+    "tgt_share": 0.1396,
     "car": 0.0,
     "n": 3
    },
-   "rank": 13
+   "rank": 21,
+   "below_price": true
   },
   {
    "kind": "fb",
@@ -1634,18 +2066,18 @@
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -135,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897797%232387518331_13L88808Q1-2138696Q20",
-   "n_books": 3,
+   "book": "fanduel",
+   "price": -154,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807389&selectionId=11802405",
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
    "raw": "16 of 27",
    "record": "16 of 27",
    "rate": 69,
-   "break_even": 57.4,
-   "edge": -3.4,
+   "break_even": 60.6,
+   "edge": -6.6,
    "season_detail": {
     "h25": 9,
     "n25": 17,
@@ -1672,162 +2104,72 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 14,
+   "rank": 22,
    "below_price": true
   },
   {
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Josh Downs",
+   "player": "Kenneth Walker III",
    "market": "player_receptions",
    "market_label": "Receptions",
-   "side": "under",
-   "line": 3.5,
+   "side": "over",
+   "line": 2.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -146,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897912%232387449111_13L88808Q1-616481466Q20",
+   "book": "fanduel",
+   "price": -108,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046077&selectionId=40975102",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
-   "confidence": 54,
-   "raw": "10 of 22",
-   "record": "10 of 22",
-   "rate": 51,
-   "break_even": 59.3,
-   "edge": -5.3,
+   "confidence": 53,
+   "raw": "10 of 18",
+   "record": "10 of 18",
+   "rate": 57,
+   "break_even": 51.9,
+   "edge": 1.1,
    "season_detail": {
     "h25": 5,
-    "n25": 13,
+    "n25": 10,
     "h26": 5,
-    "n26": 9,
-    "w25": 0.308,
-    "p0": 0.519,
-    "weighted_n": 13.0,
-    "mean_all": 3.909
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.559,
+    "weighted_n": 11.33,
+    "mean_all": 2.722
    },
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 4.08,
-   "projection": 3.9,
+   "own_mean": 2.3,
+   "projection": 2.7,
    "projection_unit": "rec",
    "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 22 games this record is built from \u2014 3.9 rec a game.",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 2.7 rec a game.",
    "why": [
-    "<b>Josh Downs</b> went under 3.5 rec in <b>5 of 9 games</b> in 2026 and 5 of 13 in 2025, when he played at least half the snaps."
+    "<b>Kenneth Walker III</b> went over 2.5 rec in <b>5 of 8 games</b> in 2026 and 5 of 10 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 54.0,
+   "model_p": 53.4,
    "role": {
-    "snap": 0.2367,
-    "tgt_share": 0.1432,
-    "car": 0.0,
+    "snap": 0.7333,
+    "tgt_share": 0.1419,
+    "car": 17.7,
     "n": 3
    },
-   "rank": 15,
-   "below_price": true
+   "rank": 23
   },
   {
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Noah Gray",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "over",
-   "line": 13.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -110,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897368%232387670872_13L88808Q11047375050Q20",
-   "n_books": 2,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 53,
-   "raw": "12 of 20",
-   "record": "12 of 20",
-   "rate": 69,
-   "break_even": 52.4,
-   "edge": 0.6,
-   "season_detail": {
-    "h25": 5,
-    "n25": 9,
-    "h26": 7,
-    "n26": 11,
-    "w25": 0.267,
-    "p0": 0.762,
-    "weighted_n": 13.4,
-    "mean_all": 18.4
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 14.89,
-   "projection": 18.4,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 20 games this record is built from \u2014 18.4 rec yds a game.",
-   "why": [
-    "<b>Noah Gray</b> went over 13.5 rec yds in <b>7 of 11 games</b> in 2026 and 5 of 9 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 53.0,
-   "role": {
-    "snap": 0.6933,
-    "tgt_share": 0.1111,
-    "car": 0.0,
-    "n": 3
-   },
-   "rank": 16
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Tutu Atwell",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "over",
-   "line": 11.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -113,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897238%232389129624_13L88808Q11960963348Q20",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "why": [],
-   "confidence": 53,
-   "model_p": 52.8,
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 53.1,
-   "edge": -0.1,
-   "role": {
-    "snap": 0.3567,
-    "tgt_share": 0.1196,
-    "car": 0.0,
-    "n": 3
-   },
-   "rank": 17,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Rashee Rice",
+   "player": "Travis Kelce",
    "market": "player_reception_yds",
    "market_label": "Receiving yards",
    "side": "under",
-   "line": 47.5,
+   "line": 48.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
@@ -1835,43 +2177,43 @@
    "commence": "2026-12-04T01:15:00Z",
    "book": "fanduel",
    "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807370&selectionId=48551004",
-   "n_books": 1,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807373&selectionId=11802405",
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 53,
-   "raw": "4 of 13",
-   "record": "4 of 13",
-   "rate": 46,
+   "raw": "11 of 27",
+   "record": "11 of 27",
+   "rate": 50,
    "break_even": 53.3,
    "edge": -0.3,
    "season_detail": {
-    "h25": 2,
-    "n25": 7,
+    "h25": 9,
+    "n25": 17,
     "h26": 2,
-    "n26": 6,
-    "w25": 0.4,
-    "p0": 0.569,
-    "weighted_n": 8.8,
-    "mean_all": 64.615
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.736,
+    "weighted_n": 14.86,
+    "mean_all": 54.741
    },
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 75.57,
-   "projection": 64.6,
+   "own_mean": 50.06,
+   "projection": 54.7,
    "projection_unit": "rec yds",
    "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 13 games this record is built from \u2014 64.6 rec yds a game.",
+   "projection_note": "His own average over the 27 games this record is built from \u2014 54.7 rec yds a game.",
    "why": [
-    "<b>Rashee Rice</b> went under 47.5 rec yds in <b>2 of 6 games</b> in 2026 and 2 of 7 in 2025, when he played at least half the snaps."
+    "<b>Travis Kelce</b> went under 48.5 rec yds in <b>2 of 10 games</b> in 2026 and 9 of 17 in 2025, when he played at least half the snaps."
    ],
-   "model_p": 52.7,
+   "model_p": 52.6,
    "role": {
-    "snap": 0.54,
-    "tgt_share": 0.1742,
+    "snap": 0.6067,
+    "tgt_share": 0.1666,
     "car": 0.0,
     "n": 3
    },
-   "rank": 18,
+   "rank": 24,
    "below_price": true
   },
   {
@@ -1889,7 +2231,7 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -122,
+   "price": -138,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897237%232387447841_13L88808Q1-616481466Q20",
    "n_books": 3,
    "clears_price_floor": true,
@@ -1898,8 +2240,8 @@
    "raw": "25 of 30",
    "record": "25 of 30",
    "rate": 72,
-   "break_even": 55.0,
-   "edge": -2.0,
+   "break_even": 58.0,
+   "edge": -5.0,
    "season_detail": {
     "h25": 18,
     "n25": 20,
@@ -1926,316 +2268,6 @@
     "car": 13.0,
     "n": 3
    },
-   "rank": 19,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kenneth Walker III",
-   "market": "player_receptions",
-   "market_label": "Receptions",
-   "side": "over",
-   "line": 2.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -125,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898822%232387454624_13L88808Q1-2107084182Q20",
-   "n_books": 3,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 53,
-   "raw": "10 of 18",
-   "record": "10 of 18",
-   "rate": 57,
-   "break_even": 55.6,
-   "edge": -2.6,
-   "season_detail": {
-    "h25": 5,
-    "n25": 10,
-    "h26": 5,
-    "n26": 8,
-    "w25": 0.333,
-    "p0": 0.56,
-    "weighted_n": 11.33,
-    "mean_all": 2.722
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 2.3,
-   "projection": 2.7,
-   "projection_unit": "rec",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 18 games this record is built from \u2014 2.7 rec a game.",
-   "why": [
-    "<b>Kenneth Walker III</b> went over 2.5 rec in <b>5 of 8 games</b> in 2026 and 5 of 10 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 53.4,
-   "role": {
-    "snap": 0.7333,
-    "tgt_share": 0.1419,
-    "car": 17.7,
-    "n": 3
-   },
-   "rank": 20,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Blake Corum",
-   "market": "player_rush_yds",
-   "market_label": "Rushing yards",
-   "side": "under",
-   "line": 74.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -112,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897655%232387654166_13L88808Q11973402076Q20",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "why": [],
-   "confidence": 52,
-   "model_p": 51.7,
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 52.8,
-   "edge": -0.8,
-   "role": {
-    "snap": 0.5367,
-    "tgt_share": 0.1152,
-    "car": 20.0,
-    "n": 3
-   },
-   "rank": 21,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kenneth Walker III",
-   "market": "player_rush_yds",
-   "market_label": "Rushing yards",
-   "side": "over",
-   "line": 66.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -112,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898838%232388780217_13L88808Q1-1329528237Q20",
-   "n_books": 2,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 52,
-   "raw": "12 of 18",
-   "record": "12 of 18",
-   "rate": 60,
-   "break_even": 52.8,
-   "edge": -0.8,
-   "season_detail": {
-    "h25": 5,
-    "n25": 10,
-    "h26": 7,
-    "n26": 8,
-    "w25": 0.333,
-    "p0": 0.445,
-    "weighted_n": 11.33,
-    "mean_all": 87.167
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 69.7,
-   "projection": 87.2,
-   "projection_unit": "rush yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game.",
-   "why": [
-    "<b>Kenneth Walker III</b> went over 66.5 rush yds in <b>7 of 8 games</b> in 2026 and 5 of 10 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 51.8,
-   "role": {
-    "snap": 0.7333,
-    "tgt_share": 0.1419,
-    "car": 17.7,
-    "n": 3
-   },
-   "rank": 22,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Matthew Stafford",
-   "market": "player_pass_yds",
-   "market_label": "Passing yards",
-   "side": "over",
-   "line": 210.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -113,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898120%232388672947_13L88808Q1213084707Q20",
-   "n_books": 3,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 52,
-   "raw": "23 of 31",
-   "record": "23 of 31",
-   "rate": 63,
-   "break_even": 53.1,
-   "edge": -1.1,
-   "season_detail": {
-    "h25": 16,
-    "n25": 20,
-    "h26": 7,
-    "n26": 11,
-    "w25": 0.267,
-    "p0": 0.557,
-    "weighted_n": 16.33,
-    "mean_all": 271.161
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 282.15,
-   "projection": 271.2,
-   "projection_unit": "pass yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 31 games this record is built from \u2014 271.2 pass yds a game.",
-   "why": [
-    "<b>Matthew Stafford</b> went over 210.5 pass yds in <b>7 of 11 games</b> in 2026 and 16 of 20 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 51.5,
-   "role": {
-    "snap": 1.0,
-    "tgt_share": 0.0,
-    "car": 1.3,
-    "n": 3
-   },
-   "rank": 23,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kyren Williams",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "over",
-   "line": 18.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -113,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897534%232387769017_13L88808Q1-1008436097Q20",
-   "n_books": 3,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 52,
-   "raw": "11 of 30",
-   "record": "11 of 30",
-   "rate": 46,
-   "break_even": 53.1,
-   "edge": -1.1,
-   "season_detail": {
-    "h25": 6,
-    "n25": 20,
-    "h26": 5,
-    "n26": 10,
-    "w25": 0.286,
-    "p0": 0.502,
-    "weighted_n": 15.71,
-    "mean_all": 20.6
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 17.55,
-   "projection": 20.6,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 30 games this record is built from \u2014 20.6 rec yds a game.",
-   "why": [
-    "<b>Kyren Williams</b> went over 18.5 rec yds in <b>5 of 10 games</b> in 2026 and 6 of 20 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 52.2,
-   "role": {
-    "snap": 0.5467,
-    "tgt_share": 0.176,
-    "car": 13.0,
-    "n": 3
-   },
-   "rank": 24,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Xavier Worthy",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "over",
-   "line": 18.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -115,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897173%232387622754_13L88808Q1-1008436097Q20",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 52,
-   "raw": "18 of 24",
-   "record": "18 of 24",
-   "rate": 71,
-   "break_even": 53.5,
-   "edge": -1.5,
-   "season_detail": {
-    "h25": 12,
-    "n25": 13,
-    "h26": 6,
-    "n26": 11,
-    "w25": 0.267,
-    "p0": 0.806,
-    "weighted_n": 14.47,
-    "mean_all": 35.333
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 40.92,
-   "projection": 35.3,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 24 games this record is built from \u2014 35.3 rec yds a game.",
-   "why": [
-    "<b>Xavier Worthy</b> went over 18.5 rec yds in <b>6 of 11 games</b> in 2026 and 12 of 13 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 51.8,
-   "role": {
-    "snap": 0.7733,
-    "tgt_share": 0.1021,
-    "car": 0.0,
-    "n": 3
-   },
    "rank": 25,
    "below_price": true
   }
@@ -2249,28 +2281,28 @@
    "market": "player_rush_yds",
    "market_label": "Rushing yards",
    "side": "over",
-   "line": 20.5,
+   "line": 21.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "fanduel",
-   "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046070&selectionId=102817407",
+   "book": "draftkings",
+   "price": -109,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897934%232388854032_13L88808Q1224673408Q20",
    "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "why": [
     "Over his last 3 games he has played 89% of the snaps and 20.7 carries a game.",
     "The Los Angeles Rams allow 68.5 rushing yards a game to running backs (3rd fewest of 32).",
-    "The model gives it <b>64%</b>; at -114 it needs 53.3% to pay."
+    "The model gives it <b>63%</b>; at -109 it needs 52.2% to pay."
    ],
-   "confidence": 64,
-   "model_p": 63.7,
+   "confidence": 63,
+   "model_p": 63.0,
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 53.3,
-   "edge": 10.7,
+   "break_even": 52.2,
+   "edge": 10.8,
    "role": {
     "snap": 0.8867,
     "tgt_share": 0.1544,
@@ -2288,31 +2320,31 @@
    "market": "player_receptions",
    "market_label": "Receptions",
    "side": "under",
-   "line": 4.5,
+   "line": 3.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -118,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897648%232387472649_13L88808Q1-2138696Q20",
+   "book": "hardrockbet",
+   "price": 100,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8881247896853414293",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
-   "confidence": 63,
-   "raw": "6 of 6",
-   "record": "6 of 6",
-   "rate": 78,
-   "break_even": 54.1,
-   "edge": 8.9,
+   "confidence": 58,
+   "raw": "4 of 6",
+   "record": "4 of 6",
+   "rate": 55,
+   "break_even": 50.0,
+   "edge": 8.0,
    "season_detail": {
     "h25": 1,
     "n25": 1,
-    "h26": 5,
+    "h26": 3,
     "n26": 5,
     "w25": 0.444,
-    "p0": 0.673,
+    "p0": 0.518,
     "weighted_n": 5.44,
     "mean_all": 2.333
    },
@@ -2324,11 +2356,11 @@
    "projection_note": "His own average over the 6 games this record is built from \u2014 2.3 rec a game.",
    "why": [
     "Over his last 3 games he has played 66% of the snaps and 15% of the team's targets.",
-    "<b>Konata Mumpfield</b> went under 4.5 rec in <b>5 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps.",
+    "<b>Konata Mumpfield</b> went under 3.5 rec in <b>3 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps.",
     "The Kansas City Chiefs allow 9.3 catches a game to wide receivers (3rd fewest of 32).",
-    "The model gives it <b>63%</b>; at -118 it needs 54.1% to pay."
+    "The model gives it <b>58%</b>; at +100 it needs 50% to pay."
    ],
-   "model_p": 63.4,
+   "model_p": 57.9,
    "role": {
     "snap": 0.6567,
     "tgt_share": 0.1469,
@@ -2337,7 +2369,7 @@
    },
    "rank": 2,
    "why_card": [
-    "<b>Konata Mumpfield</b> went under 4.5 rec in <b>5 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
+    "<b>Konata Mumpfield</b> went under 3.5 rec in <b>3 of 5 games</b> in 2026 and 1 of 1 in 2025, when he played at least half the snaps."
    ]
   },
   {
@@ -2348,31 +2380,31 @@
    "market": "player_reception_yds",
    "market_label": "Receiving yards",
    "side": "over",
-   "line": 17.5,
+   "line": 14.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "draftkings",
-   "price": -109,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393898858%232387676272_13L88808Q1-1870021895Q20",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046073&selectionId=40975102",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
-   "confidence": 54,
-   "raw": "12 of 18",
-   "record": "12 of 18",
-   "rate": 56,
-   "break_even": 52.2,
-   "edge": 1.8,
+   "confidence": 55,
+   "raw": "13 of 18",
+   "record": "13 of 18",
+   "rate": 63,
+   "break_even": 53.3,
+   "edge": 1.7,
    "season_detail": {
     "h25": 8,
     "n25": 10,
-    "h26": 4,
+    "h26": 5,
     "n26": 8,
     "w25": 0.333,
-    "p0": 0.531,
+    "p0": 0.585,
     "weighted_n": 11.33,
     "mean_all": 23.722
    },
@@ -2384,11 +2416,11 @@
    "projection_note": "His own average over the 18 games this record is built from \u2014 23.7 rec yds a game.",
    "why": [
     "Over his last 3 games he has played 73% of the snaps and 14% of the team's targets.",
-    "<b>Kenneth Walker III</b> went over 17.5 rec yds in <b>4 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps.",
+    "<b>Kenneth Walker III</b> went over 14.5 rec yds in <b>5 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps.",
     "The Los Angeles Rams allow 39.9 receiving yards a game to running backs (4th most of 32).",
-    "The model gives it <b>54%</b>; at -109 it needs 52.2% to pay."
+    "The model gives it <b>55%</b>; at -114 it needs 53.3% to pay."
    ],
-   "model_p": 53.6,
+   "model_p": 55.0,
    "role": {
     "snap": 0.7333,
     "tgt_share": 0.1419,
@@ -2397,8 +2429,47 @@
    },
    "rank": 3,
    "why_card": [
-    "<b>Kenneth Walker III</b> went over 17.5 rec yds in <b>4 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps."
+    "<b>Kenneth Walker III</b> went over 14.5 rec yds in <b>5 of 8 games</b> in 2026 and 8 of 10 in 2025, when he played at least half the snaps."
    ]
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Xavier Smith",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 9.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "draftkings",
+   "price": -107,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897928%232389862101_13L88808Q1-693409088Q20",
+   "n_books": 3,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "Over his last 3 games he has played 26% of the snaps and 4% of the team's targets.",
+    "The Kansas City Chiefs allow 113.1 receiving yards a game to wide receivers (3rd fewest of 32).",
+    "The model gives it <b>54%</b>; at -107 it needs 51.7% to pay."
+   ],
+   "confidence": 54,
+   "model_p": 53.7,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 51.7,
+   "edge": 2.3,
+   "role": {
+    "snap": 0.2633,
+    "tgt_share": 0.0415,
+    "car": 0.7,
+    "n": 3
+   },
+   "rank": 4,
+   "why_card": []
   },
   {
    "kind": "fb",
@@ -2408,31 +2479,31 @@
    "market": "player_rush_yds",
    "market_label": "Rushing yards",
    "side": "over",
-   "line": 38.5,
+   "line": 39.5,
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "game_id": "06e52a676b516186989e3b181a37c8a7",
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "draftkings",
-   "price": -109,
-   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897958%232387643037_13L88808Q11599198996Q20",
-   "n_books": 2,
+   "price": -110,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897958%232388966641_13L88808Q1668282432Q20",
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
-   "raw": "29 of 30",
-   "record": "29 of 30",
-   "rate": 86,
-   "break_even": 52.2,
-   "edge": 1.8,
+   "raw": "28 of 30",
+   "record": "28 of 30",
+   "rate": 85,
+   "break_even": 52.4,
+   "edge": 1.6,
    "season_detail": {
-    "h25": 20,
+    "h25": 19,
     "n25": 20,
     "h26": 9,
     "n26": 10,
     "w25": 0.286,
-    "p0": 0.761,
+    "p0": 0.75,
     "weighted_n": 15.71,
     "mean_all": 68.367
    },
@@ -2444,20 +2515,20 @@
    "projection_note": "His own average over the 30 games this record is built from \u2014 68.4 rush yds a game.",
    "why": [
     "Over his last 3 games he has played 55% of the snaps and 13 carries a game.",
-    "<b>Kyren Williams</b> went over 38.5 rush yds in <b>9 of 10 games</b> in 2026 and 20 of 20 in 2025, when he played at least half the snaps.",
+    "<b>Kyren Williams</b> went over 39.5 rush yds in <b>9 of 10 games</b> in 2026 and 19 of 20 in 2025, when he played at least half the snaps.",
     "The Kansas City Chiefs allow 76.5 rushing yards a game to running backs (7th fewest of 32).",
-    "The model gives it <b>54%</b>; at -109 it needs 52.2% to pay."
+    "The model gives it <b>54%</b>; at -110 it needs 52.4% to pay."
    ],
-   "model_p": 54.5,
+   "model_p": 54.0,
    "role": {
     "snap": 0.5467,
     "tgt_share": 0.176,
     "car": 13.0,
     "n": 3
    },
-   "rank": 4,
+   "rank": 5,
    "why_card": [
-    "<b>Kyren Williams</b> went over 38.5 rush yds in <b>9 of 10 games</b> in 2026 and 20 of 20 in 2025, when he played at least half the snaps."
+    "<b>Kyren Williams</b> went over 39.5 rush yds in <b>9 of 10 games</b> in 2026 and 19 of 20 in 2025, when he played at least half the snaps."
    ]
   },
   {
@@ -2475,7 +2546,7 @@
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
    "book": "fanduel",
-   "price": 102,
+   "price": 116,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804803&selectionId=16593717",
    "n_books": 3,
    "clears_price_floor": true,
@@ -2484,8 +2555,8 @@
    "raw": "13 of 25",
    "record": "13 of 25",
    "rate": 55,
-   "break_even": 49.5,
-   "edge": 1.5,
+   "break_even": 46.3,
+   "edge": 4.7,
    "season_detail": {
     "h25": 5,
     "n25": 14,
@@ -2506,7 +2577,7 @@
     "Over his last 3 games he has played 93% of the snaps.",
     "<b>Patrick Mahomes</b> went over 1.5 pass TD in <b>8 of 11 games</b> in 2026 and 5 of 14 in 2025, when he played at least half the snaps.",
     "The Los Angeles Rams allow 1.1 passing TDs a game to quarterbacks (5th fewest of 32).",
-    "The model gives it <b>51%</b>; at +102 it needs 49.5% to pay."
+    "The model gives it <b>51%</b>; at +116 it needs 46.3% to pay."
    ],
    "model_p": 50.8,
    "role": {
@@ -2515,7 +2586,7 @@
     "car": 1.7,
     "n": 3
    },
-   "rank": 5,
+   "rank": 6,
    "why_card": [
     "<b>Patrick Mahomes</b> went over 1.5 pass TD in <b>8 of 11 games</b> in 2026 and 5 of 14 in 2025, when he played at least half the snaps."
    ]
