@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
  "league": "nfl",
- "generated_at": "2026-12-02T13:27:46Z",
+ "generated_at": "2026-12-02T15:04:10Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
- "odds_pulled_at": "2026-12-02T11:13:20Z",
+ "odds_pulled_at": "2026-12-02T15:03:46Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own",
  "props_model_used": true,
@@ -118,7 +118,7 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-02T13:27:25Z",
-  "ladder_built_at": "2026-12-02T13:27:29Z",
+  "ladder_built_at": "2026-12-02T15:03:52Z",
   "alt_spreads": 0
  },
  "scores_shown": [
@@ -254,7 +254,7 @@
    "book": "fanduel",
    "price": -114,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046070&selectionId=102817407",
-   "n_books": 2,
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "why": [],
@@ -274,8 +274,8 @@
  ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 4,
-  "same_game_already_listed": 59,
+  "same_player_already_listed": 5,
+  "same_game_already_listed": 58,
   "one_per_game": true,
   "price_floor": -400,
   "pool_after_price_gate": 64,
@@ -284,14 +284,14 @@
   "shared_with_board_head": 1,
   "board_head_size": 10
  },
- "top_plays_rule": "The 1 most likely to hit for 2026-12-03 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 59 row(s) were held back because their game was already represented and 4 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
+ "top_plays_rule": "The 1 most likely to hit for 2026-12-03 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 58 row(s) were held back because their game was already represented and 5 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
   "2": [],
   "3": [],
   "4": []
  },
  "parlay_meta": {
-  "pool": 26,
+  "pool": 25,
   "rated_legs": 64,
   "strata": [
    {
@@ -301,12 +301,12 @@
    },
    {
     "decimal": "1.3-1.6",
-    "available": 8,
-    "taken": 8
+    "available": 7,
+    "taken": 7
    },
    {
     "decimal": "1.6-2",
-    "available": 50,
+    "available": 51,
     "taken": 12
    },
    {
@@ -321,12 +321,12 @@
    }
   ],
   "rejected": {
-   "same_game": 17875,
+   "same_game": 15250,
    "same_player": 0,
    "mixed_book": 0,
    "out_of_band": 0
   },
-  "note": "64 rated legs, 26 in the stratified pool. Rejected: 17875 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "64 rated legs, 25 in the stratified pool. Rejected: 15250 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
@@ -396,6 +396,40 @@
   "3": [
    {
     "legs": [
+     "Emmett Johnson o22.5 rush yds",
+     "Konata Mumpfield u3.5 rec",
+     "Los Angeles Rams +2.5 spread"
+    ],
+    "game": "Kansas City Chiefs @ Los Angeles Rams",
+    "game_id": "06e52a676b516186989e3b181a37c8a7",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     100,
+     -110
+    ],
+    "line_best_book": "hardrockbet_oh",
+    "line_best_price": -110,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 7.138,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 58,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     62,
+     58
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
      "Emmett Johnson o20.5 rush yds",
      "Konata Mumpfield u46.5 rec yds",
      "Los Angeles Rams +2.5 spread"
@@ -427,41 +461,6 @@
      58
     ],
     "band_floor": 3.0
-   },
-   {
-    "legs": [
-     "Emmett Johnson o20.5 rush yds",
-     "Konata Mumpfield u46.5 rec yds",
-     "Tutu Atwell o0.5 rec"
-    ],
-    "game": "Kansas City Chiefs @ Los Angeles Rams",
-    "game_id": "06e52a676b516186989e3b181a37c8a7",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -114,
-     -114,
-     -188
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 3,
-    "n_line_legs": 0,
-    "multiplier": 5.398,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 58,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     64,
-     58,
-     58
-    ],
-    "band_floor": 3.0
    }
   ]
  },
@@ -472,7 +471,7 @@
   "per_game_cap": 2,
   "rejected": {
    "same_player": 80,
-   "mixed_book": 93,
+   "mixed_book": 104,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -821,18 +820,6 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
   },
-  "Colby Parkinson|player_receptions|over|3.5": {
-   "v": 3.1,
-   "u": "rec",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
-  },
-  "Colby Parkinson|player_receptions|under|3.5": {
-   "v": 3.1,
-   "u": "rec",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 21 games this record is built from \u2014 3.1 rec a game."
-  },
   "Josh Downs|player_receptions|over|3.5": {
    "v": 3.9,
    "u": "rec",
@@ -965,13 +952,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
   },
-  "Kenneth Walker III|player_rush_yds|over|62.5": {
+  "Kenneth Walker III|player_rush_yds|over|61.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 87.2 rush yds a game."
   },
-  "Kenneth Walker III|player_rush_yds|under|62.5": {
+  "Kenneth Walker III|player_rush_yds|under|61.5": {
    "v": 87.2,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -1085,7 +1072,7 @@
    "book": "fanduel",
    "price": -114,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630046070&selectionId=102817407",
-   "n_books": 2,
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "why": [],
@@ -1259,9 +1246,9 @@
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "commence": "2026-12-04T01:15:00Z",
-   "book": "fanduel",
-   "price": -188,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807382&selectionId=40916899",
+   "book": "hardrockbet",
+   "price": -185,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/430194379494392218",
    "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
@@ -1269,8 +1256,8 @@
    "confidence": 58,
    "model_p": 58.1,
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 65.3,
-   "edge": -7.3,
+   "break_even": 64.9,
+   "edge": -6.9,
    "role": {
     "snap": 0.3567,
     "tgt_share": 0.1196,
@@ -1388,6 +1375,40 @@
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Tutu Atwell",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 8.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/2153740248295801240",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 55,
+   "model_p": 54.6,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 52.4,
+   "edge": 2.6,
+   "role": {
+    "snap": 0.3567,
+    "tgt_share": 0.1196,
+    "car": 0.0,
+    "n": 3
+   },
+   "rank": 9
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Kenneth Walker III",
    "market": "player_reception_yds",
    "market_label": "Receiving yards",
@@ -1434,40 +1455,6 @@
     "snap": 0.7333,
     "tgt_share": 0.1419,
     "car": 17.7,
-    "n": 3
-   },
-   "rank": 9
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Tutu Atwell",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "over",
-   "line": 7.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "fanduel",
-   "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629807366&selectionId=40916899",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "why": [],
-   "confidence": 55,
-   "model_p": 55.3,
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 53.3,
-   "edge": 1.7,
-   "role": {
-    "snap": 0.3567,
-    "tgt_share": 0.1196,
-    "car": 0.0,
     "n": 3
    },
    "rank": 10
@@ -1531,61 +1518,6 @@
    "kind": "fb",
    "league": "nfl",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Colby Parkinson",
-   "market": "player_receptions",
-   "market_label": "Receptions",
-   "side": "under",
-   "line": 3.5,
-   "game": "Kansas City Chiefs @ Los Angeles Rams",
-   "game_id": "06e52a676b516186989e3b181a37c8a7",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "commence": "2026-12-04T01:15:00Z",
-   "book": "hardrockbet",
-   "price": -170,
-   "link": "https://app.hardrock.bet/?deep_link_value=betslip/1643873869349650843",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 55,
-   "raw": "12 of 21",
-   "record": "12 of 21",
-   "rate": 60,
-   "break_even": 63.0,
-   "edge": -8.0,
-   "season_detail": {
-    "h25": 7,
-    "n25": 13,
-    "h26": 5,
-    "n26": 8,
-    "w25": 0.333,
-    "p0": 0.602,
-    "weighted_n": 12.33,
-    "mean_all": 3.143
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 3.38,
-   "projection": 3.1,
-   "projection_unit": "rec",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 21 games this record is built from \u2014 3.1 rec a game.",
-   "why": [
-    "<b>Colby Parkinson</b> went under 3.5 rec in <b>5 of 8 games</b> in 2026 and 7 of 13 in 2025, when he played at least half the snaps."
-   ],
-   "model_p": 55.2,
-   "role": {
-    "snap": 0.7533,
-    "tgt_share": 0.0899,
-    "car": 0.0,
-    "n": 3
-   },
-   "rank": 12,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "nfl",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Matthew Stafford",
    "market": "player_rush_yds",
    "market_label": "Rushing yards",
@@ -1634,7 +1566,7 @@
     "car": 1.3,
     "n": 3
    },
-   "rank": 13
+   "rank": 12
   },
   {
    "kind": "fb",
@@ -1668,7 +1600,7 @@
     "car": 0.7,
     "n": 3
    },
-   "rank": 14
+   "rank": 13
   },
   {
    "kind": "fb",
@@ -1722,7 +1654,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 15
+   "rank": 14
   },
   {
    "kind": "fb",
@@ -1776,7 +1708,7 @@
     "car": 13.0,
     "n": 3
    },
-   "rank": 16
+   "rank": 15
   },
   {
    "kind": "fb",
@@ -1830,7 +1762,7 @@
     "car": 1.7,
     "n": 3
    },
-   "rank": 17
+   "rank": 16
   },
   {
    "kind": "fb",
@@ -1884,7 +1816,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 18
+   "rank": 17
   },
   {
    "kind": "fb",
@@ -1938,7 +1870,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 19
+   "rank": 18
   },
   {
    "kind": "fb",
@@ -1992,7 +1924,7 @@
     "car": 17.7,
     "n": 3
    },
-   "rank": 20
+   "rank": 19
   },
   {
    "kind": "fb",
@@ -2046,7 +1978,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 21,
+   "rank": 20,
    "below_price": true
   },
   {
@@ -2101,7 +2033,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 22,
+   "rank": 21,
    "below_price": true
   },
   {
@@ -2156,7 +2088,7 @@
     "car": 17.7,
     "n": 3
    },
-   "rank": 23
+   "rank": 22
   },
   {
    "kind": "fb",
@@ -2210,7 +2142,7 @@
     "car": 0.0,
     "n": 3
    },
-   "rank": 24,
+   "rank": 23,
    "below_price": true
   },
   {
@@ -2259,6 +2191,61 @@
     "<b>Kyren Williams</b> went under 3.5 rec in <b>7 of 10 games</b> in 2026 and 18 of 20 in 2025, when he played at least half the snaps."
    ],
    "model_p": 52.7,
+   "role": {
+    "snap": 0.5467,
+    "tgt_share": 0.176,
+    "car": 13.0,
+    "n": 3
+   },
+   "rank": 24,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "nfl",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Kyren Williams",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 19.5,
+   "game": "Kansas City Chiefs @ Los Angeles Rams",
+   "game_id": "06e52a676b516186989e3b181a37c8a7",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "commence": "2026-12-04T01:15:00Z",
+   "book": "draftkings",
+   "price": -109,
+   "link": "https://sportsbook.draftkings.com/?outcomes=0QA393897534%232387462632_13L88808Q1-521601247Q20",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 52,
+   "raw": "11 of 30",
+   "record": "11 of 30",
+   "rate": 45,
+   "break_even": 52.2,
+   "edge": -0.2,
+   "season_detail": {
+    "h25": 6,
+    "n25": 20,
+    "h26": 5,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.477,
+    "weighted_n": 15.71,
+    "mean_all": 20.6
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 17.55,
+   "projection": 20.6,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 30 games this record is built from \u2014 20.6 rec yds a game.",
+   "why": [
+    "<b>Kyren Williams</b> went over 19.5 rec yds in <b>5 of 10 games</b> in 2026 and 6 of 20 in 2025, when he played at least half the snaps."
+   ],
+   "model_p": 51.7,
    "role": {
     "snap": 0.5467,
     "tgt_share": 0.176,
