@@ -1,23 +1,23 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-02T07:23:16Z",
+ "checked_at": "2026-12-02T08:31:28Z",
  "et_date": "2026-12-02",
  "healthy": false,
  "broken": 0,
  "degraded": 2,
  "findings": [
   {
-   "key": "stopped:mlb",
+   "key": "late:news:mlb",
    "severity": "DEGRADED",
-   "what": "mlb has not updated since Tue 21:15Z",
-   "why": "news is past due with no collect run for mlb since then (oldest: news, due 2026-12-02T01:05Z). Nothing repairs this on its own; the next run that lands will.",
+   "what": "mlb news was built 412 minutes after it was due",
+   "why": "due 2026-12-02T01:05Z, built 2026-12-02T07:57Z. GitHub started the run late; there is nothing to repair, and this clears when the next news build is on time (within 60 minutes).",
    "repair": null
   },
   {
-   "key": "late:fb-scores:nfl",
+   "key": "clock:collect",
    "severity": "DEGRADED",
-   "what": "nfl fb-scores was built 115 minutes after it was due",
-   "why": "due 2026-12-01T08:00Z, built 2026-12-01T09:54Z. GitHub started the run late; there is nothing to repair, and this clears when the next fb-scores build is on time (within 60 minutes).",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -30,7 +30,7 @@
   "pulled_at": "2026-12-01T20:14:29Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 11.1,
+  "reading_age_hours": 12.3,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-01T20:14:29Z",
   "source": "data/2026-12-01/props-pitcher/2014.json.gz",
@@ -69,6 +69,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 10 hours old"
+  "jobs_measured": 366,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45)"
  }
 }
