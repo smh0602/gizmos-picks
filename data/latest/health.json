@@ -1,11 +1,18 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-02T04:40:07Z",
+ "checked_at": "2026-12-02T05:05:44Z",
  "et_date": "2026-12-02",
  "healthy": false,
  "broken": 0,
- "degraded": 1,
+ "degraded": 2,
  "findings": [
+  {
+   "key": "stopped:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb has not updated since Tue 21:15Z",
+   "why": "news is past due with no collect run for mlb since then (oldest: news, due 2026-12-02T01:05Z). Nothing repairs this on its own; the next run that lands will.",
+   "repair": null
+  },
   {
    "key": "late:fb-scores:nfl",
    "severity": "DEGRADED",
@@ -23,7 +30,7 @@
   "pulled_at": "2026-12-01T20:14:29Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 8.4,
+  "reading_age_hours": 8.9,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-01T20:14:29Z",
   "source": "data/2026-12-01/props-pitcher/2014.json.gz",
@@ -62,6 +69,6 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 7 hours old"
+  "could_not_look": "the run list is 8 hours old"
  }
 }
