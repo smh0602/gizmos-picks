@@ -1,39 +1,11 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-04T10:09:48Z",
+ "checked_at": "2026-12-04T10:50:27Z",
  "et_date": "2026-12-04",
  "healthy": false,
  "broken": 0,
- "degraded": 5,
+ "degraded": 1,
  "findings": [
-  {
-   "key": "late:hitters:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb hitters was built 177 minutes after it was due",
-   "why": "due 2026-12-03T10:00Z, built 2026-12-03T12:56Z. GitHub started the run late; there is nothing to repair, and this clears when the next hitters build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:pitchers:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb pitchers was built 176 minutes after it was due",
-   "why": "due 2026-12-03T10:00Z, built 2026-12-03T12:55Z. GitHub started the run late; there is nothing to repair, and this clears when the next pitchers build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:record:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb record was built 177 minutes after it was due",
-   "why": "due 2026-12-03T10:00Z, built 2026-12-03T12:56Z. GitHub started the run late; there is nothing to repair, and this clears when the next record build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:scores:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb scores was built 174 minutes after it was due",
-   "why": "due 2026-12-03T10:00Z, built 2026-12-03T12:54Z. GitHub started the run late; there is nothing to repair, and this clears when the next scores build is on time (within 60 minutes).",
-   "repair": null
-  },
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
@@ -51,7 +23,7 @@
   "pulled_at": "2026-12-03T20:09:09Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 14.0,
+  "reading_age_hours": 14.7,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-03T20:09:09Z",
   "source": "data/2026-12-03/props-pitcher/2009.json.gz",
@@ -90,7 +62,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 346,
+  "jobs_measured": 342,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45)"
