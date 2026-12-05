@@ -1,11 +1,19 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-05T02:03:53Z",
+ "checked_at": "2026-12-05T02:13:26Z",
  "et_date": "2026-12-04",
- "healthy": true,
+ "healthy": false,
  "broken": 0,
- "degraded": 0,
- "findings": [],
+ "degraded": 1,
+ "findings": [
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "repair": null
+  }
+ ],
  "repairs": [],
  "unrepairable": [],
  "sam_only": [],
@@ -15,7 +23,7 @@
   "pulled_at": "2026-12-04T20:14:02Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 5.8,
+  "reading_age_hours": 6.0,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-04T20:14:02Z",
   "source": "data/2026-12-04/props-pitcher/2014.json.gz",
@@ -54,6 +62,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 2 hours old"
+  "jobs_measured": 348,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45)"
  }
 }
