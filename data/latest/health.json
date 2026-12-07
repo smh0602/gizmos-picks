@@ -1,10 +1,10 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-07T18:56:34Z",
+ "checked_at": "2026-12-07T21:18:57Z",
  "et_date": "2026-12-07",
  "healthy": false,
  "broken": 1,
- "degraded": 3,
+ "degraded": 7,
  "findings": [
   {
    "key": "stopped:ncaaf",
@@ -14,24 +14,52 @@
    "repair": null
   },
   {
-   "key": "stopped:nfl",
+   "key": "late:alt-lines:nfl",
    "severity": "DEGRADED",
-   "what": "nfl has not updated since Mon 11:14Z",
-   "why": "news is past due with no collect run for nfl since then (oldest: news, due 2026-12-07T14:05Z). Nothing repairs this on its own; the next run that lands will.",
+   "what": "nfl alt-lines was built 377 minutes after it was due",
+   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:16Z. GitHub started the run late; there is nothing to repair, and this clears when the next alt-lines build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:card-fb:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl card-fb was built 348 minutes after it was due",
+   "why": "due 2026-12-07T15:30Z, built 2026-12-07T21:17Z. GitHub started the run late; there is nothing to repair, and this clears when the next card-fb build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:gamelines:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl gamelines was built 197 minutes after it was due",
+   "why": "due 2026-12-07T18:00Z, built 2026-12-07T21:17Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:news:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl news was built 433 minutes after it was due",
+   "why": "due 2026-12-07T14:05Z, built 2026-12-07T21:18Z. GitHub started the run late; there is nothing to repair, and this clears when the next news build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-board:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl props-board was built 377 minutes after it was due",
+   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:17Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-player:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl props-player was built 377 minutes after it was due",
+   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:16Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-player build is on time (within 60 minutes).",
    "repair": null
   },
   {
    "key": "relay:football",
    "severity": "DEGRADED",
    "what": "no football relay link has passed since Mon 11:13Z",
-   "why": "the newest football relay beat is 463 minutes old (ncaaf 463 min, nfl 463 min), past the 150-minute grace, while a ncaaf game kicks off 2026-12-04 23:00Z, inside 3 days back / 8 ahead. Football deadlines are met only when a run happens to land: the relay cap was reached, a dispatch was refused, or a link stopped before its relay step. Nothing to repair: the next football cron to finish restarts the chain (relay.py).",
-   "repair": null
-  },
-  {
-   "key": "clock:collect",
-   "severity": "DEGRADED",
-   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "why": "the newest football relay beat is 605 minutes old (ncaaf 605 min, nfl 605 min), past the 150-minute grace, while a ncaaf game kicks off 2026-12-04 23:00Z, inside 3 days back / 8 ahead. Football deadlines are met only when a run happens to land: the relay cap was reached, a dispatch was refused, or a link stopped before its relay step. Nothing to repair: the next football cron to finish restarts the chain (relay.py).",
    "repair": null
   }
  ],
@@ -42,15 +70,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 18897,
-  "pulled_at": "2026-12-07T11:14:14Z",
+  "balance": 18876,
+  "pulled_at": "2026-12-07T21:17:10Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 7.7,
+  "reading_age_hours": 0.0,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-07T11:14:14Z",
-  "source": "data/nfl/2026-12-07/props-player/1114.json.gz",
-  "readings_on_disk": 2078,
+  "newest_paid_pull": "2026-12-07T21:17:04Z",
+  "source": "data/nfl/2026-12-07/alt-lines/2117.json.gz",
+  "readings_on_disk": 2081,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -85,9 +113,6 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 345,
-  "days": 7,
-  "warn_at": 0.75,
-  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4510, 2026-12-01T21:45)"
+  "could_not_look": "the run list is 3 hours old"
  }
 }
