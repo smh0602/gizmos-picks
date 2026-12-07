@@ -1,11 +1,18 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-07T22:08:51Z",
+ "checked_at": "2026-12-07T23:33:05Z",
  "et_date": "2026-12-07",
  "healthy": false,
  "broken": 0,
- "degraded": 9,
+ "degraded": 10,
  "findings": [
+  {
+   "key": "stopped:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb has not updated since Mon 18:00Z",
+   "why": "news is past due with no collect run for mlb since then (oldest: news, due 2026-12-07T19:05Z). Nothing repairs this on its own; the next run that lands will.",
+   "repair": null
+  },
   {
    "key": "late:card-fb:ncaaf",
    "severity": "DEGRADED",
@@ -79,7 +86,7 @@
   "pulled_at": "2026-12-07T21:17:10Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 0.9,
+  "reading_age_hours": 2.3,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-07T21:17:04Z",
   "source": "data/nfl/2026-12-07/alt-lines/2117.json.gz",
@@ -118,6 +125,6 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 4 hours old"
+  "could_not_look": "the run list is 6 hours old"
  }
 }
