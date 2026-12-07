@@ -2,11 +2,11 @@
  "league": "ncaaf",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-12-06T13:45:55Z",
+ "built_at": "2026-12-07T21:11:59Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
-  "home_edge_points": 3.36,
+  "home_edge_points": 3.42,
   "matchup_points_per_unit": {
    "pass_yds": -0.0105,
    "rush_yds": -0.0018,
@@ -37,25 +37,59 @@
    "margin": 3.2,
    "total": 51.1,
    "line": {
-    "spread": 1.5,
-    "total": 38.5
+    "spread": 0.0,
+    "total": 37.5
    },
    "score_curve": {
-    "spread": 54.1,
-    "total": 78.0,
+    "spread": 57.7,
+    "total": 79.8,
     "moneyline": 57.7
    },
    "calibrated": {
-    "spread": 51.4,
-    "total": 60.2,
+    "spread": 52.6,
+    "total": 61.0,
     "moneyline": 57.7
    },
    "fb_model": {
-    "spread": 49.2,
-    "total": 47.9,
+    "spread": 49.0,
+    "total": 48.0,
     "moneyline": 54.9
    },
-   "fb_model_ml_curve_spread": 51.1
+   "fb_model_ml_curve_spread": 54.9
+  },
+  {
+   "game_id": "401874403",
+   "day": "2026-12-15",
+   "kick": "2026-12-15T22:30:00.000Z",
+   "home": "Tulsa",
+   "away": "Kennesaw State",
+   "neutral": true,
+   "score": {
+    "home": 29.4,
+    "away": 21.0
+   },
+   "margin": 8.4,
+   "total": 50.5,
+   "line": {
+    "spread": 6.5,
+    "total": 53.5
+   },
+   "score_curve": {
+    "spread": 54.6,
+    "total": 42.6,
+    "moneyline": 69.6
+   },
+   "calibrated": {
+    "spread": 51.5,
+    "total": 47.5,
+    "moneyline": 69.6
+   },
+   "fb_model": {
+    "spread": 49.2,
+    "total": 47.1,
+    "moneyline": 68.3
+   },
+   "fb_model_ml_curve_spread": 52.5
   }
  ],
  "backtest": {
@@ -649,7 +683,7 @@
    "games": []
   },
   "this_week": {
-   "games_with_both": 0,
+   "games_with_both": 1,
    "cannot_both_hit": 0,
    "games": []
   }
