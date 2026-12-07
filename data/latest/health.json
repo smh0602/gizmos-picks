@@ -1,11 +1,32 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-07T13:06:04Z",
+ "checked_at": "2026-12-07T18:56:34Z",
  "et_date": "2026-12-07",
  "healthy": false,
- "broken": 0,
- "degraded": 1,
+ "broken": 1,
+ "degraded": 3,
  "findings": [
+  {
+   "key": "stopped:ncaaf",
+   "severity": "BROKEN",
+   "what": "ncaaf has not updated since Mon 11:13Z",
+   "why": "card-fb, news are past due with no collect run for ncaaf since then (oldest: card-fb, due 2026-12-07T13:30Z). Nothing repairs this on its own; the next run that lands will.",
+   "repair": null
+  },
+  {
+   "key": "stopped:nfl",
+   "severity": "DEGRADED",
+   "what": "nfl has not updated since Mon 11:14Z",
+   "why": "news is past due with no collect run for nfl since then (oldest: news, due 2026-12-07T14:05Z). Nothing repairs this on its own; the next run that lands will.",
+   "repair": null
+  },
+  {
+   "key": "relay:football",
+   "severity": "DEGRADED",
+   "what": "no football relay link has passed since Mon 11:13Z",
+   "why": "the newest football relay beat is 463 minutes old (ncaaf 463 min, nfl 463 min), past the 150-minute grace, while a ncaaf game kicks off 2026-12-04 23:00Z, inside 3 days back / 8 ahead. Football deadlines are met only when a run happens to land: the relay cap was reached, a dispatch was refused, or a link stopped before its relay step. Nothing to repair: the next football cron to finish restarts the chain (relay.py).",
+   "repair": null
+  },
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
@@ -15,7 +36,9 @@
   }
  ],
  "repairs": [],
- "unrepairable": [],
+ "unrepairable": [
+  "stopped"
+ ],
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
@@ -23,7 +46,7 @@
   "pulled_at": "2026-12-07T11:14:14Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 1.9,
+  "reading_age_hours": 7.7,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-07T11:14:14Z",
   "source": "data/nfl/2026-12-07/props-player/1114.json.gz",
