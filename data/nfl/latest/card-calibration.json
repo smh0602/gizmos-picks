@@ -1,13 +1,13 @@
 {
  "league": "nfl",
  "kind": "DESCRIPTIVE",
- "built_at": "2026-12-08T00:14:51Z",
+ "built_at": "2026-12-08T11:52:17Z",
  "spec": "research/fb_card_calibration_spec.md",
  "bands": [
   {
    "bucket": "50-60%",
    "graded": {
-    "value": 248,
+    "value": 254,
     "basis": "DESCRIPTIVE"
    },
    "stated": {
@@ -15,7 +15,7 @@
     "basis": "DESCRIPTIVE"
    },
    "actual": {
-    "value": 50.8,
+    "value": 50.0,
     "basis": "DESCRIPTIVE"
    },
    "flag": "OK"
@@ -39,15 +39,15 @@
   {
    "bucket": "70-80%",
    "graded": {
-    "value": 8,
+    "value": 9,
     "basis": "DESCRIPTIVE"
    },
    "stated": {
-    "value": 74.4,
+    "value": 74.1,
     "basis": "DESCRIPTIVE"
    },
    "actual": {
-    "value": 50.0,
+    "value": 55.6,
     "basis": "DESCRIPTIVE"
    },
    "flag": "NOT_MEASURABLE"
@@ -359,13 +359,13 @@
   "superseded_by": "research/fb_card_calibration_spec.md \u00a73a [Sam, 2026-11-18]: re-registered on season-blend+props-own, games from 2026-11-23"
  },
  "test_reregistered": {
-  "n": 0,
-  "mean_d": null,
+  "n": 7,
+  "mean_d": -0.09375072880901293,
   "t": null,
   "p": null,
-  "clusters": 0,
+  "clusters": 1,
   "verdict": "NOT YET MEASURABLE",
-  "graded_picks": 180,
+  "graded_picks": 187,
   "min_n": 500,
   "alpha": 0.05,
   "applied": false,
@@ -374,9 +374,9 @@
   "spec": "research/fb_card_calibration_spec.md \u00a73a",
   "log_loss": {
    "nfl": {
-    "n": 0,
-    "raw": null,
-    "calibrated": null
+    "n": 7,
+    "raw": 0.6747754226949084,
+    "calibrated": 0.7685261515039213
    },
    "ncaaf": {
     "n": 0,
@@ -385,17 +385,53 @@
    }
   },
   "scored_bands": {
-   "raw": [],
-   "calibrated": []
+   "raw": [
+    {
+     "bucket": "50-60%",
+     "n": 6,
+     "stated": 53.2,
+     "actual": 16.7
+    },
+    {
+     "bucket": "70-80%",
+     "n": 1,
+     "stated": 72.0,
+     "actual": 100.0
+    }
+   ],
+   "calibrated": [
+    {
+     "bucket": "30-40%",
+     "n": 1,
+     "stated": 33.4,
+     "actual": 100.0
+    },
+    {
+     "bucket": "40-50%",
+     "n": 2,
+     "stated": 49.5,
+     "actual": 0.0
+    },
+    {
+     "bucket": "50-60%",
+     "n": 4,
+     "stated": 52.0,
+     "actual": 25.0
+    }
+   ]
   },
   "mappings": {
    "2026-11-23": null,
-   "2026-11-30": null
+   "2026-11-30": null,
+   "2026-12-07": [
+    0.15913523076480668,
+    -0.899240025953398
+   ]
   },
   "newest_graded": {
    "nfl": {
-    "method": "2026-12-06",
-    "any": "2026-12-06"
+    "method": "2026-12-07",
+    "any": "2026-12-07"
    },
    "ncaaf": {
     "method": "2026-12-05",
