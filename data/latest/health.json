@@ -1,39 +1,11 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-08T08:39:24Z",
+ "checked_at": "2026-12-08T11:20:44Z",
  "et_date": "2026-12-08",
  "healthy": false,
  "broken": 0,
- "degraded": 14,
+ "degraded": 6,
  "findings": [
-  {
-   "key": "late:gamelines:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb gamelines was built 244 minutes after it was due",
-   "why": "due 2026-12-07T20:00Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-batter:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-batter was built 244 minutes after it was due",
-   "why": "due 2026-12-07T20:00Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-batter build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-board:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-board was built 244 minutes after it was due",
-   "why": "due 2026-12-07T20:00Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-pitcher:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-pitcher was built 244 minutes after it was due",
-   "why": "due 2026-12-07T20:00Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-pitcher build is on time (within 60 minutes).",
-   "repair": null
-  },
   {
    "key": "late:card-fb:ncaaf",
    "severity": "DEGRADED",
@@ -42,24 +14,10 @@
    "repair": null
   },
   {
-   "key": "late:gamelines:ncaaf",
-   "severity": "DEGRADED",
-   "what": "ncaaf gamelines was built 126 minutes after it was due",
-   "why": "due 2026-12-07T19:00Z, built 2026-12-07T21:05Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
    "key": "late:news:ncaaf",
    "severity": "DEGRADED",
    "what": "ncaaf news was built 434 minutes after it was due",
    "why": "due 2026-12-07T14:05Z, built 2026-12-07T21:19Z. GitHub started the run late; there is nothing to repair, and this clears when the next news build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:alt-lines:nfl",
-   "severity": "DEGRADED",
-   "what": "nfl alt-lines was built 377 minutes after it was due",
-   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:16Z. GitHub started the run late; there is nothing to repair, and this clears when the next alt-lines build is on time (within 60 minutes).",
    "repair": null
   },
   {
@@ -84,20 +42,6 @@
    "repair": null
   },
   {
-   "key": "late:props-board:nfl",
-   "severity": "DEGRADED",
-   "what": "nfl props-board was built 377 minutes after it was due",
-   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:17Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-player:nfl",
-   "severity": "DEGRADED",
-   "what": "nfl props-player was built 377 minutes after it was due",
-   "why": "due 2026-12-07T15:00Z, built 2026-12-07T21:16Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-player build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
    "key": "clock:collect",
    "severity": "DEGRADED",
    "what": "collect's collect used 102% of the room its clock leaves past its hold in the last 7 days",
@@ -110,15 +54,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 18876,
-  "pulled_at": "2026-12-08T00:04:30Z",
+  "balance": 18858,
+  "pulled_at": "2026-12-08T11:09:59Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 8.6,
+  "reading_age_hours": 0.2,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-08T00:04:30Z",
-  "source": "data/2026-12-08/props-pitcher/0004.json.gz",
-  "readings_on_disk": 2085,
+  "newest_paid_pull": "2026-12-08T11:09:59Z",
+  "source": "data/nfl/2026-12-08/props-player/1109.json.gz",
+  "readings_on_disk": 2091,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -153,7 +97,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 347,
+  "jobs_measured": 344,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57)"
