@@ -1,23 +1,16 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-08T01:08:16Z",
+ "checked_at": "2026-12-08T01:59:30Z",
  "et_date": "2026-12-07",
  "healthy": false,
  "broken": 0,
- "degraded": 15,
+ "degraded": 14,
  "findings": [
   {
    "key": "late:gamelines:mlb",
    "severity": "DEGRADED",
    "what": "mlb gamelines was built 244 minutes after it was due",
    "why": "due 2026-12-07T20:00Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:news:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb news was built 300 minutes after it was due",
-   "why": "due 2026-12-07T19:05Z, built 2026-12-08T00:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next news build is on time (within 60 minutes).",
    "repair": null
   },
   {
@@ -121,7 +114,7 @@
   "pulled_at": "2026-12-08T00:04:30Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 1.1,
+  "reading_age_hours": 1.9,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-08T00:04:30Z",
   "source": "data/2026-12-08/props-pitcher/0004.json.gz",
