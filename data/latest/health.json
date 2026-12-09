@@ -1,39 +1,11 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-09T18:07:41Z",
+ "checked_at": "2026-12-09T20:07:17Z",
  "et_date": "2026-12-09",
  "healthy": false,
  "broken": 0,
- "degraded": 5,
+ "degraded": 1,
  "findings": [
-  {
-   "key": "late:gamelines:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb gamelines was built 108 minutes after it was due",
-   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:48Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-batter:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-batter was built 108 minutes after it was due",
-   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:47Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-batter build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-board:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-board was built 108 minutes after it was due",
-   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:48Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:props-pitcher:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb props-pitcher was built 108 minutes after it was due",
-   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:47Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-pitcher build is on time (within 60 minutes).",
-   "repair": null
-  },
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
@@ -47,15 +19,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 18804,
-  "pulled_at": "2026-12-09T15:12:29Z",
+  "balance": 18792,
+  "pulled_at": "2026-12-09T20:02:41Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 2.9,
+  "reading_age_hours": 0.1,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-09T15:12:29Z",
-  "source": "data/nfl/2026-12-09/props-player/1512.json.gz",
-  "readings_on_disk": 2108,
+  "newest_paid_pull": "2026-12-09T20:02:41Z",
+  "source": "data/2026-12-09/props-pitcher/2002.json.gz",
+  "readings_on_disk": 2113,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -90,7 +62,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 347,
+  "jobs_measured": 349,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57)"
