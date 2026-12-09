@@ -1,23 +1,37 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-09T10:45:31Z",
+ "checked_at": "2026-12-09T15:26:11Z",
  "et_date": "2026-12-09",
  "healthy": false,
  "broken": 0,
- "degraded": 3,
+ "degraded": 5,
  "findings": [
   {
-   "key": "late:lineups:mlb",
+   "key": "late:gamelines:mlb",
    "severity": "DEGRADED",
-   "what": "mlb lineups was built 272 minutes after it was due",
-   "why": "due 2026-12-08T14:00Z, built 2026-12-08T18:31Z. GitHub started the run late; there is nothing to repair, and this clears when the next lineups build is on time (within 60 minutes).",
+   "what": "mlb gamelines was built 108 minutes after it was due",
+   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:48Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
    "repair": null
   },
   {
-   "key": "late:weather:mlb",
+   "key": "late:props-batter:mlb",
    "severity": "DEGRADED",
-   "what": "mlb weather was built 272 minutes after it was due",
-   "why": "due 2026-12-08T14:00Z, built 2026-12-08T18:31Z. GitHub started the run late; there is nothing to repair, and this clears when the next weather build is on time (within 60 minutes).",
+   "what": "mlb props-batter was built 108 minutes after it was due",
+   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:47Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-batter build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-board:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb props-board was built 108 minutes after it was due",
+   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:48Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-pitcher:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb props-pitcher was built 108 minutes after it was due",
+   "why": "due 2026-12-09T11:00Z, built 2026-12-09T12:47Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-pitcher build is on time (within 60 minutes).",
    "repair": null
   },
   {
@@ -33,15 +47,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 18834,
-  "pulled_at": "2026-12-08T20:03:00Z",
+  "balance": 18804,
+  "pulled_at": "2026-12-09T15:12:29Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 14.7,
+  "reading_age_hours": 0.2,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-08T20:03:00Z",
-  "source": "data/2026-12-08/props-pitcher/2003.json.gz",
-  "readings_on_disk": 2099,
+  "newest_paid_pull": "2026-12-09T15:12:29Z",
+  "source": "data/nfl/2026-12-09/props-player/1512.json.gz",
+  "readings_on_disk": 2108,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -76,7 +90,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 371,
+  "jobs_measured": 352,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57)"
