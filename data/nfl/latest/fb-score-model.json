@@ -2,7 +2,7 @@
  "league": "nfl",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-12-08T15:31:17Z",
+ "built_at": "2026-12-09T11:41:10Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
@@ -37,25 +37,25 @@
    "margin": -0.2,
    "total": 36.4,
    "line": {
-    "spread": -5.25,
+    "spread": -4.75,
     "total": 39.5
    },
    "score_curve": {
-    "spread": 65.2,
+    "spread": 63.8,
     "total": 41.3,
     "moneyline": 49.5
    },
    "calibrated": {
-    "spread": 55.2,
+    "spread": 54.7,
     "total": 47.1,
     "moneyline": 49.5
    },
    "fb_model": {
-    "spread": 48.6,
+    "spread": 48.9,
     "total": 47.0,
     "moneyline": 51.8
    },
-   "fb_model_ml_curve_spread": 67.2
+   "fb_model_ml_curve_spread": 65.8
   },
   {
    "game_id": "2026_14_ATL_CLE",
@@ -106,21 +106,21 @@
    "total": 43.2,
    "line": {
     "spread": -17.0,
-    "total": 43.25
+    "total": 43.0
    },
    "score_curve": {
     "spread": 67.2,
-    "total": 49.8,
+    "total": 50.5,
     "moneyline": 19.6
    },
    "calibrated": {
     "spread": 55.9,
-    "total": 49.9,
+    "total": 50.2,
     "moneyline": 20.8
    },
    "fb_model": {
     "spread": 54.3,
-    "total": 55.3,
+    "total": 55.2,
     "moneyline": 20.5
    },
    "fb_model_ml_curve_spread": 68.2
@@ -153,11 +153,11 @@
     "moneyline": 26.3
    },
    "fb_model": {
-    "spread": 58.1,
-    "total": 56.3,
-    "moneyline": 33.0
+    "spread": 59.0,
+    "total": 49.3,
+    "moneyline": 32.2
    },
-   "fb_model_ml_curve_spread": 41.6
+   "fb_model_ml_curve_spread": 40.8
   },
   {
    "game_id": "2026_14_HOU_WAS",
@@ -221,11 +221,11 @@
     "moneyline": 59.4
    },
    "fb_model": {
-    "spread": 56.3,
-    "total": 52.9,
-    "moneyline": 62.0
+    "spread": 55.5,
+    "total": 47.3,
+    "moneyline": 62.7
    },
-   "fb_model_ml_curve_spread": 53.0
+   "fb_model_ml_curve_spread": 53.7
   },
   {
    "game_id": "2026_14_KC_CIN",
@@ -241,25 +241,25 @@
    "margin": -0.2,
    "total": 43.9,
    "line": {
-    "spread": -3.0,
+    "spread": -2.5,
     "total": 47.5
    },
    "score_curve": {
-    "spread": 58.6,
+    "spread": 57.1,
     "total": 39.9,
     "moneyline": 49.5
    },
    "calibrated": {
-    "spread": 52.9,
+    "spread": 52.4,
     "total": 46.6,
     "moneyline": 49.5
    },
    "fb_model": {
-    "spread": 53.2,
+    "spread": 53.4,
     "total": 59.6,
     "moneyline": 43.7
    },
-   "fb_model_ml_curve_spread": 52.8
+   "fb_model_ml_curve_spread": 51.3
   },
   {
    "game_id": "2026_14_NO_CAR",
@@ -323,11 +323,11 @@
     "moneyline": 46.2
    },
    "fb_model": {
-    "spread": 58.4,
-    "total": 54.1,
-    "moneyline": 49.6
+    "spread": 59.3,
+    "total": 47.2,
+    "moneyline": 48.7
    },
-   "fb_model_ml_curve_spread": 42.8
+   "fb_model_ml_curve_spread": 41.9
   },
   {
    "game_id": "2026_14_TEN_DET",
@@ -391,11 +391,11 @@
     "moneyline": 64.8
    },
    "fb_model": {
-    "spread": 37.7,
-    "total": 58.2,
-    "moneyline": 42.1
+    "spread": 38.7,
+    "total": 50.6,
+    "moneyline": 41.2
    },
-   "fb_model_ml_curve_spread": 32.7
+   "fb_model_ml_curve_spread": 31.9
   },
   {
    "game_id": "2026_14_LA_SF",
@@ -514,24 +514,58 @@
    "total": 43.0,
    "line": {
     "spread": 6.5,
-    "total": 40.5
+    "total": 40.0
    },
    "score_curve": {
     "spread": 49.5,
-    "total": 57.0,
+    "total": 58.4,
     "moneyline": 68.6
    },
    "calibrated": {
     "spread": 49.8,
-    "total": 52.3,
+    "total": 52.8,
     "moneyline": 67.7
    },
    "fb_model": {
     "spread": 51.2,
-    "total": 53.1,
+    "total": 52.8,
     "moneyline": 68.7
    },
    "fb_model_ml_curve_spread": 49.6
+  },
+  {
+   "game_id": "2026_15_SF_LAC",
+   "day": "2026-12-17",
+   "kick": "2026-12-17T20:15",
+   "home": "LAC",
+   "away": "SF",
+   "neutral": false,
+   "score": {
+    "home": 18.2,
+    "away": 29.4
+   },
+   "margin": -11.2,
+   "total": 47.7,
+   "line": {
+    "spread": 2.5,
+    "total": 47.5
+   },
+   "score_curve": {
+    "spread": 14.8,
+    "total": 50.5,
+    "moneyline": 19.6
+   },
+   "calibrated": {
+    "spread": 36.4,
+    "total": 50.2,
+    "moneyline": 20.8
+   },
+   "fb_model": {
+    "spread": 49.6,
+    "total": 51.4,
+    "moneyline": 17.2
+   },
+   "fb_model_ml_curve_spread": 12.8
   }
  ],
  "backtest": {
