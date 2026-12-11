@@ -1,6 +1,6 @@
-# MLB opponent table — through 2026-12-09
+# MLB opponent table — through 2026-12-10
 
-Built 2026-12-10T10:07:59Z from `data/latest/pitchers.json.gz` (pulled 2026-12-10T10:07:58Z). DESCRIPTIVE. **4858 starts**, centering constant **C = 4.6929**, ΔE[K] = (meanK − C) × 0.5803 (card.py K_OPP_B).
+Built 2026-12-11T10:01:35Z from `data/latest/pitchers.json.gz` (pulled 2026-12-11T10:01:35Z). DESCRIPTIVE. **4858 starts**, centering constant **C = 4.6929**, ΔE[K] = (meanK − C) × 0.5803 (card.py K_OPP_B).
 
 team|n|meanK|ΔE[K]|mean outs allowed
 ---|---|---|---|---
