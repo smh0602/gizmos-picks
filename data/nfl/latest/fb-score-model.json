@@ -2,7 +2,7 @@
  "league": "nfl",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-12-10T17:09:39Z",
+ "built_at": "2026-12-11T00:12:21Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
@@ -23,40 +23,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_14_MIN_NE",
-   "day": "2026-12-10",
-   "kick": "2026-12-10T20:15",
-   "home": "NE",
-   "away": "MIN",
-   "neutral": false,
-   "score": {
-    "home": 18.1,
-    "away": 18.3
-   },
-   "margin": -0.2,
-   "total": 36.4,
-   "line": {
-    "spread": -4.5,
-    "total": 39.75
-   },
-   "score_curve": {
-    "spread": 63.0,
-    "total": 40.7,
-    "moneyline": 49.5
-   },
-   "calibrated": {
-    "spread": 54.4,
-    "total": 46.9,
-    "moneyline": 49.5
-   },
-   "fb_model": {
-    "spread": 49.0,
-    "total": 47.2,
-    "moneyline": 51.8
-   },
-   "fb_model_ml_curve_spread": 65.1
-  },
   {
    "game_id": "2026_14_ATL_CLE",
    "day": "2026-12-13",
@@ -207,25 +173,25 @@
    "margin": 3.3,
    "total": 46.9,
    "line": {
-    "spread": 2.5,
-    "total": 42.25
+    "spread": 3.0,
+    "total": 42.0
    },
    "score_curve": {
-    "spread": 52.3,
-    "total": 62.9,
+    "spread": 50.8,
+    "total": 63.5,
     "moneyline": 59.8
    },
    "calibrated": {
-    "spread": 50.8,
-    "total": 54.4,
+    "spread": 50.3,
+    "total": 54.6,
     "moneyline": 59.4
    },
    "fb_model": {
-    "spread": 55.2,
-    "total": 48.0,
+    "spread": 55.5,
+    "total": 47.8,
     "moneyline": 62.7
    },
-   "fb_model_ml_curve_spread": 55.3
+   "fb_model_ml_curve_spread": 53.7
   },
   {
    "game_id": "2026_14_KC_CIN",
@@ -242,21 +208,21 @@
    "total": 43.9,
    "line": {
     "spread": -2.5,
-    "total": 46.5
+    "total": 47.0
    },
    "score_curve": {
     "spread": 57.1,
-    "total": 42.7,
+    "total": 41.3,
     "moneyline": 49.5
    },
    "calibrated": {
     "spread": 52.4,
-    "total": 47.5,
+    "total": 47.1,
     "moneyline": 49.5
    },
    "fb_model": {
     "spread": 53.4,
-    "total": 59.0,
+    "total": 59.3,
     "moneyline": 43.7
    },
    "fb_model_ml_curve_spread": 51.3
@@ -344,21 +310,21 @@
    "total": 53.1,
    "line": {
     "spread": 9.75,
-    "total": 54.25
+    "total": 53.5
    },
    "score_curve": {
     "spread": 51.8,
-    "total": 46.7,
+    "total": 48.8,
     "moneyline": 78.6
    },
    "calibrated": {
     "spread": 50.6,
-    "total": 48.9,
+    "total": 49.6,
     "moneyline": 77.4
    },
    "fb_model": {
     "spread": 37.0,
-    "total": 51.1,
+    "total": 50.7,
     "moneyline": 77.5
    },
    "fb_model_ml_curve_spread": 50.4
@@ -566,6 +532,74 @@
     "moneyline": 17.2
    },
    "fb_model_ml_curve_spread": 53.4
+  },
+  {
+   "game_id": "2026_15_SEA_PHI",
+   "day": "2026-12-19",
+   "kick": "2026-12-19T17:00",
+   "home": "PHI",
+   "away": "SEA",
+   "neutral": false,
+   "score": {
+    "home": 16.7,
+    "away": 22.9
+   },
+   "margin": -6.2,
+   "total": 39.6,
+   "line": {
+    "spread": -7.5,
+    "total": 40.5
+   },
+   "score_curve": {
+    "spread": 54.1,
+    "total": 47.3,
+    "moneyline": 31.9
+   },
+   "calibrated": {
+    "spread": 51.4,
+    "total": 49.1,
+    "moneyline": 32.7
+   },
+   "fb_model": {
+    "spread": 58.4,
+    "total": 49.5,
+    "moneyline": 31.2
+   },
+   "fb_model_ml_curve_spread": 53.3
+  },
+  {
+   "game_id": "2026_15_CHI_BUF",
+   "day": "2026-12-19",
+   "kick": "2026-12-19T20:20",
+   "home": "BUF",
+   "away": "CHI",
+   "neutral": false,
+   "score": {
+    "home": 26.2,
+    "away": 24.7
+   },
+   "margin": 1.5,
+   "total": 50.9,
+   "line": {
+    "spread": 1.5,
+    "total": 52.0
+   },
+   "score_curve": {
+    "spread": 50.0,
+    "total": 46.9,
+    "moneyline": 54.6
+   },
+   "calibrated": {
+    "spread": 50.0,
+    "total": 49.0,
+    "moneyline": 54.4
+   },
+   "fb_model": {
+    "spread": 52.5,
+    "total": 57.5,
+    "moneyline": 59.6
+   },
+   "fb_model_ml_curve_spread": 55.1
   }
  ],
  "backtest": {
