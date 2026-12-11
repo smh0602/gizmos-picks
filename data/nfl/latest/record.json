@@ -1,18 +1,18 @@
 {
- "built_at": "2026-12-11T00:12:15Z",
+ "built_at": "2026-12-11T11:30:46Z",
  "league": "nfl",
  "kind": "DESCRIPTIVE",
  "note": "Every NFL row the board published, graded from the stored player game log \u2014 not from anyone's memory. Uncurated: it grades everything the board printed.",
  "basis": "RECORD",
  "no_model_note": "\u26d4 No number here is a model output. Football has no model \u2014 three pre-registered specifications were tested and every one lost to a player's own season average \u2014 so the 'confidence' these rows are bucketed by is the player's OWN RECORD at that line, and this page measures how that did.",
  "overall": {
-  "w": 348,
-  "n": 674,
+  "w": 349,
+  "n": 676,
   "pct": 51.6
  },
  "board": {
-  "w": 442,
-  "n": 861,
+  "w": 443,
+  "n": 863,
   "pct": 51.3
  },
  "game_lines": {
@@ -24,9 +24,9 @@
    "n": 187,
    "pct": 50.3
   },
-  "shown": 190,
-  "voids": 2,
-  "pending": 1,
+  "shown": 202,
+  "voids": 3,
+  "pending": 12,
   "unresolved": 0,
   "from": "2026-10-04",
   "by_market": {
@@ -317,8 +317,16 @@
     "n": 0,
     "pct": null,
     "date": "2026-12-10",
+    "voids": 1,
+    "pending": 0
+   },
+   {
+    "w": 0,
+    "n": 0,
+    "pct": null,
+    "date": "2026-12-13",
     "voids": 0,
-    "pending": 1
+    "pending": 12
    }
   ]
  },
@@ -1646,25 +1654,25 @@
   },
   "player_receptions": {
    "w": 139,
-   "n": 259,
-   "pct": 53.7
+   "n": 260,
+   "pct": 53.5
   },
   "player_rush_yds": {
-   "w": 64,
-   "n": 141,
-   "pct": 45.4
+   "w": 65,
+   "n": 142,
+   "pct": 45.8
   }
  },
  "by_side": {
   "over": {
    "w": 172,
-   "n": 347,
-   "pct": 49.6
+   "n": 348,
+   "pct": 49.4
   },
   "under": {
-   "w": 168,
-   "n": 309,
-   "pct": 54.4
+   "w": 169,
+   "n": 310,
+   "pct": 54.5
   },
   "yes": {
    "w": 8,
@@ -1674,9 +1682,9 @@
  },
  "by_book": {
   "draftkings": {
-   "w": 87,
-   "n": 163,
-   "pct": 53.4
+   "w": 88,
+   "n": 164,
+   "pct": 53.7
   },
   "fanduel": {
    "w": 46,
@@ -1685,16 +1693,16 @@
   },
   "hardrockbet": {
    "w": 215,
-   "n": 415,
-   "pct": 51.8
+   "n": 416,
+   "pct": 51.7
   }
  },
  "calibration": [
   {
    "bucket": "50-60%",
    "stated": 54.2,
-   "w": 127,
-   "n": 254,
+   "w": 128,
+   "n": 256,
    "pct": 50.0
   },
   {
@@ -1843,8 +1851,8 @@
    {
     "bucket": "50-60%",
     "stated": 54.2,
-    "w": 127,
-    "n": 254,
+    "w": 128,
+    "n": 256,
     "pct": 50.0
    },
    {
@@ -1887,8 +1895,8 @@
    "pct": 71.4
   },
   "season-blend+props-own": {
-   "w": 147,
-   "n": 299,
+   "w": 148,
+   "n": 301,
    "pct": 49.2
   }
  },
@@ -2273,30 +2281,39 @@
   },
   {
    "date": "2026-12-10",
-   "w": 0,
-   "n": 0,
+   "w": 1,
+   "n": 2,
    "carded": 3,
    "voids": 0,
-   "unresolved": 3,
-   "owed": 2
+   "unresolved": 1,
+   "owed": 0
+  },
+  {
+   "date": "2026-12-13",
+   "w": 0,
+   "n": 0,
+   "carded": 25,
+   "voids": 0,
+   "unresolved": 25,
+   "owed": 25
   }
  ],
- "days_graded": 42,
- "cards_seen": 43,
+ "days_graded": 43,
+ "cards_seen": 44,
  "record_from": "2026-09-07",
  "cards_before_record_from": 0,
  "record_from_note": "Counting from 2026-09-07. No earlier cards were set aside.",
- "distinct_players": 252,
- "distinct_games": 159,
- "carded_rows": 710,
+ "distinct_players": 253,
+ "distinct_games": 160,
+ "carded_rows": 735,
  "voids": 0,
- "unresolved": 36,
- "coverage_note": "674 of 710 published rows are graded. 0 are VOID \u2014 a rostered player who took no snaps, which is a refund at the book, not a win. 36 could not be settled at all.",
+ "unresolved": 59,
+ "coverage_note": "676 of 735 published rows are graded. 0 are VOID \u2014 a rostered player who took no snaps, which is a refund at the book, not a win. 59 could not be settled at all.",
  "over_bias_note": "\u26a0\ufe0f A VOID is a player who did not take a snap. Those are excluded rather than counted, which is what the book does.",
  "detail_file": "data/nfl/latest/record-detail.json.gz",
  "skipped": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-13",
    "why": "nothing settled yet \u2014 the log does not reach this slate"
   }
  ],
