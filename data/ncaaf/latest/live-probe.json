@@ -3,7 +3,7 @@
  "kind": "DIAGNOSTIC",
  "note": "Can the football Scores tab be live? This writes a report and changes nothing. It is FREE \u2014 ESPN's public scoreboard, no key.",
  "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?limit=400",
- "written_at": "2026-12-11T17:35:03Z",
+ "written_at": "2026-12-13T07:09:37Z",
  "usable": true,
  "http": 200,
  "variant_sweep": [
@@ -11,29 +11,29 @@
    "variant": "default (what run 1 used)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?limit=400",
    "http": 200,
-   "events": 1
+   "events": 47
   },
   {
    "variant": "groups=80 (FBS)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400",
    "http": 200,
-   "events": 1
+   "events": 47
   },
   {
    "variant": "dates=<today ET>",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261211&limit=400",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261213&limit=400",
    "http": 200,
    "events": 0
   },
   {
    "variant": "groups=80 + dates=<today ET>",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&dates=20261211&limit=400",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&dates=20261213&limit=400",
    "http": 200,
    "events": 0
   }
  ],
  "variant_used": "default (what run 1 used)",
- "events": 1,
+ "events": 47,
  "payload_shape": {
   "top_level": [
    "events",
@@ -66,7 +66,6 @@
    "dateValid",
    "format",
    "geoBroadcasts",
-   "groups",
    "highlights",
    "id",
    "leaders",
@@ -140,7 +139,7 @@
  },
  "all_needed_fields_present": true,
  "by_state": {
-  "pre": 1
+  "pre": 47
  },
  "in_progress": 0,
  "live_sample": [],
@@ -149,16 +148,77 @@
  "join": {
   "our_schedule_season": 2026,
   "our_games": 3844,
-  "espn_events": 1,
+  "espn_events": 47,
   "join_field": "our `id` vs ESPN `events[].id`",
-  "matched_on_our_id": 1,
-  "matched_on_our_espn_column": 1,
+  "matched_on_our_id": 40,
+  "matched_on_our_espn_column": 40,
   "our_games_carrying_an_espn_column": 3844,
-  "ids_in_common": 1,
-  "pct_of_espn_events_matched": 100.0,
-  "verdict": "EXACT \u2014 our `id` IS ESPN's event id, so a live tab needs no matcher at all",
-  "n_unmatched": 0,
-  "unmatched_examples": [],
+  "ids_in_common": 40,
+  "pct_of_espn_events_matched": 85.1,
+  "verdict": "PARTIAL \u2014 some ids line up and some do not; a live tab would need a fallback matcher for the rest",
+  "n_unmatched": 7,
+  "unmatched_examples": [
+   {
+    "id": "401874299",
+    "away": "TBD",
+    "home": "Utah Utes",
+    "away_score": "0",
+    "home_score": "0",
+    "state": "pre",
+    "detail": "12/30 - 7:30 PM EST",
+    "clock": "0:00",
+    "period": 0,
+    "start": "2026-12-31T00:30Z"
+   },
+   {
+    "id": "401874320",
+    "away": "TBD",
+    "home": "Notre Dame Fighting Irish",
+    "away_score": "0",
+    "home_score": "0",
+    "state": "pre",
+    "detail": "1/1 - 12:00 PM EST",
+    "clock": "0:00",
+    "period": 0,
+    "start": "2027-01-01T17:00Z"
+   },
+   {
+    "id": "401874342",
+    "away": "TBD",
+    "home": "Georgia Bulldogs",
+    "away_score": "0",
+    "home_score": "0",
+    "state": "pre",
+    "detail": "1/1 - 4:00 PM EST",
+    "clock": "0:00",
+    "period": 0,
+    "start": "2027-01-01T21:00Z"
+   },
+   {
+    "id": "401874321",
+    "away": "TBD",
+    "home": "Wake Forest Demon Deacons",
+    "away_score": "0",
+    "home_score": "0",
+    "state": "pre",
+    "detail": "1/1 - 8:00 PM EST",
+    "clock": "0:00",
+    "period": 0,
+    "start": "2027-01-02T01:00Z"
+   },
+   {
+    "id": "401874300",
+    "away": "TBD",
+    "home": "TBD",
+    "away_score": "0",
+    "home_score": "0",
+    "state": "pre",
+    "detail": "1/14 - 7:30 PM EST",
+    "clock": "0:00",
+    "period": 0,
+    "start": "2027-01-15T00:30Z"
+   }
+  ],
   "direction_note": "\u26a0\ufe0f THIS IS 'HOW MANY OF ESPN'S EVENTS ARE OURS'. It is NOT 'how many of our games ESPN sent' \u2014 see `coverage`, which is the direction that decides the feature."
  },
  "coverage": {
@@ -166,23 +226,170 @@
   "counted_on": "our `id`, ET slate day",
   "per_date": [
    {
-    "et_date": "2026-12-12",
+    "et_date": "2026-12-15",
+    "espn_events": 2,
+    "our_games": 2,
+    "ours_that_espn_returned": 2,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-16",
     "espn_events": 1,
-    "our_games": 11,
+    "our_games": 1,
     "ours_that_espn_returned": 1,
-    "ours_MISSING_from_espn": 10,
-    "pct_of_ours_present": 9.1,
-    "missing_examples": [
-     "Wisconsin Platteville @ Baldwin Wallace",
-     "UNC Pembroke @ Ferris State",
-     "Endicott @ SUNY Cortland",
-     "Prairie View A&M @ South Carolina State",
-     "Youngstown State @ South Dakota State"
-    ]
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-18",
+    "espn_events": 3,
+    "our_games": 3,
+    "ours_that_espn_returned": 3,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-19",
+    "espn_events": 3,
+    "our_games": 3,
+    "ours_that_espn_returned": 3,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-21",
+    "espn_events": 2,
+    "our_games": 2,
+    "ours_that_espn_returned": 2,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-22",
+    "espn_events": 3,
+    "our_games": 3,
+    "ours_that_espn_returned": 3,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-23",
+    "espn_events": 4,
+    "our_games": 4,
+    "ours_that_espn_returned": 4,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-24",
+    "espn_events": 2,
+    "our_games": 2,
+    "ours_that_espn_returned": 2,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-26",
+    "espn_events": 5,
+    "our_games": 5,
+    "ours_that_espn_returned": 5,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-28",
+    "espn_events": 2,
+    "our_games": 2,
+    "ours_that_espn_returned": 2,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-29",
+    "espn_events": 3,
+    "our_games": 3,
+    "ours_that_espn_returned": 3,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-30",
+    "espn_events": 3,
+    "our_games": 2,
+    "ours_that_espn_returned": 2,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2026-12-31",
+    "espn_events": 4,
+    "our_games": 4,
+    "ours_that_espn_returned": 4,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2027-01-01",
+    "espn_events": 3,
+    "our_games": 0,
+    "ours_that_espn_returned": 0,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": null,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2027-01-02",
+    "espn_events": 4,
+    "our_games": 4,
+    "ours_that_espn_returned": 4,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": 100.0,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2027-01-14",
+    "espn_events": 1,
+    "our_games": 0,
+    "ours_that_espn_returned": 0,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": null,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2027-01-15",
+    "espn_events": 1,
+    "our_games": 0,
+    "ours_that_espn_returned": 0,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": null,
+    "missing_examples": []
+   },
+   {
+    "et_date": "2027-01-25",
+    "espn_events": 1,
+    "our_games": 0,
+    "ours_that_espn_returned": 0,
+    "ours_MISSING_from_espn": 0,
+    "pct_of_ours_present": null,
+    "missing_examples": []
    }
   ],
-  "worst_pct_of_ours_present": 9.1,
-  "verdict": "\ud83d\udd34 PARTIAL \u2014 as low as 9.1% of our games on a day. \u26d4 A live tab built on this would leave the rest looking unstarted; it must mark only the games the feed actually returned and say so",
+  "worst_pct_of_ours_present": 100.0,
+  "verdict": "FULL \u2014 ESPN returned every game we have on these days, so a live tab can cover the whole slate",
   "note": "\u26a0\ufe0f ET SLATE DAY, NOT UTC. A Saturday 8pm ET kickoff is Sunday in UTC and dating it by UTC splits one slate across two days (rule 107)."
  },
  "staleness_note": "\u26d4 A SINGLE PULL CANNOT MEASURE HOW OFTEN THIS UPDATES \u2014 so this run takes a second one and compares, rather than leaving the question open.",
@@ -190,9 +397,9 @@
  "refresh_note": "\u26d4 NOT MEASURED, ON PURPOSE. Nothing was in progress, and two identical pulls of a board of finals measure nothing.",
  "browser_can_poll_directly": {
   "access_control_allow_origin": "*",
-  "cache_control": "max-age=3",
+  "cache_control": "max-age=10",
   "age": null,
   "verdict": "\u2705 YES \u2014 the header allows any origin, so index.html can fetch this the same way the MLB tab already polls statsapi. NO cron, NO stored file, NO commit; the page is as live as the feed."
  },
- "conclusion": "1 events via [default (what run 1 used)], 0 in progress. JOIN: EXACT \u2014 our `id` IS ESPN's event id, so a live tab needs no matcher at all | COVERAGE: \ud83d\udd34 PARTIAL \u2014 as low as 9.1% of our games on a day. \u26d4 A live tab built on this would leave the rest looking unstarted; it must mark only the games the feed actually returned and say so"
+ "conclusion": "47 events via [default (what run 1 used)], 0 in progress. JOIN: PARTIAL \u2014 some ids line up and some do not; a live tab would need a fallback matcher for the rest | COVERAGE: FULL \u2014 ESPN returned every game we have on these days, so a live tab can cover the whole slate"
 }
