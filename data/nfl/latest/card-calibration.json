@@ -1,17 +1,17 @@
 {
  "league": "nfl",
  "kind": "DESCRIPTIVE",
- "built_at": "2026-12-14T00:12:14Z",
+ "built_at": "2026-12-14T11:35:55Z",
  "spec": "research/fb_card_calibration_spec.md",
  "bands": [
   {
    "bucket": "50-60%",
    "graded": {
-    "value": 256,
+    "value": 272,
     "basis": "DESCRIPTIVE"
    },
    "stated": {
-    "value": 54.2,
+    "value": 54.3,
     "basis": "DESCRIPTIVE"
    },
    "actual": {
@@ -23,34 +23,34 @@
   {
    "bucket": "60-70%",
    "graded": {
-    "value": 35,
+    "value": 41,
     "basis": "DESCRIPTIVE"
    },
    "stated": {
-    "value": 63.1,
+    "value": 63.4,
     "basis": "DESCRIPTIVE"
    },
    "actual": {
-    "value": 42.9,
+    "value": 36.6,
     "basis": "DESCRIPTIVE"
    },
-   "flag": "OK"
+   "flag": "UNDER"
   },
   {
    "bucket": "70-80%",
    "graded": {
-    "value": 9,
+    "value": 10,
     "basis": "DESCRIPTIVE"
    },
    "stated": {
-    "value": 74.1,
+    "value": 74.4,
     "basis": "DESCRIPTIVE"
    },
    "actual": {
-    "value": 55.6,
+    "value": 60.0,
     "basis": "DESCRIPTIVE"
    },
-   "flag": "NOT_MEASURABLE"
+   "flag": "OK"
   },
   {
    "bucket": "80-90%",
@@ -359,13 +359,13 @@
   "superseded_by": "research/fb_card_calibration_spec.md \u00a73a [Sam, 2026-11-18]: re-registered on season-blend+props-own, games from 2026-11-23"
  },
  "test_reregistered": {
-  "n": 12,
-  "mean_d": -0.017711528138858245,
-  "t": -0.2408401799200969,
-  "p": 0.5839413289939439,
-  "clusters": 3,
+  "n": 35,
+  "mean_d": 0.04765035060863108,
+  "t": 0.8038978676317134,
+  "p": 0.21744712640451352,
+  "clusters": 15,
   "verdict": "NOT YET MEASURABLE",
-  "graded_picks": 192,
+  "graded_picks": 215,
   "min_n": 500,
   "alpha": 0.05,
   "applied": false,
@@ -374,9 +374,9 @@
   "spec": "research/fb_card_calibration_spec.md \u00a73a",
   "log_loss": {
    "nfl": {
-    "n": 9,
-    "raw": 0.6804696673541257,
-    "calibrated": 0.7518678241710898
+    "n": 32,
+    "raw": 0.7402138089226858,
+    "calibrated": 0.7015351464971948
    },
    "ncaaf": {
     "n": 3,
@@ -388,35 +388,47 @@
    "raw": [
     {
      "bucket": "50-60%",
-     "n": 11,
-     "stated": 54.4,
-     "actual": 18.2
+     "n": 27,
+     "stated": 55.3,
+     "actual": 37.0
+    },
+    {
+     "bucket": "60-70%",
+     "n": 6,
+     "stated": 65.2,
+     "actual": 0.0
     },
     {
      "bucket": "70-80%",
-     "n": 1,
-     "stated": 72.0,
+     "n": 2,
+     "stated": 74.5,
      "actual": 100.0
     }
    ],
    "calibrated": [
     {
-     "bucket": "30-40%",
+     "bucket": "20-30%",
      "n": 1,
-     "stated": 33.4,
+     "stated": 28.3,
      "actual": 100.0
     },
     {
+     "bucket": "30-40%",
+     "n": 5,
+     "stated": 37.3,
+     "actual": 20.0
+    },
+    {
      "bucket": "40-50%",
-     "n": 6,
-     "stated": 48.6,
-     "actual": 16.7
+     "n": 20,
+     "stated": 47.5,
+     "actual": 35.0
     },
     {
      "bucket": "50-60%",
-     "n": 5,
+     "n": 9,
      "stated": 51.8,
-     "actual": 20.0
+     "actual": 33.3
     }
    ]
   },
@@ -430,8 +442,8 @@
   },
   "newest_graded": {
    "nfl": {
-    "method": "2026-12-10",
-    "any": "2026-12-10"
+    "method": "2026-12-13",
+    "any": "2026-12-13"
    },
    "ncaaf": {
     "method": "2026-12-12",
