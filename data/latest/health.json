@@ -1,10 +1,10 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-14T04:06:00Z",
+ "checked_at": "2026-12-14T04:07:13Z",
  "et_date": "2026-12-14",
  "healthy": false,
  "broken": 0,
- "degraded": 4,
+ "degraded": 5,
  "findings": [
   {
    "key": "late:gamelines:mlb",
@@ -32,6 +32,13 @@
    "severity": "DEGRADED",
    "what": "mlb props-pitcher was built 113 minutes after it was due",
    "why": "due 2026-12-13T20:00Z, built 2026-12-13T21:52Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-pitcher build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 102% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 102%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -83,6 +90,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 2 hours old"
+  "jobs_measured": 341,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57)"
  }
 }
