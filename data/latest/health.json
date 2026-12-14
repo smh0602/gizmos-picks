@@ -1,11 +1,18 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-14T06:48:26Z",
+ "checked_at": "2026-12-14T07:37:44Z",
  "et_date": "2026-12-14",
  "healthy": false,
  "broken": 0,
- "degraded": 5,
+ "degraded": 6,
  "findings": [
+  {
+   "key": "stored:ncaaf",
+   "severity": "DEGRADED",
+   "what": "1 stored-only ncaaf file(s) are stale or missing (no tab or model reads them yet)",
+   "why": "data/ncaaf/latest/adv-2026.json.gz. \u26d4 The converge loop never plans a run for a stored-only file: only its writer's own run (cfb-probe) rewrites it, when that runs for its own deadlines, and a missing or unreadable history season is rebuilt then.",
+   "repair": null
+  },
   {
    "key": "late:gamelines:mlb",
    "severity": "DEGRADED",
@@ -51,7 +58,7 @@
   "pulled_at": "2026-12-13T21:53:17Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 8.9,
+  "reading_age_hours": 9.7,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-13T21:53:17Z",
   "source": "data/2026-12-13/props-pitcher/2153.json.gz",
@@ -90,7 +97,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 351,
+  "jobs_measured": 359,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1839s past its 320-minute hold, 102% of the 1800s its 350-minute clock leaves after it (run 4712, 2026-12-07T18:57)"
