@@ -1,7 +1,7 @@
 {
  "league": "ncaaf",
  "kind": "DESCRIPTIVE",
- "built_at": "2026-12-13T13:47:23Z",
+ "built_at": "2026-12-14T13:13:53Z",
  "spec": "research/fb_card_calibration_spec.md",
  "bands": [
   {
@@ -473,13 +473,13 @@
   "superseded_by": "research/fb_card_calibration_spec.md \u00a73a [Sam, 2026-11-18]: re-registered on season-blend+props-own, games from 2026-11-23"
  },
  "test_reregistered": {
-  "n": 12,
-  "mean_d": -0.017711528138858245,
-  "t": -0.2408401799200969,
-  "p": 0.5839413289939439,
-  "clusters": 3,
+  "n": 35,
+  "mean_d": 0.04765035060863108,
+  "t": 0.8038978676317134,
+  "p": 0.21744712640451352,
+  "clusters": 15,
   "verdict": "NOT YET MEASURABLE",
-  "graded_picks": 192,
+  "graded_picks": 215,
   "min_n": 500,
   "alpha": 0.05,
   "applied": false,
@@ -488,9 +488,9 @@
   "spec": "research/fb_card_calibration_spec.md \u00a73a",
   "log_loss": {
    "nfl": {
-    "n": 9,
-    "raw": 0.6804696673541257,
-    "calibrated": 0.7518678241710898
+    "n": 32,
+    "raw": 0.7402138089226858,
+    "calibrated": 0.7015351464971948
    },
    "ncaaf": {
     "n": 3,
@@ -502,35 +502,47 @@
    "raw": [
     {
      "bucket": "50-60%",
-     "n": 11,
-     "stated": 54.4,
-     "actual": 18.2
+     "n": 27,
+     "stated": 55.3,
+     "actual": 37.0
+    },
+    {
+     "bucket": "60-70%",
+     "n": 6,
+     "stated": 65.2,
+     "actual": 0.0
     },
     {
      "bucket": "70-80%",
-     "n": 1,
-     "stated": 72.0,
+     "n": 2,
+     "stated": 74.5,
      "actual": 100.0
     }
    ],
    "calibrated": [
     {
-     "bucket": "30-40%",
+     "bucket": "20-30%",
      "n": 1,
-     "stated": 33.4,
+     "stated": 28.3,
      "actual": 100.0
     },
     {
+     "bucket": "30-40%",
+     "n": 5,
+     "stated": 37.3,
+     "actual": 20.0
+    },
+    {
      "bucket": "40-50%",
-     "n": 6,
-     "stated": 48.6,
-     "actual": 16.7
+     "n": 20,
+     "stated": 47.5,
+     "actual": 35.0
     },
     {
      "bucket": "50-60%",
-     "n": 5,
+     "n": 9,
      "stated": 51.8,
-     "actual": 20.0
+     "actual": 33.3
     }
    ]
   },
@@ -544,8 +556,8 @@
   },
   "newest_graded": {
    "nfl": {
-    "method": "2026-12-10",
-    "any": "2026-12-10"
+    "method": "2026-12-13",
+    "any": "2026-12-13"
    },
    "ncaaf": {
     "method": "2026-12-12",
