@@ -1,10 +1,10 @@
 {
  "date": "2026-12-15",
  "league": "ncaaf",
- "generated_at": "2026-12-14T14:09:10Z",
+ "generated_at": "2026-12-15T12:35:30Z",
  "generated_by": "card_fb.py",
- "kind": "RECORD + MARKET",
- "odds_pulled_at": "2026-12-12T19:10:27Z",
+ "kind": "MODEL + RECORD + MARKET",
+ "odds_pulled_at": "2026-12-15T12:35:13Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own+game-HC",
  "props_model_used": true,
@@ -12,7 +12,7 @@
  "snap_floor": null,
  "denominator": "every game he appears in (union denominator)",
  "min_games": 6,
- "n_gated_by_measurement": 0,
+ "n_gated_by_measurement": 12,
  "rate_gates": {
   "min_reception_line": 3.5,
   "measured_markets": [
@@ -100,7 +100,7 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-14T14:08:43Z",
-  "ladder_built_at": "2026-12-14T14:08:49Z",
+  "ladder_built_at": "2026-12-15T12:35:17Z",
   "alt_spreads": 0
  },
  "scores_shown": [
@@ -186,28 +186,382 @@
   }
  ],
  "game_lines_rule": "The game model's own 1 pick(s) for 2026-12-15 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
- "top_plays": [],
+ "top_plays": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dexter Williams II",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 178.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633724969&selectionId=50404353",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 79,
+   "raw": "14 of 15",
+   "record": "14 of 15",
+   "rate": 74,
+   "break_even": 53.3,
+   "edge": 25.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 8,
+    "h26": 7,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.551,
+    "weighted_n": 9.91,
+    "mean_all": 75.133
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 98.38,
+   "projection": 75.1,
+   "projection_unit": "pass yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 75.1 pass yds a game.",
+   "why": [
+    "<b>Dexter Williams II</b> went under 178.5 pass yds in <b>7 of 7 games</b> in 2026 and 7 of 8 in 2025, in the games he appears in."
+   ],
+   "model_p": 78.8,
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jahiem White",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 100.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987284&selectionId=103378389",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "7 of 15",
+   "record": "7 of 15",
+   "rate": 64,
+   "break_even": 53.3,
+   "edge": 4.7,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 5,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.908,
+    "weighted_n": 13.47,
+    "mean_all": 105.467
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 66.5,
+   "projection": 105.5,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 105.5 rush yds a game.",
+   "why": [
+    "<b>Jahiem White</b> went under 100.5 rush yds in <b>5 of 13 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 58.0,
+   "rank": 3
+  }
+ ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 0,
-  "same_game_already_listed": 0,
+  "same_player_already_listed": 1,
+  "same_game_already_listed": 29,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 0,
+  "pool_after_price_gate": 32,
   "cap": 10,
-  "distinct_games": 0,
-  "shared_with_board_head": 0,
-  "board_head_size": 0
+  "distinct_games": 2,
+  "shared_with_board_head": 2,
+  "board_head_size": 10
  },
- "top_plays_rule": "No top plays for 2026-12-15. Nothing is priced for this day yet, so there was nothing to rank. \u26a0\ufe0f When rows do arrive, only those carrying a record are ranked \u2014 ranking by price would be ranking by which bet pays worst while calling it 'most likely to hit'.",
+ "top_plays_rule": "The 2 most likely to hit for 2026-12-15 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 2 of 10, over 2 game(s). 29 row(s) were held back because their game was already represented and 1 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
-  "2": [],
+  "2": [
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Jahiem White u100.5 rush yds"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 45.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     58
+    ],
+    "break_even": 28.4,
+    "edge": 17.4,
+    "ev_30": 18.44
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Dalton Carnes o1.5 rec"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 45.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     57
+    ],
+    "break_even": 28.4,
+    "edge": 16.7,
+    "ev_30": 17.6
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Chance Morrow u53.5 rec yds"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 44.2,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     56
+    ],
+    "break_even": 28.4,
+    "edge": 15.9,
+    "ev_30": 16.77
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Max Reese o2.5 rec"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     106
+    ],
+    "multiplier": 3.867,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 44.2,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     56
+    ],
+    "break_even": 25.9,
+    "edge": 18.4,
+    "ev_30": 21.32
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Dalton Carnes o16.5 rec yds"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 43.5,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     55
+    ],
+    "break_even": 28.4,
+    "edge": 15.1,
+    "ev_30": 15.93
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Justin Stevenson u65.5 rec yds"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 43.5,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     55
+    ],
+    "break_even": 28.4,
+    "edge": 15.1,
+    "ev_30": 15.93
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Justin Stevenson u4.5 rec"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -136
+    ],
+    "multiplier": 3.257,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 42.7,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     54
+    ],
+    "break_even": 30.7,
+    "edge": 12.0,
+    "ev_30": 11.69
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Jason Wright u187.5 pass yds"
+    ],
+    "games": [
+     "Kennesaw State Owls @ Tulsa Golden Hurricane",
+     "Buffalo Bulls @ North Texas Mean Green"
+    ],
+    "game_ids": [
+     "2b9c57781640f89a366cb84deb8ca152",
+     "8530fca72fafd8feddc42d15f3300f63"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 41.9,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     79,
+     53
+    ],
+    "break_even": 28.4,
+    "edge": 13.5,
+    "ev_30": 14.26
+   }
+  ],
   "3": [],
   "4": []
  },
  "parlay_meta": {
-  "pool": 0,
-  "rated_legs": 0,
+  "pool": 17,
+  "rated_legs": 32,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -216,18 +570,18 @@
    },
    {
     "decimal": "1.3-1.6",
-    "available": 0,
-    "taken": 0
+    "available": 2,
+    "taken": 2
    },
    {
     "decimal": "1.6-2",
-    "available": 0,
-    "taken": 0
+    "available": 27,
+    "taken": 12
    },
    {
     "decimal": "2-3",
-    "available": 0,
-    "taken": 0
+    "available": 3,
+    "taken": 3
    },
    {
     "decimal": "3-99",
@@ -236,24 +590,294 @@
    }
   ],
   "rejected": {
-   "same_game": 0,
+   "same_game": 3124,
    "same_player": 0,
    "mixed_book": 0,
    "out_of_band": 0
   },
-  "note": "0 rated legs, 0 in the stratified pool. Rejected: 0 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "32 rated legs, 17 in the stratified pool. Rejected: 3124 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
-  "2": [],
-  "3": []
+  "2": [
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Damari Alston u79.5 rush yds"
+    ],
+    "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+    "game_id": "2b9c57781640f89a366cb84deb8ca152",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.524,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 60,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     79,
+     60
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Jahiem White u100.5 rush yds",
+     "Dalton Carnes o1.5 rec"
+    ],
+    "game": "Buffalo Bulls @ North Texas Mean Green",
+    "game_id": "8530fca72fafd8feddc42d15f3300f63",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.524,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58,
+     57
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Jimmy Calloway o2.5 rec"
+    ],
+    "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+    "game_id": "2b9c57781640f89a366cb84deb8ca152",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -215
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 2.75,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     79,
+     57
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Jahiem White u100.5 rush yds",
+     "Max Reese o2.5 rec"
+    ],
+    "game": "Buffalo Bulls @ North Texas Mean Green",
+    "game_id": "8530fca72fafd8feddc42d15f3300f63",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     106
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.867,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58,
+     56
+    ],
+    "band_floor": 1.8
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Damari Alston u79.5 rush yds",
+     "Jimmy Calloway o2.5 rec"
+    ],
+    "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+    "game_id": "2b9c57781640f89a366cb84deb8ca152",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -215
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 5.163,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     79,
+     60,
+     57
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Jahiem White u100.5 rush yds",
+     "Dalton Carnes o1.5 rec",
+     "Max Reese o2.5 rec"
+    ],
+    "game": "Buffalo Bulls @ North Texas Mean Green",
+    "game_id": "8530fca72fafd8feddc42d15f3300f63",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     106
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 7.259,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58,
+     57,
+     56
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Jahiem White u100.5 rush yds",
+     "Max Reese o2.5 rec",
+     "Chance Morrow u53.5 rec yds"
+    ],
+    "game": "Buffalo Bulls @ North Texas Mean Green",
+    "game_id": "8530fca72fafd8feddc42d15f3300f63",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     106,
+     -114
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 7.259,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58,
+     56,
+     56
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Dexter Williams II u178.5 pass yds",
+     "Damari Alston u79.5 rush yds",
+     "Javon Ross o38.5 rec yds"
+    ],
+    "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+    "game_id": "2b9c57781640f89a366cb84deb8ca152",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -114
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 6.615,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 55,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     79,
+     60,
+     55
+    ],
+    "band_floor": 3.0
+   }
+  ]
  },
  "sgp_meta": {
-  "games_with_rated_legs": 0,
+  "games_with_rated_legs": 2,
   "games_with_a_line_row": 0,
-  "games_used": 0,
+  "games_used": 2,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 0,
+   "same_player": 54,
    "mixed_book": 0,
    "below_floor": 0,
    "no_rated_leg": 0,
@@ -262,34 +886,1776 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "0 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "2 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
- "projections": {},
- "name_match_rate": null,
- "n_priced": 0,
+ "projections": {
+  "Brayden Munroe|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.2 TD a game."
+  },
+  "DJ McKinney|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Damari Alston|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Davis Bryson|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Dexter Williams II|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Dylan Gary|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Javon Rogers|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Javon Ross|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Jimmy Calloway|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Landon Varnes|player_anytime_td|yes|None": {
+   "v": 0.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 6 games this record is built from \u2014 0.0 TD a game."
+  },
+  "Latrelle Murrell|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Oran Singleton Jr.|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Trequan Jones|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Triston Morgan|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 6 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Dexter Williams II|player_pass_yds|over|178.5": {
+   "v": 75.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 75.1 pass yds a game."
+  },
+  "Dexter Williams II|player_pass_yds|under|178.5": {
+   "v": 75.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 75.1 pass yds a game."
+  },
+  "Landon Varnes|player_pass_yds|over|218.5": {
+   "v": 186.5,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 6 games this record is built from \u2014 186.5 pass yds a game."
+  },
+  "Landon Varnes|player_pass_yds|under|218.5": {
+   "v": 186.5,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 6 games this record is built from \u2014 186.5 pass yds a game."
+  },
+  "Brayden Munroe|player_reception_yds|over|30.5": {
+   "v": 47.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 47.6 rec yds a game."
+  },
+  "Brayden Munroe|player_reception_yds|under|30.5": {
+   "v": 47.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 47.6 rec yds a game."
+  },
+  "Davis Bryson|player_reception_yds|over|33.5": {
+   "v": 23.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 23.0 rec yds a game."
+  },
+  "Davis Bryson|player_reception_yds|under|33.5": {
+   "v": 23.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 23.0 rec yds a game."
+  },
+  "Dylan Gary|player_reception_yds|over|55.5": {
+   "v": 52.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 52.8 rec yds a game."
+  },
+  "Dylan Gary|player_reception_yds|under|55.5": {
+   "v": 52.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 52.8 rec yds a game."
+  },
+  "Javon Ross|player_reception_yds|over|38.5": {
+   "v": 55.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 55.3 rec yds a game."
+  },
+  "Javon Ross|player_reception_yds|under|38.5": {
+   "v": 55.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 55.3 rec yds a game."
+  },
+  "Jimmy Calloway|player_reception_yds|over|37.5": {
+   "v": 33.4,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 33.4 rec yds a game."
+  },
+  "Jimmy Calloway|player_reception_yds|under|37.5": {
+   "v": 33.4,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 33.4 rec yds a game."
+  },
+  "Oran Singleton Jr.|player_reception_yds|over|63.5": {
+   "v": 64.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 64.9 rec yds a game."
+  },
+  "Oran Singleton Jr.|player_reception_yds|under|63.5": {
+   "v": 64.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 64.9 rec yds a game."
+  },
+  "Davis Bryson|player_receptions|over|3.5": {
+   "v": 2.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 2.3 rec a game."
+  },
+  "Davis Bryson|player_receptions|under|3.5": {
+   "v": 2.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 2.3 rec a game."
+  },
+  "Dylan Gary|player_receptions|over|4.5": {
+   "v": 3.9,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.9 rec a game."
+  },
+  "Dylan Gary|player_receptions|under|4.5": {
+   "v": 3.9,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.9 rec a game."
+  },
+  "Javon Ross|player_receptions|over|3.5": {
+   "v": 3.6,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 3.6 rec a game."
+  },
+  "Javon Ross|player_receptions|under|3.5": {
+   "v": 3.6,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 3.6 rec a game."
+  },
+  "Oran Singleton Jr.|player_receptions|over|5.5": {
+   "v": 5.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 5.4 rec a game."
+  },
+  "Oran Singleton Jr.|player_receptions|under|5.5": {
+   "v": 5.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 5.4 rec a game."
+  },
+  "Damari Alston|player_rush_yds|over|79.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 50.8 rush yds a game."
+  },
+  "Damari Alston|player_rush_yds|under|79.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 50.8 rush yds a game."
+  },
+  "Latrelle Murrell|player_rush_yds|over|26.5": {
+   "v": 26.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 26.1 rush yds a game."
+  },
+  "Latrelle Murrell|player_rush_yds|under|26.5": {
+   "v": 26.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 26.1 rush yds a game."
+  },
+  "Trequan Jones|player_rush_yds|over|55.5": {
+   "v": 57.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 57.1 rush yds a game."
+  },
+  "Trequan Jones|player_rush_yds|under|55.5": {
+   "v": 57.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 57.1 rush yds a game."
+  },
+  "Brendon Haygood|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Chance Morrow|player_anytime_td|yes|None": {
+   "v": 0.8,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.8 TD a game."
+  },
+  "Corri Milliner|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 10 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Jahiem White|player_anytime_td|yes|None": {
+   "v": 1.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 1.4 TD a game."
+  },
+  "Jason Wright|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Josiah Martin|player_anytime_td|yes|None": {
+   "v": 0.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 9 games this record is built from \u2014 0.0 TD a game."
+  },
+  "Justin Stevenson|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Kyle Koch|player_anytime_td|yes|None": {
+   "v": 0.8,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 0.8 TD a game."
+  },
+  "Max Reese|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Messiah Burch|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Nino Hill|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 6 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Terrance Shelton Jr.|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Jason Wright|player_pass_yds|over|187.5": {
+   "v": 121.3,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 121.3 pass yds a game."
+  },
+  "Jason Wright|player_pass_yds|under|187.5": {
+   "v": 121.3,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 121.3 pass yds a game."
+  },
+  "Chance Morrow|player_reception_yds|over|53.5": {
+   "v": 58.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 58.9 rec yds a game."
+  },
+  "Chance Morrow|player_reception_yds|under|53.5": {
+   "v": 58.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 58.9 rec yds a game."
+  },
+  "Jahiem White|player_reception_yds|over|16.5": {
+   "v": 24.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 24.7 rec yds a game."
+  },
+  "Jahiem White|player_reception_yds|under|16.5": {
+   "v": 24.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 24.7 rec yds a game."
+  },
+  "Justin Stevenson|player_reception_yds|over|65.5": {
+   "v": 92.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 92.1 rec yds a game."
+  },
+  "Justin Stevenson|player_reception_yds|under|65.5": {
+   "v": 92.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 92.1 rec yds a game."
+  },
+  "Max Reese|player_reception_yds|over|29.5": {
+   "v": 46.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 46.2 rec yds a game."
+  },
+  "Max Reese|player_reception_yds|under|29.5": {
+   "v": 46.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 46.2 rec yds a game."
+  },
+  "Chance Morrow|player_receptions|over|3.5": {
+   "v": 4.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 4.3 rec a game."
+  },
+  "Chance Morrow|player_receptions|under|3.5": {
+   "v": 4.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 4.3 rec a game."
+  },
+  "Justin Stevenson|player_receptions|over|4.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 5.5 rec a game."
+  },
+  "Justin Stevenson|player_receptions|under|4.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 5.5 rec a game."
+  },
+  "Jahiem White|player_rush_yds|over|100.5": {
+   "v": 105.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 105.5 rush yds a game."
+  },
+  "Jahiem White|player_rush_yds|under|100.5": {
+   "v": 105.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 105.5 rush yds a game."
+  },
+  "Jason Wright|player_rush_yds|over|15.5": {
+   "v": 16.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 16.8 rush yds a game."
+  },
+  "Jason Wright|player_rush_yds|under|15.5": {
+   "v": 16.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 16.8 rush yds a game."
+  }
+ },
+ "name_match_rate": 0.95,
+ "n_priced": 38,
  "single_day": true,
  "slate_date": "2026-12-15",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 0,
+ "n_on_slate_day": 38,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2026-12-15 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
- "empty_reason": "No College Football picks for 2026-12-15. Nothing is priced for this day yet. An empty board on a day with no games is the correct result, not a failure \u2014 the card was built and it found nothing to show.",
+ "empty_reason": null,
  "short_reason": null,
- "coverage": "0 priced football rows for 2026-12-15 across 0 board games; 0 shown.",
+ "coverage": "38 priced football rows for 2026-12-15 across 2 board games; 25 shown.",
  "calibration_warning": "This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 70-80%, those plays hit 33.3% (12 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 49% against a claimed 54.9% (-5.9 pts, n=143); 60-70 hit 53.3% against a claimed 62.2% (-8.9 pts, n=60). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 203 graded College Football plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": "College records are counted over the games a player appears in. College box scores list him only when he did something, so a game he played quietly can be missing \u2014 which nudges an over slightly high. That gap was measured against the NFL, where the true figure is known: a median of 0.2 percentage points and 3.8 at the 90th percentile. Short reception lines, where the gap is biggest, carry no record at all.",
- "picks": [],
- "liked": [],
- "n_longshots_excluded": 0,
+ "picks": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dexter Williams II",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 178.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633724969&selectionId=50404353",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 79,
+   "raw": "14 of 15",
+   "record": "14 of 15",
+   "rate": 74,
+   "break_even": 53.3,
+   "edge": 25.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 8,
+    "h26": 7,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.551,
+    "weighted_n": 9.91,
+    "mean_all": 75.133
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 98.38,
+   "projection": 75.1,
+   "projection_unit": "pass yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 75.1 pass yds a game.",
+   "why": [
+    "<b>Dexter Williams II</b> went under 178.5 pass yds in <b>7 of 7 games</b> in 2026 and 7 of 8 in 2025, in the games he appears in."
+   ],
+   "model_p": 78.8,
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Damari Alston",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 79.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633729359&selectionId=103191075",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 60,
+   "raw": "14 of 16",
+   "record": "14 of 16",
+   "rate": 88,
+   "break_even": 53.3,
+   "edge": 6.7,
+   "season_detail": {
+    "h25": 3,
+    "n25": 4,
+    "h26": 11,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.848,
+    "weighted_n": 13.0,
+    "mean_all": 50.812
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 32.0,
+   "projection": 50.8,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 50.8 rush yds a game.",
+   "why": [
+    "<b>Damari Alston</b> went under 79.5 rush yds in <b>11 of 12 games</b> in 2026 and 3 of 4 in 2025, in the games he appears in."
+   ],
+   "model_p": 60.2,
+   "rank": 2
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jahiem White",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 100.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987284&selectionId=103378389",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "7 of 15",
+   "record": "7 of 15",
+   "rate": 64,
+   "break_even": 53.3,
+   "edge": 4.7,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 5,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.908,
+    "weighted_n": 13.47,
+    "mean_all": 105.467
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 66.5,
+   "projection": 105.5,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 105.5 rush yds a game.",
+   "why": [
+    "<b>Jahiem White</b> went under 100.5 rush yds in <b>5 of 13 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 58.0,
+   "rank": 3
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dalton Carnes",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 1.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987303&selectionId=105762188",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 57.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 3.7,
+   "rank": 4
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jimmy Calloway",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -215,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730550&selectionId=60541265",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 57.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 68.3,
+   "edge": -11.3,
+   "rank": 5,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Max Reese",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": 106,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987304&selectionId=103378515",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 56,
+   "model_p": 55.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 48.5,
+   "edge": 7.5,
+   "rank": 6
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Chance Morrow",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 53.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987292&selectionId=103448685",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "10 of 16",
+   "record": "10 of 16",
+   "rate": 67,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 2,
+    "n25": 3,
+    "h26": 8,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.733,
+    "weighted_n": 13.71,
+    "mean_all": 58.875
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 43.0,
+   "projection": 58.9,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 58.9 rec yds a game.",
+   "why": [
+    "<b>Chance Morrow</b> went under 53.5 rec yds in <b>8 of 13 games</b> in 2026 and 2 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.7,
+   "rank": 7
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Javon Ross",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 38.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730543&selectionId=103372362",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "5 of 12",
+   "record": "5 of 12",
+   "rate": 41,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.394,
+    "weighted_n": 12.0,
+    "mean_all": 55.333
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 55.33,
+   "projection": 55.3,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 55.3 rec yds a game.",
+   "why": [
+    "<b>Javon Ross</b> went over 38.5 rec yds in <b>5 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 54.7,
+   "rank": 8
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dalton Carnes",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 16.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987290&selectionId=105762188",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 55,
+   "model_p": 55.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 1.7,
+   "rank": 9
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Justin Stevenson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 65.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987289&selectionId=103378452",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "4 of 12",
+   "record": "4 of 12",
+   "rate": 57,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 4,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.808,
+    "weighted_n": 12.0,
+    "mean_all": 92.083
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 92.08,
+   "projection": 92.1,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 92.1 rec yds a game.",
+   "why": [
+    "<b>Justin Stevenson</b> went under 65.5 rec yds in <b>4 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 54.8,
+   "rank": 10
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Trequan Jones",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 55.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633729360&selectionId=103191119",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "13 of 25",
+   "record": "13 of 25",
+   "rate": 64,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 6,
+    "n25": 13,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.735,
+    "weighted_n": 15.25,
+    "mean_all": 57.08
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 60.92,
+   "projection": 57.1,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 57.1 rush yds a game.",
+   "why": [
+    "<b>Trequan Jones</b> went under 55.5 rush yds in <b>7 of 12 games</b> in 2026 and 6 of 13 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.3,
+   "rank": 11
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Justin Stevenson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 4.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -136,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987302&selectionId=103378452",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "5 of 12",
+   "record": "5 of 12",
+   "rate": 61,
+   "break_even": 57.6,
+   "edge": -3.6,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.794,
+    "weighted_n": 12.0,
+    "mean_all": 5.5
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 5.5,
+   "projection": 5.5,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 5.5 rec a game.",
+   "why": [
+    "<b>Justin Stevenson</b> went under 4.5 rec in <b>5 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 53.8,
+   "rank": 12,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Latrelle Murrell",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 26.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633727493&selectionId=106201107",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "8 of 11",
+   "record": "8 of 11",
+   "rate": 60,
+   "break_even": 53.3,
+   "edge": -0.3,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 8,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.485,
+    "weighted_n": 11.0,
+    "mean_all": 26.091
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 26.09,
+   "projection": 26.1,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 26.1 rush yds a game.",
+   "why": [
+    "<b>Latrelle Murrell</b> went under 26.5 rush yds in <b>8 of 11 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 52.6,
+   "rank": 13,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jason Wright",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 187.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633986800&selectionId=102879287",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "14 of 15",
+   "record": "14 of 15",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": -0.3,
+   "season_detail": {
+    "h25": 3,
+    "n25": 3,
+    "h26": 11,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.577,
+    "weighted_n": 12.75,
+    "mean_all": 121.333
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 0.0,
+   "projection": 121.3,
+   "projection_unit": "pass yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 121.3 pass yds a game.",
+   "why": [
+    "<b>Jason Wright</b> went under 187.5 pass yds in <b>11 of 12 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 53.4,
+   "rank": 14,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Max Reese",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 29.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987291&selectionId=103378515",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "7 of 12",
+   "record": "7 of 12",
+   "rate": 44,
+   "break_even": 53.3,
+   "edge": -0.3,
+   "season_detail": {
+    "h25": 0,
+    "n25": 1,
+    "h26": 7,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.268,
+    "weighted_n": 11.27,
+    "mean_all": 46.167
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.0,
+   "projection": 46.2,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 46.2 rec yds a game.",
+   "why": [
+    "<b>Max Reese</b> went over 29.5 rec yds in <b>7 of 11 games</b> in 2026 and 0 of 1 in 2025, in the games he appears in."
+   ],
+   "model_p": 53.2,
+   "rank": 15,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Davis Bryson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -154,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633727324&selectionId=106201081",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "13 of 18",
+   "record": "13 of 18",
+   "rate": 68,
+   "break_even": 60.6,
+   "edge": -7.6,
+   "season_detail": {
+    "h25": 6,
+    "n25": 7,
+    "h26": 7,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.687,
+    "weighted_n": 12.87,
+    "mean_all": 2.278
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.29,
+   "projection": 2.3,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 2.3 rec a game.",
+   "why": [
+    "<b>Davis Bryson</b> went under 3.5 rec in <b>7 of 11 games</b> in 2026 and 6 of 7 in 2025, in the games he appears in."
+   ],
+   "model_p": 52.9,
+   "rank": 16,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Brayden Munroe",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -180,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633727326&selectionId=103593097",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 53,
+   "model_p": 53.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 64.3,
+   "edge": -11.3,
+   "rank": 17,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Davis Bryson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 33.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633727314&selectionId=106201081",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 52,
+   "raw": "13 of 18",
+   "record": "13 of 18",
+   "rate": 64,
+   "break_even": 53.3,
+   "edge": -1.3,
+   "season_detail": {
+    "h25": 5,
+    "n25": 7,
+    "h26": 8,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.552,
+    "weighted_n": 12.87,
+    "mean_all": 23.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 15.14,
+   "projection": 23.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 18 games this record is built from \u2014 23.0 rec yds a game.",
+   "why": [
+    "<b>Davis Bryson</b> went under 33.5 rec yds in <b>8 of 11 games</b> in 2026 and 5 of 7 in 2025, in the games he appears in."
+   ],
+   "model_p": 51.6,
+   "rank": 18,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jahiem White",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 16.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987288&selectionId=103378389",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 52,
+   "raw": "6 of 15",
+   "record": "6 of 15",
+   "rate": 50,
+   "break_even": 53.3,
+   "edge": -1.3,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 4,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.684,
+    "weighted_n": 13.47,
+    "mean_all": 24.667
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 7.5,
+   "projection": 24.7,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 24.7 rec yds a game.",
+   "why": [
+    "<b>Jahiem White</b> went under 16.5 rec yds in <b>4 of 13 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 52.4,
+   "rank": 19,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Clint Walker",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -140,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987307&selectionId=104565581",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 52,
+   "model_p": 51.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 58.3,
+   "edge": -6.3,
+   "rank": 20,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jaylen Andrews",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -166,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987306&selectionId=104668664",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 52,
+   "model_p": 52.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 62.4,
+   "edge": -10.4,
+   "rank": 21,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Javon Ross",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 3.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": 106,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730549&selectionId=103372362",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "raw": "6 of 12",
+   "record": "6 of 12",
+   "rate": 41,
+   "break_even": 48.5,
+   "edge": 2.5,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.313,
+    "weighted_n": 12.0,
+    "mean_all": 3.583
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 3.58,
+   "projection": 3.6,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 3.6 rec a game.",
+   "why": [
+    "<b>Javon Ross</b> went over 3.5 rec in <b>6 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 50.6,
+   "rank": 22
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Oran Singleton Jr.",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 5.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": 102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730548&selectionId=103210441",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "raw": "7 of 15",
+   "record": "7 of 15",
+   "rate": 35,
+   "break_even": 49.5,
+   "edge": 1.5,
+   "season_detail": {
+    "h25": 0,
+    "n25": 3,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.13,
+    "weighted_n": 12.75,
+    "mean_all": 5.4
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.33,
+   "projection": 5.4,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 5.4 rec a game.",
+   "why": [
+    "<b>Oran Singleton Jr.</b> went over 5.5 rec in <b>7 of 12 games</b> in 2026 and 0 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 51.0,
+   "rank": 23
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dylan Gary",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 4.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633727325&selectionId=104135588",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "raw": "6 of 14",
+   "record": "6 of 14",
+   "rate": 37,
+   "break_even": 50.5,
+   "edge": 0.5,
+   "season_detail": {
+    "h25": 0,
+    "n25": 4,
+    "h26": 6,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.206,
+    "weighted_n": 11.14,
+    "mean_all": 3.929
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.5,
+   "projection": 3.9,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 3.9 rec a game.",
+   "why": [
+    "<b>Dylan Gary</b> went over 4.5 rec in <b>6 of 10 games</b> in 2026 and 0 of 4 in 2025, in the games he appears in."
+   ],
+   "model_p": 50.6,
+   "rank": 24
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jimmy Calloway",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 37.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730544&selectionId=60541265",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "raw": "7 of 15",
+   "record": "7 of 15",
+   "rate": 47,
+   "break_even": 53.3,
+   "edge": -2.3,
+   "season_detail": {
+    "h25": 1,
+    "n25": 5,
+    "h26": 6,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.403,
+    "weighted_n": 11.43,
+    "mean_all": 33.4
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 10.4,
+   "projection": 33.4,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 33.4 rec yds a game.",
+   "why": [
+    "<b>Jimmy Calloway</b> went over 37.5 rec yds in <b>6 of 10 games</b> in 2026 and 1 of 5 in 2025, in the games he appears in."
+   ],
+   "model_p": 51.0,
+   "rank": 25,
+   "below_price": true
+  }
+ ],
+ "liked": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dexter Williams II",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 178.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633724969&selectionId=50404353",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 79,
+   "raw": "14 of 15",
+   "record": "14 of 15",
+   "rate": 74,
+   "break_even": 53.3,
+   "edge": 25.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 8,
+    "h26": 7,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.551,
+    "weighted_n": 9.91,
+    "mean_all": 75.133
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 98.38,
+   "projection": 75.1,
+   "projection_unit": "pass yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 75.1 pass yds a game.",
+   "why": [
+    "<b>Dexter Williams II</b> went under 178.5 pass yds in <b>7 of 7 games</b> in 2026 and 7 of 8 in 2025, in the games he appears in.",
+    "The Kennesaw State Owls allow 241.1 passing yards a game to quarterbacks (29th most of 138).",
+    "The model gives it <b>79%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 78.8,
+   "rank": 1,
+   "why_card": [
+    "<b>Dexter Williams II</b> went under 178.5 pass yds in <b>7 of 7 games</b> in 2026 and 7 of 8 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Damari Alston",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 79.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633729359&selectionId=103191075",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 60,
+   "raw": "14 of 16",
+   "record": "14 of 16",
+   "rate": 88,
+   "break_even": 53.3,
+   "edge": 6.7,
+   "season_detail": {
+    "h25": 3,
+    "n25": 4,
+    "h26": 11,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.848,
+    "weighted_n": 13.0,
+    "mean_all": 50.812
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 32.0,
+   "projection": 50.8,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 50.8 rush yds a game.",
+   "why": [
+    "<b>Damari Alston</b> went under 79.5 rush yds in <b>11 of 12 games</b> in 2026 and 3 of 4 in 2025, in the games he appears in.",
+    "The Kennesaw State Owls allow 110.1 rushing yards a game to running backs (53rd fewest of 138).",
+    "The model gives it <b>60%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 60.2,
+   "rank": 2,
+   "why_card": [
+    "<b>Damari Alston</b> went under 79.5 rush yds in <b>11 of 12 games</b> in 2026 and 3 of 4 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dalton Carnes",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 1.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987303&selectionId=105762188",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Buffalo Bulls allow 11.7 catches a game to wide receivers (57th fewest of 138).",
+    "The model gives it <b>57%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "confidence": 57,
+   "model_p": 57.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 3.7,
+   "rank": 3,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Max Reese",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Buffalo Bulls @ North Texas Mean Green",
+   "game_id": "8530fca72fafd8feddc42d15f3300f63",
+   "away": "Buffalo Bulls",
+   "home": "North Texas Mean Green",
+   "commence": "2026-12-16T02:00:00Z",
+   "book": "fanduel",
+   "price": 106,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633987304&selectionId=103378515",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Buffalo Bulls allow 2.8 catches a game to tight ends (37th fewest of 138).",
+    "The model gives it <b>56%</b>; at +106 it needs 48.5% to pay."
+   ],
+   "confidence": 56,
+   "model_p": 55.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 48.5,
+   "edge": 7.5,
+   "rank": 4,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Javon Ross",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 3.5,
+   "game": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+   "game_id": "2b9c57781640f89a366cb84deb8ca152",
+   "away": "Kennesaw State Owls",
+   "home": "Tulsa Golden Hurricane",
+   "commence": "2026-12-15T22:30:00Z",
+   "book": "fanduel",
+   "price": 106,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633730549&selectionId=103372362",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "raw": "6 of 12",
+   "record": "6 of 12",
+   "rate": 41,
+   "break_even": 48.5,
+   "edge": 2.5,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.313,
+    "weighted_n": 12.0,
+    "mean_all": 3.583
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 3.58,
+   "projection": 3.6,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 3.6 rec a game.",
+   "why": [
+    "<b>Javon Ross</b> went over 3.5 rec in <b>6 of 12 games</b> in 2026, in the games he appears in.",
+    "The Kennesaw State Owls allow 14.9 catches a game to wide receivers (8th most of 138).",
+    "The model gives it <b>51%</b>; at +106 it needs 48.5% to pay."
+   ],
+   "model_p": 50.6,
+   "rank": 5,
+   "why_card": [
+    "<b>Javon Ross</b> went over 3.5 rec in <b>6 of 12 games</b> in 2026, in the games he appears in."
+   ]
+  }
+ ],
+ "n_longshots_excluded": 7,
  "price_ceiling": 400,
- "market_max_share": 0.34,
- "board_mixed": true,
+ "market_max_share": null,
+ "board_mixed": false,
  "below_price_floor": [],
  "price_floor": -400,
  "schema_note": "Renders through the same pickCard component as the MLB board. confidence_basis is MODEL (the props model's chance), RECORD (his own rate) or MARKET."
