@@ -1,23 +1,16 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-15T01:28:56Z",
+ "checked_at": "2026-12-15T03:24:37Z",
  "et_date": "2026-12-14",
  "healthy": false,
  "broken": 0,
- "degraded": 2,
+ "degraded": 1,
  "findings": [
   {
    "key": "stored:ncaaf",
    "severity": "DEGRADED",
    "what": "1 stored-only ncaaf file(s) are stale or missing (no tab or model reads them yet)",
    "why": "data/ncaaf/latest/adv-2026.json.gz. \u26d4 The converge loop never plans a run for a stored-only file: only its writer's own run (cfb-probe) rewrites it, when that runs for its own deadlines, and a missing or unreadable history season is rebuilt then.",
-   "repair": null
-  },
-  {
-   "key": "clock:collect",
-   "severity": "DEGRADED",
-   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4920, 2026-12-13T20:00). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -30,7 +23,7 @@
   "pulled_at": "2026-12-14T20:10:31Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 5.3,
+  "reading_age_hours": 7.2,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-14T20:10:31Z",
   "source": "data/2026-12-14/props-pitcher/2010.json.gz",
@@ -69,9 +62,6 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 347,
-  "days": 7,
-  "warn_at": 0.75,
-  "slowest": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 4920, 2026-12-13T20:00)"
+  "could_not_look": "the run list is 4 hours old"
  }
 }
