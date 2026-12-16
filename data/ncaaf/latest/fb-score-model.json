@@ -2,18 +2,18 @@
  "league": "ncaaf",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-12-16T00:11:48Z",
+ "built_at": "2026-12-16T13:14:07Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
   "home_edge_points": 3.45,
   "matchup_points_per_unit": {
-   "pass_yds": -0.0105,
+   "pass_yds": -0.0106,
    "rush_yds": -0.0018,
-   "plays": 0.04
+   "plays": 0.0414
   },
   "sigma": {
-   "margin": 16.35,
+   "margin": 16.34,
    "total": 16.24
   },
   "k": {
@@ -23,40 +23,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "401874404",
-   "day": "2026-12-16",
-   "kick": "2026-12-16T02:00:00.000Z",
-   "home": "North Texas",
-   "away": "Buffalo",
-   "neutral": true,
-   "score": {
-    "home": 36.0,
-    "away": 24.5
-   },
-   "margin": 11.5,
-   "total": 60.6,
-   "line": {
-    "spread": 12.5,
-    "total": 56.5
-   },
-   "score_curve": {
-    "spread": 47.5,
-    "total": 59.9,
-    "moneyline": 75.9
-   },
-   "calibrated": {
-    "spread": 49.2,
-    "total": 53.3,
-    "moneyline": 75.9
-   },
-   "fb_model": {
-    "spread": 49.9,
-    "total": 48.1,
-    "moneyline": 77.9
-   },
-   "fb_model_ml_curve_spread": 49.1
-  },
   {
    "game_id": "401932016",
    "day": "2026-12-17",
@@ -86,10 +52,10 @@
    },
    "fb_model": {
     "spread": 49.8,
-    "total": 47.7,
-    "moneyline": 61.4
+    "total": 47.8,
+    "moneyline": 62.1
    },
-   "fb_model_ml_curve_spread": 51.5
+   "fb_model_ml_curve_spread": 52.2
   },
   {
    "game_id": "401874405",
@@ -106,21 +72,21 @@
    "total": 71.7,
    "line": {
     "spread": -2.5,
-    "total": 65.5
+    "total": 67.5
    },
    "score_curve": {
     "spread": 60.3,
-    "total": 64.9,
+    "total": 60.2,
     "moneyline": 54.3
    },
    "calibrated": {
     "spread": 53.5,
-    "total": 55.1,
+    "total": 53.4,
     "moneyline": 54.3
    },
    "fb_model": {
     "spread": 50.3,
-    "total": 50.6,
+    "total": 50.5,
     "moneyline": 53.1
    },
    "fb_model_ml_curve_spread": 59.4
@@ -139,25 +105,25 @@
    "margin": 16.8,
    "total": 54.9,
    "line": {
-    "spread": 13.5,
+    "spread": 14.0,
     "total": 54.5
    },
    "score_curve": {
-    "spread": 57.9,
+    "spread": 56.7,
     "total": 50.9,
     "moneyline": 84.7
    },
    "calibrated": {
-    "spread": 52.6,
+    "spread": 52.2,
     "total": 50.3,
     "moneyline": 84.7
    },
    "fb_model": {
-    "spread": 49.4,
+    "spread": 49.5,
     "total": 48.0,
-    "moneyline": 86.8
+    "moneyline": 87.2
    },
-   "fb_model_ml_curve_spread": 60.4
+   "fb_model_ml_curve_spread": 59.8
   },
   {
    "game_id": "401874295",
@@ -173,25 +139,25 @@
    "margin": -1.2,
    "total": 43.7,
    "line": {
-    "spread": 0.0,
+    "spread": -1.5,
     "total": 44.5
    },
    "score_curve": {
-    "spread": 47.2,
+    "spread": 50.8,
     "total": 48.0,
     "moneyline": 47.2
    },
    "calibrated": {
-    "spread": 49.1,
+    "spread": 50.3,
     "total": 49.3,
     "moneyline": 47.2
    },
    "fb_model": {
-    "spread": 51.0,
+    "spread": 50.8,
     "total": 50.1,
     "moneyline": 43.5
    },
-   "fb_model_ml_curve_spread": 43.5
+   "fb_model_ml_curve_spread": 47.3
   },
   {
    "game_id": "401874296",
@@ -313,7 +279,7 @@
     "total": 52.5
    },
    "score_curve": {
-    "spread": 58.9,
+    "spread": 59.0,
     "total": 46.5,
     "moneyline": 44.4
    },
@@ -325,9 +291,9 @@
    "fb_model": {
     "spread": 49.6,
     "total": 47.8,
-    "moneyline": 41.1
+    "moneyline": 41.8
    },
-   "fb_model_ml_curve_spread": 56.1
+   "fb_model_ml_curve_spread": 56.9
   },
   {
    "game_id": "401874408",
@@ -337,31 +303,31 @@
    "away": "Western Michigan",
    "neutral": true,
    "score": {
-    "home": 32.6,
+    "home": 32.5,
     "away": 26.2
    },
-   "margin": 6.4,
+   "margin": 6.3,
    "total": 58.8,
    "line": {
     "spread": 13.5,
     "total": 55.5
    },
    "score_curve": {
-    "spread": 33.1,
-    "total": 58.1,
-    "moneyline": 65.1
+    "spread": 33.0,
+    "total": 58.0,
+    "moneyline": 65.0
    },
    "calibrated": {
     "spread": 44.2,
     "total": 52.7,
-    "moneyline": 65.1
+    "moneyline": 65.0
    },
    "fb_model": {
     "spread": 50.6,
     "total": 48.1,
-    "moneyline": 67.3
+    "moneyline": 67.8
    },
-   "fb_model_ml_curve_spread": 34.2
+   "fb_model_ml_curve_spread": 34.7
   },
   {
    "game_id": "401874409",
@@ -375,27 +341,27 @@
     "away": 25.1
    },
    "margin": 2.2,
-   "total": 52.5,
+   "total": 52.4,
    "line": {
     "spread": -2.5,
     "total": 55.5
    },
    "score_curve": {
-    "spread": 61.3,
-    "total": 42.6,
-    "moneyline": 55.4
+    "spread": 61.4,
+    "total": 42.4,
+    "moneyline": 55.5
    },
    "calibrated": {
-    "spread": 53.8,
+    "spread": 53.9,
     "total": 47.5,
-    "moneyline": 55.4
+    "moneyline": 55.5
    },
    "fb_model": {
     "spread": 49.5,
     "total": 47.7,
-    "moneyline": 51.6
+    "moneyline": 52.4
    },
-   "fb_model_ml_curve_spread": 57.9
+   "fb_model_ml_curve_spread": 58.6
   },
   {
    "game_id": "401874410",
@@ -405,31 +371,31 @@
    "away": "Toledo",
    "neutral": true,
    "score": {
-    "home": 25.8,
-    "away": 20.4
+    "home": 25.7,
+    "away": 20.3
    },
    "margin": 5.4,
-   "total": 46.2,
+   "total": 46.1,
    "line": {
     "spread": 7.5,
-    "total": 52.5
+    "total": 53.5
    },
    "score_curve": {
-    "spread": 44.9,
-    "total": 34.9,
-    "moneyline": 62.9
+    "spread": 44.8,
+    "total": 32.3,
+    "moneyline": 62.8
    },
    "calibrated": {
     "spread": 48.3,
-    "total": 44.9,
-    "moneyline": 62.9
+    "total": 43.9,
+    "moneyline": 62.8
    },
    "fb_model": {
     "spread": 50.1,
-    "total": 47.5,
-    "moneyline": 63.4
+    "total": 47.4,
+    "moneyline": 63.9
    },
-   "fb_model_ml_curve_spread": 44.7
+   "fb_model_ml_curve_spread": 45.3
   },
   {
    "game_id": "401874411",
@@ -461,9 +427,9 @@
    "fb_model": {
     "spread": 50.0,
     "total": 47.7,
-    "moneyline": 62.3
+    "moneyline": 63.0
    },
-   "fb_model_ml_curve_spread": 47.4
+   "fb_model_ml_curve_spread": 48.1
   },
   {
    "game_id": "401874412",
@@ -494,10 +460,10 @@
    },
    "fb_model": {
     "spread": 49.6,
-    "total": 47.6,
-    "moneyline": 49.9
+    "total": 47.7,
+    "moneyline": 50.8
    },
-   "fb_model_ml_curve_spread": 56.2
+   "fb_model_ml_curve_spread": 57.0
   },
   {
    "game_id": "401874413",
@@ -507,31 +473,31 @@
    "away": "UTSA",
    "neutral": true,
    "score": {
-    "home": 26.9,
-    "away": 26.9
+    "home": 26.8,
+    "away": 26.8
    },
-   "margin": -0.0,
-   "total": 53.8,
+   "margin": 0.1,
+   "total": 53.6,
    "line": {
     "spread": 8.5,
     "total": 53.5
    },
    "score_curve": {
-    "spread": 30.2,
-    "total": 50.6,
-    "moneyline": 50.0
+    "spread": 30.3,
+    "total": 50.3,
+    "moneyline": 50.2
    },
    "calibrated": {
-    "spread": 43.1,
-    "total": 50.2,
-    "moneyline": 50.0
+    "spread": 43.2,
+    "total": 50.1,
+    "moneyline": 50.2
    },
    "fb_model": {
     "spread": 51.0,
     "total": 47.8,
-    "moneyline": 44.8
+    "moneyline": 45.7
    },
-   "fb_model_ml_curve_spread": 25.2
+   "fb_model_ml_curve_spread": 25.9
   },
   {
    "game_id": "401915245",
@@ -545,7 +511,7 @@
     "away": 24.9
    },
    "margin": 10.1,
-   "total": 59.9,
+   "total": 60.0,
    "line": {
     "spread": 2.5,
     "total": 65.5
@@ -557,15 +523,15 @@
    },
    "calibrated": {
     "spread": 56.2,
-    "total": 45.4,
+    "total": 45.5,
     "moneyline": 73.2
    },
    "fb_model": {
     "spread": 49.1,
     "total": 47.5,
-    "moneyline": 73.6
+    "moneyline": 74.1
    },
-   "fb_model_ml_curve_spread": 68.2
+   "fb_model_ml_curve_spread": 68.8
   },
   {
    "game_id": "401874414",
@@ -582,24 +548,24 @@
    "total": 44.8,
    "line": {
     "spread": -3.0,
-    "total": 41.5
+    "total": 43.5
    },
    "score_curve": {
     "spread": 65.9,
-    "total": 58.1,
+    "total": 53.2,
     "moneyline": 58.9
    },
    "calibrated": {
     "spread": 55.4,
-    "total": 52.7,
+    "total": 51.1,
     "moneyline": 58.9
    },
    "fb_model": {
-    "spread": 49.2,
-    "total": 48.2,
-    "moneyline": 57.1
+    "spread": 49.3,
+    "total": 48.1,
+    "moneyline": 57.7
    },
-   "fb_model_ml_curve_spread": 64.4
+   "fb_model_ml_curve_spread": 65.0
   },
   {
    "game_id": "401874415",
@@ -612,34 +578,34 @@
     "home": 17.7,
     "away": 17.2
    },
-   "margin": 0.6,
+   "margin": 0.5,
    "total": 34.9,
    "line": {
     "spread": -2.5,
     "total": 45.5
    },
    "score_curve": {
-    "spread": 57.5,
-    "total": 25.7,
-    "moneyline": 51.4
+    "spread": 57.3,
+    "total": 25.6,
+    "moneyline": 51.3
    },
    "calibrated": {
     "spread": 52.5,
     "total": 41.4,
-    "moneyline": 51.4
+    "moneyline": 51.3
    },
    "fb_model": {
-    "spread": 49.5,
-    "total": 47.1,
-    "moneyline": 51.0
+    "spread": 49.6,
+    "total": 47.0,
+    "moneyline": 51.6
    },
-   "fb_model_ml_curve_spread": 57.3
+   "fb_model_ml_curve_spread": 57.9
   }
  ],
  "backtest": {
-  "games_predicted": 1535,
+  "games_predicted": 1537,
   "first": "2025-08-30",
-  "last": "2026-12-12",
+  "last": "2026-12-16",
   "point_error": {
    "games": 1440,
    "margin": {
@@ -673,26 +639,26 @@
   },
   "log_loss": {
    "spread": {
-    "score_curve": 0.7268,
-    "calibrated": 0.7045,
+    "score_curve": 0.7265,
+    "calibrated": 0.7044,
     "fb_model": 0.6934,
-    "ml_curve": 0.7228,
-    "ml_curve_games": 1302,
+    "ml_curve": 0.7226,
+    "ml_curve_games": 1304,
     "fb_model_on_ml_curve_games": 0.6934,
-    "games": 1302
+    "games": 1304
    },
    "total": {
-    "score_curve": 0.7314,
-    "calibrated": 0.7049,
-    "fb_model": 0.695,
-    "games": 1318
+    "score_curve": 0.7311,
+    "calibrated": 0.7048,
+    "fb_model": 0.6949,
+    "games": 1320
    },
    "moneyline": {
-    "score_curve": 0.5645,
-    "calibrated": 0.5645,
-    "fb_model": 0.5543,
-    "books_devigged": 0.531,
-    "games": 1318
+    "score_curve": 0.5641,
+    "calibrated": 0.5641,
+    "fb_model": 0.5539,
+    "books_devigged": 0.5307,
+    "games": 1320
    }
   },
   "calibration": {
@@ -700,9 +666,9 @@
     "score_curve": [
      {
       "band": "50-55",
-      "games": 461,
+      "games": 462,
       "stated": 52.4,
-      "hit": 53.8
+      "hit": 53.9
      },
      {
       "band": "55-60",
@@ -712,9 +678,9 @@
      },
      {
       "band": "60-65",
-      "games": 242,
+      "games": 243,
       "stated": 62.3,
-      "hit": 49.2
+      "hit": 49.4
      },
      {
       "band": "65-70",
@@ -732,9 +698,9 @@
     "calibrated": [
      {
       "band": "50-55",
-      "games": 989,
+      "games": 991,
       "stated": 52.1,
-      "hit": 51.2
+      "hit": 51.3
      },
      {
       "band": "55-60",
@@ -764,7 +730,7 @@
     "fb_model": [
      {
       "band": "50-55",
-      "games": 1302,
+      "games": 1304,
       "stated": 50.5,
       "hit": 49.6
      },
@@ -796,15 +762,15 @@
     "ml_curve": [
      {
       "band": "50-55",
-      "games": 510,
+      "games": 511,
       "stated": 52.4,
-      "hit": 49.0
+      "hit": 49.1
      },
      {
       "band": "55-60",
-      "games": 391,
+      "games": 392,
       "stated": 57.4,
-      "hit": 48.6
+      "hit": 48.7
      },
      {
       "band": "60-65",
@@ -836,15 +802,15 @@
      },
      {
       "band": "55-60",
-      "games": 376,
+      "games": 377,
       "stated": 57.3,
-      "hit": 43.6
+      "hit": 43.8
      },
      {
       "band": "60-65",
-      "games": 268,
+      "games": 269,
       "stated": 62.3,
-      "hit": 48.5
+      "hit": 48.7
      },
      {
       "band": "65-70",
@@ -862,9 +828,9 @@
     "calibrated": [
      {
       "band": "50-55",
-      "games": 987,
+      "games": 989,
       "stated": 52.2,
-      "hit": 48.4
+      "hit": 48.5
      },
      {
       "band": "55-60",
@@ -894,7 +860,7 @@
     "fb_model": [
      {
       "band": "50-55",
-      "games": 1315,
+      "games": 1317,
       "stated": 50.9,
       "hit": 46.5
      },
@@ -946,13 +912,13 @@
      },
      {
       "band": "65-70",
-      "games": 177,
+      "games": 178,
       "stated": 67.5,
-      "hit": 65.5
+      "hit": 65.7
      },
      {
       "band": "70+",
-      "games": 595,
+      "games": 596,
       "stated": 81.3,
       "hit": 82.7
      }
@@ -978,13 +944,13 @@
      },
      {
       "band": "65-70",
-      "games": 177,
+      "games": 178,
       "stated": 67.5,
-      "hit": 65.5
+      "hit": 65.7
      },
      {
       "band": "70+",
-      "games": 595,
+      "games": 596,
       "stated": 81.3,
       "hit": 82.7
      }
@@ -1010,14 +976,14 @@
      },
      {
       "band": "65-70",
-      "games": 172,
+      "games": 173,
       "stated": 67.6,
-      "hit": 64.5
+      "hit": 64.7
      },
      {
       "band": "70+",
-      "games": 639,
-      "stated": 81.5,
+      "games": 640,
+      "stated": 81.4,
       "hit": 83.9
      }
     ]
@@ -1027,31 +993,31 @@
    "spread": {
     "books": {
      "score_curve": {
-      "picks": 749,
-      "wins": 375,
-      "hit_rate": 50.1,
-      "roi": -3.2,
+      "picks": 751,
+      "wins": 377,
+      "hit_rate": 50.2,
+      "roi": -2.9,
       "price_assumed": 0
      },
      "calibrated": {
+      "picks": 749,
+      "wins": 371,
+      "hit_rate": 49.5,
+      "roi": -3.9,
+      "price_assumed": 0
+     },
+     "fb_model": {
       "picks": 747,
       "wins": 369,
       "hit_rate": 49.4,
       "roi": -4.2,
       "price_assumed": 0
      },
-     "fb_model": {
-      "picks": 745,
-      "wins": 368,
-      "hit_rate": 49.4,
-      "roi": -4.2,
-      "price_assumed": 0
-     },
      "ml_curve": {
-      "picks": 750,
-      "wins": 359,
-      "hit_rate": 47.9,
-      "roi": -7.4,
+      "picks": 752,
+      "wins": 361,
+      "hit_rate": 48.0,
+      "roi": -7.1,
       "price_assumed": 0
      }
     },
@@ -1089,22 +1055,22 @@
    "total": {
     "books": {
      "score_curve": {
-      "picks": 766,
-      "wins": 376,
-      "hit_rate": 49.1,
-      "roi": -5.8,
+      "picks": 768,
+      "wins": 378,
+      "hit_rate": 49.2,
+      "roi": -5.6,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 766,
-      "wins": 371,
-      "hit_rate": 48.4,
-      "roi": -6.6,
+      "picks": 768,
+      "wins": 373,
+      "hit_rate": 48.6,
+      "roi": -6.3,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 766,
-      "wins": 350,
+      "picks": 768,
+      "wins": 351,
       "hit_rate": 45.7,
       "roi": -11.8,
       "price_assumed": 0
@@ -1137,24 +1103,24 @@
    "moneyline": {
     "books": {
      "score_curve": {
-      "picks": 1321,
-      "wins": 938,
-      "hit_rate": 71.0,
-      "roi": -1.3,
+      "picks": 1323,
+      "wins": 940,
+      "hit_rate": 71.1,
+      "roi": -1.2,
       "price_assumed": 0
      },
      "calibrated": {
-      "picks": 1321,
-      "wins": 938,
-      "hit_rate": 71.0,
-      "roi": -1.3,
+      "picks": 1323,
+      "wins": 940,
+      "hit_rate": 71.1,
+      "roi": -1.2,
       "price_assumed": 0
      },
      "fb_model": {
-      "picks": 1414,
-      "wins": 1009,
+      "picks": 1416,
+      "wins": 1011,
       "hit_rate": 71.4,
-      "roi": -1.9,
+      "roi": -1.8,
       "price_assumed": 0
      }
     },
@@ -1163,14 +1129,14 @@
       "picks": 1317,
       "wins": 934,
       "hit_rate": 70.9,
-      "roi": -1.7,
+      "roi": -1.6,
       "price_assumed": 0
      },
      "calibrated": {
       "picks": 1317,
       "wins": 934,
       "hit_rate": 70.9,
-      "roi": -1.7,
+      "roi": -1.6,
       "price_assumed": 0
      },
      "fb_model": {
@@ -1186,19 +1152,19 @@
   "coin_flip_log_loss": 0.6931,
   "coherence": {
    "fb_model": {
-    "games": 1450,
+    "games": 1452,
     "cover_above_win": 161
    },
    "ml_curve": {
-    "games": 1450,
+    "games": 1452,
     "cover_above_win": 0
    },
    "score_curve": {
-    "games": 1317,
+    "games": 1319,
     "cover_above_win": 0
    },
    "calibrated": {
-    "games": 1317,
+    "games": 1319,
     "cover_above_win": 85
    }
   }
@@ -1217,7 +1183,7 @@
  },
  "fb_model_opposite_picks": {
   "books": {
-   "games_with_both": 290,
+   "games_with_both": 291,
    "cannot_both_hit": 0,
    "games": []
   },
@@ -1227,7 +1193,7 @@
    "games": []
   },
   "this_week": {
-   "games_with_both": 4,
+   "games_with_both": 3,
    "cannot_both_hit": 0,
    "games": []
   }
