@@ -2,7 +2,7 @@
  "league": "nfl",
  "kind": "MODEL",
  "report_only": true,
- "built_at": "2026-12-16T15:42:27Z",
+ "built_at": "2026-12-17T11:31:26Z",
  "design": "research/fb_score_model_design.md",
  "note": "Report only. No pick, chance, card row or page reads this file; switching the game-line picks to the score model is Sam's decision after he sees the backtest.",
  "settings": {
@@ -71,25 +71,25 @@
    "margin": -9.0,
    "total": 38.3,
    "line": {
-    "spread": -11.75,
+    "spread": -11.5,
     "total": 39.5
    },
    "score_curve": {
-    "spread": 58.3,
+    "spread": 57.5,
     "total": 46.6,
     "moneyline": 24.6
    },
    "calibrated": {
-    "spread": 52.8,
+    "spread": 52.5,
     "total": 48.9,
     "moneyline": 24.6
    },
    "fb_model": {
-    "spread": 58.6,
+    "spread": 58.7,
     "total": 45.0,
     "moneyline": 22.6
    },
-   "fb_model_ml_curve_spread": 55.7
+   "fb_model_ml_curve_spread": 55.0
   },
   {
    "game_id": "2026_15_CHI_BUF",
@@ -174,21 +174,21 @@
    "total": 44.6,
    "line": {
     "spread": 2.5,
-    "total": 38.5
+    "total": 39.25
    },
    "score_curve": {
     "spread": 62.7,
-    "total": 66.5,
+    "total": 64.6,
     "moneyline": 69.6
    },
    "calibrated": {
     "spread": 54.3,
-    "total": 55.6,
+    "total": 55.0,
     "moneyline": 69.6
    },
    "fb_model": {
     "spread": 51.7,
-    "total": 56.1,
+    "total": 56.2,
     "moneyline": 65.9
    },
    "fb_model_ml_curve_spread": 58.6
@@ -276,16 +276,16 @@
    "total": 49.8,
    "line": {
     "spread": 1.5,
-    "total": 48.0
+    "total": 47.75
    },
    "score_curve": {
     "spread": 38.2,
-    "total": 55.0,
+    "total": 55.7,
     "moneyline": 42.6
    },
    "calibrated": {
     "spread": 46.0,
-    "total": 51.7,
+    "total": 51.9,
     "moneyline": 42.6
    },
    "fb_model": {
@@ -309,25 +309,25 @@
    "margin": -3.0,
    "total": 45.4,
    "line": {
-    "spread": 3.25,
+    "spread": 3.0,
     "total": 42.75
    },
    "score_curve": {
-    "spread": 31.8,
+    "spread": 32.5,
     "total": 57.4,
     "moneyline": 41.1
    },
    "calibrated": {
-    "spread": 43.7,
+    "spread": 44.0,
     "total": 52.5,
     "moneyline": 41.1
    },
    "fb_model": {
-    "spread": 61.2,
+    "spread": 61.1,
     "total": 68.2,
     "moneyline": 52.3
    },
-   "fb_model_ml_curve_spread": 42.5
+   "fb_model_ml_curve_spread": 43.2
   },
   {
    "game_id": "2026_15_MIA_GB",
@@ -358,7 +358,7 @@
    },
    "fb_model": {
     "spread": 54.8,
-    "total": 54.3,
+    "total": 54.6,
     "moneyline": 75.7
    },
    "fb_model_ml_curve_spread": 36.2
@@ -479,25 +479,25 @@
    "margin": -7.3,
    "total": 51.3,
    "line": {
-    "spread": -6.25,
+    "spread": -6.5,
     "total": 45.0
    },
    "score_curve": {
-    "spread": 46.7,
+    "spread": 47.4,
     "total": 67.1,
     "moneyline": 28.8
    },
    "calibrated": {
-    "spread": 48.9,
+    "spread": 49.1,
     "total": 55.9,
     "moneyline": 28.8
    },
    "fb_model": {
-    "spread": 43.3,
+    "spread": 43.1,
     "total": 61.0,
     "moneyline": 19.4
    },
-   "fb_model_ml_curve_spread": 35.0
+   "fb_model_ml_curve_spread": 35.7
   },
   {
    "game_id": "2026_15_DET_MIN",
@@ -548,21 +548,21 @@
    "total": 38.9,
    "line": {
     "spread": 10.5,
-    "total": 38.75
+    "total": 37.75
    },
    "score_curve": {
     "spread": 28.1,
-    "total": 50.5,
+    "total": 53.3,
     "moneyline": 58.7
    },
    "calibrated": {
     "spread": 42.3,
-    "total": 50.2,
+    "total": 51.1,
     "moneyline": 58.7
    },
    "fb_model": {
     "spread": 58.5,
-    "total": 58.9,
+    "total": 58.3,
     "moneyline": 62.0
    },
    "fb_model_ml_curve_spread": 31.0
@@ -597,9 +597,111 @@
    "fb_model": {
     "spread": 58.1,
     "total": 50.2,
-    "moneyline": 34.5
+    "moneyline": 34.4
    },
    "fb_model_ml_curve_spread": 53.8
+  },
+  {
+   "game_id": "2026_16_GB_CHI",
+   "day": "2026-12-25",
+   "kick": "2026-12-25T13:00",
+   "home": "CHI",
+   "away": "GB",
+   "neutral": false,
+   "score": {
+    "home": 27.0,
+    "away": 22.8
+   },
+   "margin": 4.2,
+   "total": 49.8,
+   "line": {
+    "spread": 5.0,
+    "total": 49.0
+   },
+   "score_curve": {
+    "spread": 47.5,
+    "total": 52.3,
+    "moneyline": 62.4
+   },
+   "calibrated": {
+    "spread": 49.2,
+    "total": 50.8,
+    "moneyline": 62.4
+   },
+   "fb_model": {
+    "spread": 57.7,
+    "total": 52.8,
+    "moneyline": 75.7
+   },
+   "fb_model_ml_curve_spread": 62.4
+  },
+  {
+   "game_id": "2026_16_BUF_DEN",
+   "day": "2026-12-25",
+   "kick": "2026-12-25T16:30",
+   "home": "DEN",
+   "away": "BUF",
+   "neutral": false,
+   "score": {
+    "home": 25.4,
+    "away": 25.8
+   },
+   "margin": -0.4,
+   "total": 51.2,
+   "line": {
+    "spread": -2.5,
+    "total": 48.0
+   },
+   "score_curve": {
+    "spread": 56.5,
+    "total": 58.9,
+    "moneyline": 48.9
+   },
+   "calibrated": {
+    "spread": 52.2,
+    "total": 53.0,
+    "moneyline": 48.9
+   },
+   "fb_model": {
+    "spread": 57.0,
+    "total": 60.3,
+    "moneyline": 49.9
+   },
+   "fb_model_ml_curve_spread": 57.4
+  },
+  {
+   "game_id": "2026_16_LA_SEA",
+   "day": "2026-12-25",
+   "kick": "2026-12-25T20:15",
+   "home": "SEA",
+   "away": "LA",
+   "neutral": false,
+   "score": {
+    "home": 21.6,
+    "away": 16.6
+   },
+   "margin": 5.0,
+   "total": 38.2,
+   "line": {
+    "spread": 4.5,
+    "total": 40.5
+   },
+   "score_curve": {
+    "spread": 51.6,
+    "total": 43.5,
+    "moneyline": 64.9
+   },
+   "calibrated": {
+    "spread": 50.5,
+    "total": 47.8,
+    "moneyline": 64.9
+   },
+   "fb_model": {
+    "spread": 55.8,
+    "total": 62.0,
+    "moneyline": 69.2
+   },
+   "fb_model_ml_curve_spread": 56.3
   }
  ],
  "backtest": {
