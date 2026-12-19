@@ -1,10 +1,10 @@
 {
  "date": "2026-12-19",
  "league": "ncaaf",
- "generated_at": "2026-12-19T17:19:45Z",
+ "generated_at": "2026-12-19T19:15:21Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
- "odds_pulled_at": "2026-12-19T12:33:05Z",
+ "odds_pulled_at": "2026-12-19T19:15:02Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own+game-HC",
  "props_model_used": true,
@@ -56,6 +56,36 @@
   {
    "kind": "fb-line",
    "league": "ncaaf",
+   "basis": "MODEL \u2014 the game model's chance at this line",
+   "player": "Boise State Broncos",
+   "market": "alternate_spread",
+   "market_label": "Alternate spread",
+   "side": "away",
+   "line": 16.5,
+   "game": "Boise State Broncos @ Texas Longhorns",
+   "game_id": "72454370ae4133ce910736bd79a3035c",
+   "away": "Boise State Broncos",
+   "home": "Texas Longhorns",
+   "commence": "2026-12-20T00:30:00Z",
+   "book": "fanduel",
+   "price": 112,
+   "link": null,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "break_even": 47.2,
+   "edge": 8.8,
+   "why": [
+    "The game model gives Boise State Broncos 56% to cover +16.5; the best price, +112 at FanDuel, needs 47.2%."
+   ],
+   "priced_at": "2026-12-06T19:03:57Z",
+   "main_line": 18.5,
+   "sched_id": "401874297",
+   "rank": 2
+  },
+  {
+   "kind": "fb-line",
+   "league": "ncaaf",
    "basis": "MODEL \u2014 the game model's probability",
    "player": "Over",
    "market": "total",
@@ -79,7 +109,7 @@
     "The game model gives Over 52% at 50.5; the price -105 needs 51.2%."
    ],
    "priced_at": "2026-12-06T19:03:57Z",
-   "rank": 2
+   "rank": 3
   }
  ],
  "game_lines_liked": [
@@ -128,8 +158,8 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-19T17:19:27Z",
-  "ladder_built_at": "2026-12-19T17:19:31Z",
-  "alt_spreads": 0
+  "ladder_built_at": "2026-12-19T19:15:07Z",
+  "alt_spreads": 1
  },
  "scores_shown": [
   {
@@ -269,7 +299,7 @@
    }
   }
  ],
- "game_lines_rule": "The game model's own 2 pick(s) for 2026-12-19 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
+ "game_lines_rule": "The game model's own 2 pick(s) for 2026-12-19 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (1 listed).",
  "top_plays": [
   {
    "kind": "fb",
@@ -561,38 +591,6 @@
    },
    {
     "legs": [
-     "Derrek Cooper u40.5 rush yds",
-     "Thomas Castellanos u240.5 pass yds"
-    ],
-    "games": [
-     "Boise State Broncos @ Texas Longhorns",
-     "Texas Tech Red Raiders @ Miami Hurricanes"
-    ],
-    "game_ids": [
-     "72454370ae4133ce910736bd79a3035c",
-     "caa5491e80a29e45e2c769070ec1c5eb"
-    ],
-    "book": "hardrockbet",
-    "prices": [
-     -115,
-     -120
-    ],
-    "multiplier": 3.428,
-    "n_legs": 2,
-    "band": "1.8x+",
-    "joint": 37.8,
-    "joint_basis": "MODEL",
-    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
-    "leg_confidences": [
-     64,
-     59
-    ],
-    "break_even": 29.2,
-    "edge": 8.6,
-    "ev_30": 8.83
-   },
-   {
-    "legs": [
      "Coy Eakin o1.5 rec",
      "Derrek Cooper u41.5 rush yds"
     ],
@@ -657,8 +655,40 @@
    },
    {
     "legs": [
+     "Derrek Cooper u41.5 rush yds",
+     "Elija Lofton o2.5 rec"
+    ],
+    "games": [
+     "Boise State Broncos @ Texas Longhorns",
+     "Texas Tech Red Raiders @ Miami Hurricanes"
+    ],
+    "game_ids": [
+     "72454370ae4133ce910736bd79a3035c",
+     "caa5491e80a29e45e2c769070ec1c5eb"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -130
+    ],
+    "multiplier": 3.321,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 37.7,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     65,
+     58
+    ],
+    "break_even": 30.1,
+    "edge": 7.6,
+    "ev_30": 7.56
+   },
+   {
+    "legs": [
      "Derrek Cooper u40.5 rush yds",
-     "Thomas Castellanos u61.5 rush yds"
+     "Thomas Castellanos u60.5 rush yds"
     ],
     "games": [
      "Boise State Broncos @ Texas Longhorns",
@@ -671,9 +701,9 @@
     "book": "hardrockbet",
     "prices": [
      -115,
-     -115
+     -110
     ],
-    "multiplier": 3.495,
+    "multiplier": 3.569,
     "n_legs": 2,
     "band": "1.8x+",
     "joint": 37.1,
@@ -683,9 +713,9 @@
      64,
      58
     ],
-    "break_even": 28.6,
-    "edge": 8.5,
-    "ev_30": 8.92
+    "break_even": 28.0,
+    "edge": 9.1,
+    "ev_30": 9.75
    }
   ],
   "3": [
@@ -1021,10 +1051,10 @@
   "rejected": {
    "same_game": 4926,
    "same_player": 0,
-   "mixed_book": 39,
+   "mixed_book": 36,
    "out_of_band": 0
   },
-  "note": "80 rated legs, 19 in the stratified pool. Rejected: 4926 same game, 0 same player, 39 would need two books, 0 outside Sam's bands."
+  "note": "80 rated legs, 19 in the stratified pool. Rejected: 4926 same game, 0 same player, 36 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
@@ -1093,7 +1123,7 @@
    {
     "legs": [
      "Derrek Cooper u41.5 rush yds",
-     "Boise State Broncos +17.5 spread"
+     "Sire Gaines o40.5 rush yds"
     ],
     "game": "Boise State Broncos @ Texas Longhorns",
     "game_id": "72454370ae4133ce910736bd79a3035c",
@@ -1101,30 +1131,31 @@
     "book": "fanduel",
     "prices": [
      -114,
-     -110
+     -112
     ],
-    "line_best_book": "draftkings",
-    "line_best_price": -108,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 2,
-    "n_line_legs": 1,
-    "multiplier": 3.584,
+    "n_line_legs": 0,
+    "multiplier": 3.553,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 65,
+    "weakest_leg": 60,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     65
+     65,
+     60
     ],
     "band_floor": 1.8
    },
    {
     "legs": [
      "Derrek Cooper u40.5 rush yds",
-     "Boise State Broncos +17.5 spread"
+     "Sire Gaines o43.5 rush yds"
     ],
     "game": "Boise State Broncos @ Texas Longhorns",
     "game_id": "72454370ae4133ce910736bd79a3035c",
@@ -1134,21 +1165,22 @@
      -115,
      -110
     ],
-    "line_best_book": "draftkings",
-    "line_best_price": -108,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 2,
-    "n_line_legs": 1,
+    "n_line_legs": 0,
     "multiplier": 3.569,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
     "joint_basis": "NOT PUBLISHED",
     "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 64,
+    "weakest_leg": 59,
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
-     64
+     64,
+     59
     ],
     "band_floor": 1.8
    },
@@ -1291,7 +1323,7 @@
     "legs": [
      "Derrek Cooper u41.5 rush yds",
      "Sire Gaines o40.5 rush yds",
-     "Boise State Broncos +17.5 spread"
+     "Dylan Riley o50.5 rush yds"
     ],
     "game": "Boise State Broncos @ Texas Longhorns",
     "game_id": "72454370ae4133ce910736bd79a3035c",
@@ -1300,47 +1332,13 @@
     "prices": [
      -114,
      -112,
-     -110
+     -114
     ],
-    "line_best_book": "draftkings",
-    "line_best_price": -108,
+    "line_best_book": null,
+    "line_best_price": null,
     "n_legs": 3,
-    "n_line_legs": 1,
-    "multiplier": 6.783,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 60,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     65,
-     60
-    ],
-    "band_floor": 3.0
-   },
-   {
-    "legs": [
-     "Sire Gaines o40.5 rush yds",
-     "Dylan Riley o50.5 rush yds",
-     "Boise State Broncos +17.5 spread"
-    ],
-    "game": "Boise State Broncos @ Texas Longhorns",
-    "game_id": "72454370ae4133ce910736bd79a3035c",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -112,
-     -114,
-     -110
-    ],
-    "line_best_book": "draftkings",
-    "line_best_price": -108,
-    "n_legs": 3,
-    "n_line_legs": 1,
-    "multiplier": 6.783,
+    "n_line_legs": 0,
+    "multiplier": 6.67,
     "multiplier_basis": "UPPER BOUND",
     "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
     "joint": null,
@@ -1350,8 +1348,44 @@
     "weakest_leg_basis": "MODEL",
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
+     65,
      60,
      59
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Derrek Cooper u40.5 rush yds",
+     "Sire Gaines o43.5 rush yds",
+     "Dylan Riley o52.5 rush yds"
+    ],
+    "game": "Boise State Broncos @ Texas Longhorns",
+    "game_id": "72454370ae4133ce910736bd79a3035c",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110,
+     -110
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 6.814,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 58,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     64,
+     59,
+     58
     ],
     "band_floor": 3.0
    },
@@ -1429,12 +1463,12 @@
  },
  "sgp_meta": {
   "games_with_rated_legs": 2,
-  "games_with_a_line_row": 1,
+  "games_with_a_line_row": 0,
   "games_used": 2,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 127,
-   "mixed_book": 137,
+   "same_player": 123,
+   "mixed_book": 121,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -1442,7 +1476,7 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "2 game(s) on this card carry a rated leg and 1 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "2 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
@@ -2371,25 +2405,25 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 294.4 pass yds a game."
   },
-  "Darian Mensah|player_pass_yds|over|301.5": {
+  "Darian Mensah|player_pass_yds|over|297.5": {
    "v": 294.4,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 294.4 pass yds a game."
   },
-  "Darian Mensah|player_pass_yds|under|301.5": {
+  "Darian Mensah|player_pass_yds|under|297.5": {
    "v": 294.4,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 294.4 pass yds a game."
   },
-  "Thomas Castellanos|player_pass_yds|over|240.5": {
+  "Thomas Castellanos|player_pass_yds|over|236.5": {
    "v": 196.6,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 22 games this record is built from \u2014 196.6 pass yds a game."
   },
-  "Thomas Castellanos|player_pass_yds|under|240.5": {
+  "Thomas Castellanos|player_pass_yds|under|236.5": {
    "v": 196.6,
    "u": "pass yds",
    "b": "DESCRIPTIVE",
@@ -2419,13 +2453,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 70.6 rec yds a game."
   },
-  "Cooper Barkate|player_reception_yds|over|55.5": {
+  "Cooper Barkate|player_reception_yds|over|52.5": {
    "v": 70.6,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 70.6 rec yds a game."
   },
-  "Cooper Barkate|player_reception_yds|under|55.5": {
+  "Cooper Barkate|player_reception_yds|under|52.5": {
    "v": 70.6,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -2443,13 +2477,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 38.1 rec yds a game."
   },
-  "Daylyn Upshaw|player_reception_yds|over|38.5": {
+  "Daylyn Upshaw|player_reception_yds|over|37.5": {
    "v": 38.1,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 18 games this record is built from \u2014 38.1 rec yds a game."
   },
-  "Daylyn Upshaw|player_reception_yds|under|38.5": {
+  "Daylyn Upshaw|player_reception_yds|under|37.5": {
    "v": 38.1,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -2462,6 +2496,18 @@
    "n": "His own average over the 23 games this record is built from \u2014 26.3 rec yds a game."
   },
   "Elija Lofton|player_reception_yds|under|26.5": {
+   "v": 26.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 26.3 rec yds a game."
+  },
+  "Elija Lofton|player_reception_yds|over|27.5": {
+   "v": 26.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 26.3 rec yds a game."
+  },
+  "Elija Lofton|player_reception_yds|under|27.5": {
    "v": 26.3,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -2503,29 +2549,17 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game."
   },
-  "Kenny Johnson|player_reception_yds|over|69.5": {
+  "Kenny Johnson|player_reception_yds|over|67.5": {
    "v": 59.5,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game."
   },
-  "Kenny Johnson|player_reception_yds|under|69.5": {
+  "Kenny Johnson|player_reception_yds|under|67.5": {
    "v": 59.5,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game."
-  },
-  "Malachi Toney|player_reception_yds|over|112.5": {
-   "v": 95.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 25 games this record is built from \u2014 95.6 rec yds a game."
-  },
-  "Malachi Toney|player_reception_yds|under|112.5": {
-   "v": 95.6,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 25 games this record is built from \u2014 95.6 rec yds a game."
   },
   "Malachi Toney|player_reception_yds|over|117.5": {
    "v": 95.6,
@@ -2546,18 +2580,6 @@
    "n": "His own average over the 26 games this record is built from \u2014 11.0 rec yds a game."
   },
   "Mark Fletcher Jr.|player_reception_yds|under|11.5": {
-   "v": 11.0,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 26 games this record is built from \u2014 11.0 rec yds a game."
-  },
-  "Mark Fletcher Jr.|player_reception_yds|over|12.5": {
-   "v": 11.0,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 26 games this record is built from \u2014 11.0 rec yds a game."
-  },
-  "Mark Fletcher Jr.|player_reception_yds|under|12.5": {
    "v": 11.0,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -2623,13 +2645,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 25 games this record is built from \u2014 7.9 rec a game."
   },
-  "Cameron Dickey|player_rush_yds|over|23.5": {
+  "Cameron Dickey|player_rush_yds|over|22.5": {
    "v": 60.6,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 25 games this record is built from \u2014 60.6 rush yds a game."
   },
-  "Cameron Dickey|player_rush_yds|under|23.5": {
+  "Cameron Dickey|player_rush_yds|under|22.5": {
    "v": 60.6,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -2659,13 +2681,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 5.9 rush yds a game."
   },
-  "J'Koby Williams|player_rush_yds|over|64.5": {
+  "J'Koby Williams|player_rush_yds|over|61.5": {
    "v": 78.1,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 78.1 rush yds a game."
   },
-  "J'Koby Williams|player_rush_yds|under|64.5": {
+  "J'Koby Williams|player_rush_yds|under|61.5": {
    "v": 78.1,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -2682,6 +2704,18 @@
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 27 games this record is built from \u2014 78.1 rush yds a game."
+  },
+  "Javian Mallory|player_rush_yds|over|29.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 50.8 rush yds a game."
+  },
+  "Javian Mallory|player_rush_yds|under|29.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 50.8 rush yds a game."
   },
   "Javian Mallory|player_rush_yds|over|30.5": {
    "v": 50.8,
@@ -2707,13 +2741,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 25 games this record is built from \u2014 7.0 rush yds a game."
   },
-  "Mark Fletcher Jr.|player_rush_yds|over|73.5": {
+  "Mark Fletcher Jr.|player_rush_yds|over|74.5": {
    "v": 73.4,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 26 games this record is built from \u2014 73.4 rush yds a game."
   },
-  "Mark Fletcher Jr.|player_rush_yds|under|73.5": {
+  "Mark Fletcher Jr.|player_rush_yds|under|74.5": {
    "v": 73.4,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -2731,13 +2765,13 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 26 games this record is built from \u2014 73.4 rush yds a game."
   },
-  "Thomas Castellanos|player_rush_yds|over|61.5": {
+  "Thomas Castellanos|player_rush_yds|over|60.5": {
    "v": 48.0,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
    "n": "His own average over the 22 games this record is built from \u2014 48.0 rush yds a game."
   },
-  "Thomas Castellanos|player_rush_yds|under|61.5": {
+  "Thomas Castellanos|player_rush_yds|under|60.5": {
    "v": 48.0,
    "u": "rush yds",
    "b": "DESCRIPTIVE",
@@ -3114,54 +3148,6 @@
    "kind": "fb",
    "league": "ncaaf",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kenny Johnson",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "under",
-   "line": 69.5,
-   "game": "Texas Tech Red Raiders @ Miami Hurricanes",
-   "game_id": "caa5491e80a29e45e2c769070ec1c5eb",
-   "away": "Texas Tech Red Raiders",
-   "home": "Miami Hurricanes",
-   "commence": "2026-12-20T00:30:00Z",
-   "book": "hardrockbet",
-   "price": -120,
-   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8514083417248366983",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 58,
-   "raw": "15 of 26",
-   "record": "15 of 26",
-   "rate": 64,
-   "break_even": 54.5,
-   "edge": 3.5,
-   "season_detail": {
-    "h25": 9,
-    "n25": 13,
-    "h26": 6,
-    "n26": 13,
-    "w25": 0.235,
-    "p0": 0.829,
-    "weighted_n": 16.06,
-    "mean_all": 59.462
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 50.62,
-   "projection": 59.5,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game.",
-   "why": [
-    "<b>Kenny Johnson</b> went under 69.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in."
-   ],
-   "model_p": 57.7,
-   "rank": 8
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Elija Lofton",
    "market": "player_receptions",
    "market_label": "Receptions",
@@ -3184,7 +3170,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 56.5,
    "edge": 1.5,
-   "rank": 9
+   "rank": 8
   },
   {
    "kind": "fb",
@@ -3212,7 +3198,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 61.2,
    "edge": -3.2,
-   "rank": 10,
+   "rank": 9,
    "below_price": true
   },
   {
@@ -3241,7 +3227,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 64.3,
    "edge": -6.3,
-   "rank": 11,
+   "rank": 10,
    "below_price": true
   },
   {
@@ -3270,7 +3256,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 66.7,
    "edge": -8.7,
-   "rank": 12,
+   "rank": 11,
    "below_price": true
   },
   {
@@ -3319,7 +3305,7 @@
     "<b>Hank Brown</b> went over 14.5 rush yds in <b>5 of 11 games</b> in 2026 and 0 of 3 in 2025, in the games he appears in."
    ],
    "model_p": 56.9,
-   "rank": 13
+   "rank": 12
   },
   {
    "kind": "fb",
@@ -3367,7 +3353,7 @@
     "<b>Xavier Williams</b> went over 20.5 rush yds in <b>5 of 11 games</b> in 2026 and 5 of 10 in 2025, in the games he appears in."
    ],
    "model_p": 57.3,
-   "rank": 14
+   "rank": 13
   },
   {
    "kind": "fb",
@@ -3395,7 +3381,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 61.2,
    "edge": -4.2,
-   "rank": 15,
+   "rank": 14,
    "below_price": true
   },
   {
@@ -3424,7 +3410,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 61.2,
    "edge": -4.2,
-   "rank": 16,
+   "rank": 15,
    "below_price": true
   },
   {
@@ -3435,31 +3421,31 @@
    "market": "player_rush_yds",
    "market_label": "Rushing yards",
    "side": "under",
-   "line": 41.5,
+   "line": 40.5,
    "game": "Boise State Broncos @ Texas Longhorns",
    "game_id": "72454370ae4133ce910736bd79a3035c",
    "away": "Boise State Broncos",
    "home": "Texas Longhorns",
    "commence": "2026-12-19T20:30:00Z",
-   "book": "fanduel",
-   "price": -112,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632018847&selectionId=50378991",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8603805477536661898",
    "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 57,
-   "raw": "9 of 25",
-   "record": "9 of 25",
-   "rate": 57,
-   "break_even": 52.8,
-   "edge": 4.2,
+   "raw": "8 of 25",
+   "record": "8 of 25",
+   "rate": 53,
+   "break_even": 52.4,
+   "edge": 4.6,
    "season_detail": {
     "h25": 1,
     "n25": 12,
-    "h26": 8,
+    "h26": 7,
     "n26": 13,
     "w25": 0.235,
-    "p0": 0.631,
+    "p0": 0.623,
     "weighted_n": 15.82,
     "mean_all": 70.2
    },
@@ -3470,10 +3456,10 @@
    "projection_basis": "DESCRIPTIVE",
    "projection_note": "His own average over the 25 games this record is built from \u2014 70.2 rush yds a game.",
    "why": [
-    "<b>Raleek Brown</b> went under 41.5 rush yds in <b>8 of 13 games</b> in 2026 and 1 of 12 in 2025, in the games he appears in."
+    "<b>Raleek Brown</b> went under 40.5 rush yds in <b>7 of 13 games</b> in 2026 and 1 of 12 in 2025, in the games he appears in."
    ],
-   "model_p": 57.3,
-   "rank": 17
+   "model_p": 56.8,
+   "rank": 16
   },
   {
    "kind": "fb",
@@ -3521,7 +3507,7 @@
     "<b>Dylan Riley</b> went over 13.5 rec yds in <b>6 of 13 games</b> in 2026 and 3 of 14 in 2025, in the games he appears in."
    ],
    "model_p": 56.7,
-   "rank": 18
+   "rank": 17
   },
   {
    "kind": "fb",
@@ -3569,7 +3555,7 @@
     "<b>Elija Lofton</b> went over 26.5 rec yds in <b>7 of 10 games</b> in 2026 and 2 of 13 in 2025, in the games he appears in."
    ],
    "model_p": 57.4,
-   "rank": 19
+   "rank": 18
   },
   {
    "kind": "fb",
@@ -3617,6 +3603,54 @@
     "<b>J'Koby Williams</b> went under 68.5 rush yds in <b>4 of 13 games</b> in 2026 and 9 of 14 in 2025, in the games he appears in."
    ],
    "model_p": 56.7,
+   "rank": 19
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Kenny Johnson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 67.5,
+   "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+   "game_id": "caa5491e80a29e45e2c769070ec1c5eb",
+   "away": "Texas Tech Red Raiders",
+   "home": "Miami Hurricanes",
+   "commence": "2026-12-20T00:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/804874166131098033",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "15 of 26",
+   "record": "15 of 26",
+   "rate": 64,
+   "break_even": 53.5,
+   "edge": 3.5,
+   "season_detail": {
+    "h25": 9,
+    "n25": 13,
+    "h26": 6,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.818,
+    "weighted_n": 16.06,
+    "mean_all": 59.462
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 50.62,
+   "projection": 59.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game.",
+   "why": [
+    "<b>Kenny Johnson</b> went under 67.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in."
+   ],
+   "model_p": 57.0,
    "rank": 20
   },
   {
@@ -4144,59 +4178,6 @@
    "kind": "fb",
    "league": "ncaaf",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Kenny Johnson",
-   "market": "player_reception_yds",
-   "market_label": "Receiving yards",
-   "side": "under",
-   "line": 69.5,
-   "game": "Texas Tech Red Raiders @ Miami Hurricanes",
-   "game_id": "caa5491e80a29e45e2c769070ec1c5eb",
-   "away": "Texas Tech Red Raiders",
-   "home": "Miami Hurricanes",
-   "commence": "2026-12-20T00:30:00Z",
-   "book": "hardrockbet",
-   "price": -120,
-   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8514083417248366983",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 58,
-   "raw": "15 of 26",
-   "record": "15 of 26",
-   "rate": 64,
-   "break_even": 54.5,
-   "edge": 3.5,
-   "season_detail": {
-    "h25": 9,
-    "n25": 13,
-    "h26": 6,
-    "n26": 13,
-    "w25": 0.235,
-    "p0": 0.829,
-    "weighted_n": 16.06,
-    "mean_all": 59.462
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 50.62,
-   "projection": 59.5,
-   "projection_unit": "rec yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game.",
-   "why": [
-    "<b>Kenny Johnson</b> went under 69.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in.",
-    "The Miami Hurricanes allow 167.3 receiving yards a game to wide receivers (59th most of 138).",
-    "The model gives it <b>58%</b>; at -120 it needs 54.5% to pay."
-   ],
-   "model_p": 57.7,
-   "rank": 7,
-   "why_card": [
-    "<b>Kenny Johnson</b> went under 69.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in."
-   ]
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Elija Lofton",
    "market": "player_receptions",
    "market_label": "Receptions",
@@ -4222,7 +4203,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 56.5,
    "edge": 1.5,
-   "rank": 8,
+   "rank": 7,
    "why_card": []
   },
   {
@@ -4276,6 +4257,59 @@
    "rank": 9,
    "why_card": [
     "<b>Xavier Williams</b> went over 20.5 rush yds in <b>5 of 11 games</b> in 2026 and 5 of 10 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Kenny Johnson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 67.5,
+   "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+   "game_id": "caa5491e80a29e45e2c769070ec1c5eb",
+   "away": "Texas Tech Red Raiders",
+   "home": "Miami Hurricanes",
+   "commence": "2026-12-20T00:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/804874166131098033",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "15 of 26",
+   "record": "15 of 26",
+   "rate": 64,
+   "break_even": 53.5,
+   "edge": 3.5,
+   "season_detail": {
+    "h25": 9,
+    "n25": 13,
+    "h26": 6,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.818,
+    "weighted_n": 16.06,
+    "mean_all": 59.462
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 50.62,
+   "projection": 59.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 26 games this record is built from \u2014 59.5 rec yds a game.",
+   "why": [
+    "<b>Kenny Johnson</b> went under 67.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in.",
+    "The Miami Hurricanes allow 167.3 receiving yards a game to wide receivers (59th most of 138).",
+    "The model gives it <b>57%</b>; at -115 it needs 53.5% to pay."
+   ],
+   "model_p": 57.0,
+   "rank": 9,
+   "why_card": [
+    "<b>Kenny Johnson</b> went under 67.5 rec yds in <b>6 of 13 games</b> in 2026 and 9 of 13 in 2025, in the games he appears in."
    ]
   },
   {
@@ -4638,6 +4672,59 @@
    "edge": 2.5,
    "rank": 17,
    "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Arch Manning",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 247.5,
+   "game": "Boise State Broncos @ Texas Longhorns",
+   "game_id": "72454370ae4133ce910736bd79a3035c",
+   "away": "Boise State Broncos",
+   "home": "Texas Longhorns",
+   "commence": "2026-12-19T20:30:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7140884537053151666",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "15 of 26",
+   "record": "15 of 26",
+   "rate": 70,
+   "break_even": 52.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 6,
+    "n25": 13,
+    "h26": 9,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.766,
+    "weighted_n": 16.06,
+    "mean_all": 230.308
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 243.31,
+   "projection": 230.3,
+   "projection_unit": "pass yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 26 games this record is built from \u2014 230.3 pass yds a game.",
+   "why": [
+    "<b>Arch Manning</b> went under 247.5 pass yds in <b>9 of 13 games</b> in 2026 and 6 of 13 in 2025, in the games he appears in.",
+    "The Boise State Broncos allow 259.5 passing yards a game to quarterbacks (12th most of 138).",
+    "The model gives it <b>53%</b>; at -110 it needs 52.4% to pay."
+   ],
+   "model_p": 52.9,
+   "rank": 18,
+   "why_card": [
+    "<b>Arch Manning</b> went under 247.5 pass yds in <b>9 of 13 games</b> in 2026 and 6 of 13 in 2025, in the games he appears in."
+   ]
   },
   {
    "kind": "fb",
