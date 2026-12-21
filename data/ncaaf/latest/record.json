@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-21T17:19:05Z",
+ "built_at": "2026-12-21T23:19:56Z",
  "league": "ncaaf",
  "kind": "DESCRIPTIVE",
  "note": "Every College Football row the board published, graded from the stored player game log \u2014 not from anyone's memory. Uncurated: it grades everything the board printed.",
@@ -24,9 +24,9 @@
    "n": 358,
    "pct": 45.5
   },
-  "shown": 361,
+  "shown": 364,
   "voids": 1,
-  "pending": 2,
+  "pending": 5,
   "unresolved": 0,
   "from": "2026-10-03",
   "by_market": {
@@ -447,6 +447,14 @@
     "date": "2026-12-21",
     "voids": 0,
     "pending": 2
+   },
+   {
+    "w": 0,
+    "n": 0,
+    "pct": null,
+    "date": "2026-12-22",
+    "voids": 0,
+    "pending": 3
    }
   ]
  },
@@ -457,7 +465,7 @@
    "n": 148,
    "pct": 37.2
   },
-  "shown": 149,
+  "shown": 150,
   "by_basis": {
    "MARKET": {
     "w": 7,
@@ -471,7 +479,7 @@
    }
   },
   "voids": 0,
-  "pending": 1,
+  "pending": 2,
   "note": "The card's alternate spreads, each graded once from the final score: the books' own chance until 2026-10-11, the model's own after (by_basis). Kept apart from the props record.",
   "rows": [
    {
@@ -2696,6 +2704,21 @@
    },
    {
     "date": "2026-12-21",
+    "player": "Western Michigan Broncos",
+    "side": "away",
+    "line": 9.5,
+    "price": 176,
+    "book": "fanduel",
+    "confidence": 55,
+    "confidence_basis": "MODEL",
+    "break_even": 36.2,
+    "game": "Western Michigan Broncos @ Texas State Bobcats",
+    "commence": "2026-12-21T19:30:00Z",
+    "won": null,
+    "state": "pending"
+   },
+   {
+    "date": "2026-12-21",
     "player": "Middle Tennessee Blue Raiders",
     "side": "home",
     "line": 3.5,
@@ -3568,10 +3591,10 @@
    "date": "2026-12-21",
    "w": 0,
    "n": 0,
-   "carded": 13,
+   "carded": 14,
    "voids": 0,
-   "unresolved": 13,
-   "owed": 13
+   "unresolved": 14,
+   "owed": 14
   }
  ],
  "days_graded": 58,
@@ -3581,10 +3604,10 @@
  "record_from_note": "Counting from 2026-09-07. 3 earlier card(s) were graded against a pipeline that was still being repaired \u2014 stale boards, a card that mixed two days, and a season default that pointed at last year \u2014 so they are set aside rather than carried forward. The cards themselves are untouched.",
  "distinct_players": 477,
  "distinct_games": 310,
- "carded_rows": 991,
+ "carded_rows": 992,
  "voids": 0,
- "unresolved": 97,
- "coverage_note": "894 of 991 published rows are graded. 0 are VOID \u2014 excluded from every percentage. 97 could not be settled at all.",
+ "unresolved": 98,
+ "coverage_note": "894 of 992 published rows are graded. 0 are VOID \u2014 excluded from every percentage. 98 could not be settled at all.",
  "over_bias_note": "\u26a0\ufe0f THE UNSETTLED ROWS ARE NOT A RANDOM SAMPLE, AND THE BIAS HAS A DIRECTION. A player with no line in the box score is exactly the player an OVER loses on, so leaving those out makes the OVER hit rate read HIGH. It is not corrected \u2014 correcting it would mean inventing an outcome \u2014 and the count is published above so the size of it is visible.",
  "detail_file": "data/ncaaf/latest/record-detail.json.gz",
  "skipped": [
@@ -3599,6 +3622,10 @@
   {
    "date": "2026-12-21",
    "why": "nothing settled yet \u2014 the log does not reach this slate"
+  },
+  {
+   "date": "2026-12-22",
+   "why": "nothing settled yet \u2014 its list is empty, nothing to grade"
   }
  ],
  "join_note": "A pick is joined to a game log by player name and a \u00b11-day window around kickoff. The window is there because the two leagues date a game differently \u2014 college logs a kickoff on its UTC date, so a Thursday night game lands on Friday, while the NFL logs the Eastern one \u2014 and it is safe because a player has at most one game inside any three-day window."
