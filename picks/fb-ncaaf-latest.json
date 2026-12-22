@@ -1,10 +1,10 @@
 {
  "date": "2026-12-22",
  "league": "ncaaf",
- "generated_at": "2026-12-21T23:19:55Z",
+ "generated_at": "2026-12-22T12:33:54Z",
  "generated_by": "card_fb.py",
- "kind": "RECORD + MARKET",
- "odds_pulled_at": "2026-12-21T19:12:30Z",
+ "kind": "MODEL + RECORD + MARKET",
+ "odds_pulled_at": "2026-12-22T12:33:35Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own+game-HC",
  "props_model_used": true,
@@ -12,7 +12,7 @@
  "snap_floor": null,
  "denominator": "every game he appears in (union denominator)",
  "min_games": 6,
- "n_gated_by_measurement": 0,
+ "n_gated_by_measurement": 16,
  "rate_gates": {
   "min_reception_line": 3.5,
   "measured_markets": [
@@ -112,6 +112,36 @@
   {
    "kind": "fb-line",
    "league": "ncaaf",
+   "basis": "MODEL \u2014 the game model's chance at this line",
+   "player": "Miami (OH) RedHawks",
+   "market": "alternate_spread",
+   "market_label": "Alternate spread",
+   "side": "home",
+   "line": 1.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "fanduel",
+   "price": 100,
+   "link": null,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "break_even": 50.0,
+   "edge": 7.0,
+   "why": [
+    "The game model gives Miami (OH) RedHawks 57% to cover +1.5; the best price, +100 at FanDuel, needs 50.0%."
+   ],
+   "priced_at": "2026-12-21T19:12:30Z",
+   "main_line": 2.5,
+   "sched_id": "401874409",
+   "rank": 4
+  },
+  {
+   "kind": "fb-line",
+   "league": "ncaaf",
    "basis": "MODEL \u2014 the game model's probability",
    "player": "Under",
    "market": "total",
@@ -135,7 +165,7 @@
     "The game model gives Under 55% at 50.5; the price -110 needs 52.4%."
    ],
    "priced_at": "2026-12-21T19:12:30Z",
-   "rank": 4
+   "rank": 5
   },
   {
    "kind": "fb-line",
@@ -163,7 +193,7 @@
     "The game model gives Miami (OH) RedHawks 54% to win; the price +110 needs 47.6%."
    ],
    "priced_at": "2026-12-21T19:12:30Z",
-   "rank": 5
+   "rank": 6
   },
   {
    "kind": "fb-line",
@@ -191,7 +221,7 @@
     "The game model gives Under 52% at 55.5; the price -108 needs 51.9%."
    ],
    "priced_at": "2026-12-21T19:12:30Z",
-   "rank": 6
+   "rank": 7
   },
   {
    "kind": "fb-line",
@@ -219,7 +249,7 @@
     "The game model gives Under 52% at 53.5; the price -110 needs 52.4%."
    ],
    "priced_at": "2026-12-21T19:12:30Z",
-   "rank": 7
+   "rank": 8
   }
  ],
  "game_lines_liked": [
@@ -338,8 +368,8 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-21T23:19:37Z",
-  "ladder_built_at": "2026-12-21T23:19:40Z",
-  "alt_spreads": 0
+  "ladder_built_at": "2026-12-22T12:33:40Z",
+  "alt_spreads": 1
  },
  "scores_shown": [
   {
@@ -487,29 +517,726 @@
    }
   }
  ],
- "game_lines_rule": "The game model's own 7 pick(s) for 2026-12-22 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
- "top_plays": [],
+ "game_lines_rule": "The game model's own 7 pick(s) for 2026-12-22 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (1 listed).",
+ "top_plays": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Sean Wilson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 82.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7143554643461800370",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 85,
+   "raw": "20 of 25",
+   "record": "20 of 25",
+   "rate": 85,
+   "break_even": 53.5,
+   "edge": 31.5,
+   "season_detail": {
+    "h25": 10,
+    "n25": 13,
+    "h26": 10,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.881,
+    "weighted_n": 15.25,
+    "mean_all": 68.52
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 10 of 12 in 2026, with his 2025 record (10 of 13) counting 0.25 per game, pulled toward the 88% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 65.38,
+   "projection": 68.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game.",
+   "why": [
+    "<b>Sean Wilson</b> went under 82.5 rec yds in <b>10 of 12 games</b> in 2026 and 10 of 13 in 2025, in the games he appears in."
+   ],
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Chris Lawson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059410&selectionId=102682821",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 75,
+   "raw": "14 of 19",
+   "record": "14 of 19",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": 21.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 7,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.87,
+    "weighted_n": 13.75,
+    "mean_all": 4.105
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 7 of 12 in 2026, with his 2025 record (7 of 7) counting 0.25 per game, pulled toward the 87% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 1.43,
+   "projection": 4.1,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 19 games this record is built from \u2014 4.1 rec a game.",
+   "why": [
+    "<b>Chris Lawson</b> went under 5.5 rec in <b>7 of 12 games</b> in 2026 and 7 of 7 in 2025, in the games he appears in."
+   ],
+   "rank": 3
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Alex Taylor",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 83.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942307&selectionId=103916361",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 59,
+   "raw": "11 of 16",
+   "record": "11 of 16",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": 5.7,
+   "season_detail": {
+    "h25": 3,
+    "n25": 3,
+    "h26": 8,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.885,
+    "weighted_n": 13.71,
+    "mean_all": 55.688
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 9.0,
+   "projection": 55.7,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 55.7 rec yds a game.",
+   "why": [
+    "<b>Alex Taylor</b> went under 83.5 rec yds in <b>8 of 13 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 59.0,
+   "rank": 8
+  }
+ ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 0,
-  "same_game_already_listed": 0,
+  "same_player_already_listed": 5,
+  "same_game_already_listed": 68,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 0,
+  "pool_after_price_gate": 76,
   "cap": 10,
-  "distinct_games": 0,
-  "shared_with_board_head": 0,
-  "board_head_size": 0
+  "distinct_games": 3,
+  "shared_with_board_head": 3,
+  "board_head_size": 10
  },
- "top_plays_rule": "No top plays for 2026-12-22. Nothing is priced for this day yet, so there was nothing to rank. \u26a0\ufe0f When rows do arrive, only those carrying a record are ranked \u2014 ranking by price would be ranking by which bet pays worst while calling it 'most likely to hit'.",
+ "top_plays_rule": "The 3 most likely to hit for 2026-12-22 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 3 of 10, over 3 game(s). 68 row(s) were held back because their game was already represented and 5 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
-  "2": [],
-  "3": [],
+  "2": [
+   {
+    "legs": [
+     "Sean Wilson u82.5 rec yds",
+     "Chris Lawson u85.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -115
+    ],
+    "multiplier": 3.495,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 57.8,
+    "joint_basis": "RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     85,
+     68
+    ],
+    "break_even": 28.6,
+    "edge": 29.2,
+    "ev_30": 30.61
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u5.5 rec"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114
+    ],
+    "multiplier": 3.718,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 56.2,
+    "joint_basis": "RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     75
+    ],
+    "break_even": 26.9,
+    "edge": 29.4,
+    "ev_30": 32.73
+   },
+   {
+    "legs": [
+     "Chris Lawson u5.5 rec",
+     "Sean Wilson u73.5 rec yds"
+    ],
+    "games": [
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Delaware Blue Hens @ Miami (OH) RedHawks"
+    ],
+    "game_ids": [
+     "d677fdea16b36a6b8db435d9decff508",
+     "f009fa70a49dbbb086cac6fd37683994"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 55.5,
+    "joint_basis": "RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     74
+    ],
+    "break_even": 28.4,
+    "edge": 27.1,
+    "ev_30": 28.67
+   },
+   {
+    "legs": [
+     "Sean Wilson u82.5 rec yds",
+     "Derek Eusebio u48.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110
+    ],
+    "multiplier": 3.569,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 52.7,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     85,
+     62
+    ],
+    "break_even": 28.0,
+    "edge": 24.7,
+    "ev_30": 26.43
+   },
+   {
+    "legs": [
+     "Sean Wilson u82.5 rec yds",
+     "Raiden Vines-Bright u3.5 rec"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -155
+    ],
+    "multiplier": 3.076,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 52.7,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     85,
+     62
+    ],
+    "break_even": 32.5,
+    "edge": 20.2,
+    "ev_30": 18.63
+   },
+   {
+    "legs": [
+     "Sean Wilson u82.5 rec yds",
+     "Raiden Vines-Bright u42.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -115
+    ],
+    "multiplier": 3.495,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 51.0,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     85,
+     60
+    ],
+    "break_even": 28.6,
+    "edge": 22.4,
+    "ev_30": 23.48
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u82.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114
+    ],
+    "multiplier": 3.718,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 50.3,
+    "joint_basis": "RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     67
+    ],
+    "break_even": 26.9,
+    "edge": 23.4,
+    "ev_30": 26.04
+   },
+   {
+    "legs": [
+     "Sean Wilson u73.5 rec yds",
+     "Chris Lawson u82.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114
+    ],
+    "multiplier": 3.524,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 49.6,
+    "joint_basis": "RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     74,
+     67
+    ],
+    "break_even": 28.4,
+    "edge": 21.2,
+    "ev_30": 22.41
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u5.5 rec",
+     "Alex Taylor u83.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114,
+     -114
+    ],
+    "multiplier": 6.979,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 33.2,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     75,
+     59
+    ],
+    "break_even": 14.3,
+    "edge": 18.9,
+    "ev_30": 39.48
+   },
+   {
+    "legs": [
+     "Chris Lawson u5.5 rec",
+     "Sean Wilson u73.5 rec yds",
+     "Alex Taylor u83.5 rec yds"
+    ],
+    "games": [
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "d677fdea16b36a6b8db435d9decff508",
+     "f009fa70a49dbbb086cac6fd37683994",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -114
+    ],
+    "multiplier": 6.615,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 32.7,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     74,
+     59
+    ],
+    "break_even": 15.1,
+    "edge": 17.6,
+    "ev_30": 34.98
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u5.5 rec",
+     "Alex Taylor u5.5 rec"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114,
+     112
+    ],
+    "multiplier": 7.881,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 32.1,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     75,
+     57
+    ],
+    "break_even": 12.7,
+    "edge": 19.4,
+    "ev_30": 45.81
+   },
+   {
+    "legs": [
+     "Chris Lawson u5.5 rec",
+     "Sean Wilson u73.5 rec yds",
+     "Alex Taylor u5.5 rec"
+    ],
+    "games": [
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "d677fdea16b36a6b8db435d9decff508",
+     "f009fa70a49dbbb086cac6fd37683994",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     112
+    ],
+    "multiplier": 7.471,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.6,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     74,
+     57
+    ],
+    "break_even": 13.4,
+    "edge": 18.2,
+    "ev_30": 40.9
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u5.5 rec",
+     "Bryson Hammer o25.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114,
+     -118
+    ],
+    "multiplier": 6.868,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.5,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     75,
+     56
+    ],
+    "break_even": 14.6,
+    "edge": 16.9,
+    "ev_30": 34.9
+   },
+   {
+    "legs": [
+     "Chris Lawson u5.5 rec",
+     "Sean Wilson u73.5 rec yds",
+     "Bryson Hammer o25.5 rec yds"
+    ],
+    "games": [
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "d677fdea16b36a6b8db435d9decff508",
+     "f009fa70a49dbbb086cac6fd37683994",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -118
+    ],
+    "multiplier": 6.51,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.1,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     74,
+     56
+    ],
+    "break_even": 15.4,
+    "edge": 15.7,
+    "ev_30": 30.7
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Chris Lawson u82.5 rec yds",
+     "Alex Taylor u83.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114,
+     -114
+    ],
+    "multiplier": 6.979,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 29.6,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     75,
+     67,
+     59
+    ],
+    "break_even": 14.3,
+    "edge": 15.3,
+    "ev_30": 32.07
+   },
+   {
+    "legs": [
+     "Sean Wilson u73.5 rec yds",
+     "Chris Lawson u82.5 rec yds",
+     "Alex Taylor u83.5 rec yds"
+    ],
+    "games": [
+     "Delaware Blue Hens @ Miami (OH) RedHawks",
+     "Arizona State Sun Devils @ Washington Huskies",
+     "Toledo Rockets @ Georgia Southern Eagles"
+    ],
+    "game_ids": [
+     "f009fa70a49dbbb086cac6fd37683994",
+     "d677fdea16b36a6b8db435d9decff508",
+     "ebb4c46adec63fa370e60207b51e0400"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -114
+    ],
+    "multiplier": 6.615,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 29.3,
+    "joint_basis": "MODEL + RECORD",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     74,
+     67,
+     59
+    ],
+    "break_even": 15.1,
+    "edge": 14.1,
+    "ev_30": 28.05
+   }
+  ],
   "4": []
  },
  "parlay_meta": {
-  "pool": 0,
-  "rated_legs": 0,
+  "pool": 19,
+  "rated_legs": 76,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -523,13 +1250,13 @@
    },
    {
     "decimal": "1.6-2",
-    "available": 0,
-    "taken": 0
+    "available": 69,
+    "taken": 12
    },
    {
     "decimal": "2-3",
-    "available": 0,
-    "taken": 0
+    "available": 7,
+    "taken": 7
    },
    {
     "decimal": "3-99",
@@ -538,25 +1265,421 @@
    }
   ],
   "rejected": {
-   "same_game": 0,
+   "same_game": 4776,
    "same_player": 0,
-   "mixed_book": 0,
+   "mixed_book": 168,
    "out_of_band": 0
   },
-  "note": "0 rated legs, 0 in the stratified pool. Rejected: 0 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "76 rated legs, 19 in the stratified pool. Rejected: 4776 same game, 0 same player, 168 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
-  "2": [],
-  "3": []
+  "2": [
+   {
+    "legs": [
+     "Sean Wilson u82.5 rec yds",
+     "Miami (OH) RedHawks +2.5 spread"
+    ],
+    "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+    "game_id": "f009fa70a49dbbb086cac6fd37683994",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -108,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.569,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 85,
+    "weakest_leg_basis": "RECORD",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     85
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Miami (OH) RedHawks +2.5 spread"
+    ],
+    "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+    "game_id": "f009fa70a49dbbb086cac6fd37683994",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -110
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -108,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.781,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 75,
+    "weakest_leg_basis": "RECORD",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     75
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Chris Lawson u85.5 rec yds",
+     "Derek Eusebio u48.5 rec yds"
+    ],
+    "game": "Arizona State Sun Devils @ Washington Huskies",
+    "game_id": "d677fdea16b36a6b8db435d9decff508",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.569,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 62,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     68,
+     62
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Derek Eusebio u48.5 rec yds",
+     "Raiden Vines-Bright u3.5 rec"
+    ],
+    "game": "Arizona State Sun Devils @ Washington Huskies",
+    "game_id": "d677fdea16b36a6b8db435d9decff508",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -110,
+     -155
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.141,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 62,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     62,
+     62
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Alex Taylor u83.5 rec yds",
+     "Toledo Rockets +10.5 spread"
+    ],
+    "game": "Toledo Rockets @ Georgia Southern Eagles",
+    "game_id": "ebb4c46adec63fa370e60207b51e0400",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -106
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -106,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.648,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 59,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     59
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Alex Taylor u5.5 rec",
+     "Toledo Rockets +10.5 spread"
+    ],
+    "game": "Toledo Rockets @ Georgia Southern Eagles",
+    "game_id": "ebb4c46adec63fa370e60207b51e0400",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     112,
+     -106
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -106,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 4.12,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57
+    ],
+    "band_floor": 1.8
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Chris Lawson u85.5 rec yds",
+     "Derek Eusebio u48.5 rec yds",
+     "Raiden Vines-Bright u3.5 rec"
+    ],
+    "game": "Arizona State Sun Devils @ Washington Huskies",
+    "game_id": "d677fdea16b36a6b8db435d9decff508",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110,
+     -155
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 5.872,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 62,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     68,
+     62,
+     62
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Chris Lawson u85.5 rec yds",
+     "Derek Eusebio u48.5 rec yds",
+     "Raiden Vines-Bright u42.5 rec yds"
+    ],
+    "game": "Arizona State Sun Devils @ Washington Huskies",
+    "game_id": "d677fdea16b36a6b8db435d9decff508",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -115,
+     -110,
+     -115
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 6.673,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 60,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     68,
+     62,
+     60
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Alex Taylor u5.5 rec",
+     "Bryson Hammer o25.5 rec yds",
+     "Toledo Rockets +10.5 spread"
+    ],
+    "game": "Toledo Rockets @ Georgia Southern Eagles",
+    "game_id": "ebb4c46adec63fa370e60207b51e0400",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     112,
+     -118,
+     -106
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -106,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 7.612,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57,
+     56
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Alex Taylor u5.5 rec",
+     "River Helms u3.5 rec",
+     "Toledo Rockets +10.5 spread"
+    ],
+    "game": "Toledo Rockets @ Georgia Southern Eagles",
+    "game_id": "ebb4c46adec63fa370e60207b51e0400",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     112,
+     -140,
+     -106
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -106,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 7.063,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 56,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57,
+     56
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Sean Wilson u6.5 rec",
+     "Maleek Huggins u49.5 rec yds",
+     "Miami (OH) RedHawks +2.5 spread"
+    ],
+    "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+    "game_id": "f009fa70a49dbbb086cac6fd37683994",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -102,
+     -114,
+     -110
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -108,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 7.097,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 55,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     75,
+     55
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Sean Wilson u73.5 rec yds",
+     "Maleek Huggins u49.5 rec yds",
+     "Miami (OH) RedHawks +2.5 spread"
+    ],
+    "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+    "game_id": "f009fa70a49dbbb086cac6fd37683994",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -110
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -108,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 6.727,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 55,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     74,
+     55
+    ],
+    "band_floor": 3.0
+   }
+  ]
  },
  "sgp_meta": {
-  "games_with_rated_legs": 0,
-  "games_with_a_line_row": 1,
-  "games_used": 0,
+  "games_with_rated_legs": 3,
+  "games_with_a_line_row": 2,
+  "games_used": 3,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 0,
-   "mixed_book": 0,
+   "same_player": 174,
+   "mixed_book": 137,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -564,34 +1687,2615 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "0 game(s) on this card carry a rated leg and 1 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "3 game(s) on this card carry a rated leg and 2 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
- "projections": {},
- "name_match_rate": null,
- "n_priced": 0,
+ "projections": {
+  "Bryson Graves|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.2 TD a game."
+  },
+  "D'Shawntae Jones|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Da'Wain Lofton|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Donovan Lewis|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Kaderris Roberts|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Lazaro Rogers|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Maleek Huggins|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Nick Minicucci|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Rodney Nelson|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Sean Wilson|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Viron Ellison Jr.|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Nick Minicucci|player_pass_yds|over|292.5": {
+   "v": 281.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 281.1 pass yds a game."
+  },
+  "Nick Minicucci|player_pass_yds|under|292.5": {
+   "v": 281.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 281.1 pass yds a game."
+  },
+  "Nick Minicucci|player_pass_yds|over|293.5": {
+   "v": 281.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 281.1 pass yds a game."
+  },
+  "Nick Minicucci|player_pass_yds|under|293.5": {
+   "v": 281.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 281.1 pass yds a game."
+  },
+  "Bryson Graves|player_reception_yds|over|61.5": {
+   "v": 38.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game."
+  },
+  "Bryson Graves|player_reception_yds|under|61.5": {
+   "v": 38.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game."
+  },
+  "Bryson Graves|player_reception_yds|over|63.5": {
+   "v": 38.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game."
+  },
+  "Bryson Graves|player_reception_yds|under|63.5": {
+   "v": 38.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game."
+  },
+  "Donovan Lewis|player_reception_yds|over|49.5": {
+   "v": 36.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game."
+  },
+  "Donovan Lewis|player_reception_yds|under|49.5": {
+   "v": 36.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game."
+  },
+  "Donovan Lewis|player_reception_yds|over|50.5": {
+   "v": 36.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game."
+  },
+  "Donovan Lewis|player_reception_yds|under|50.5": {
+   "v": 36.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game."
+  },
+  "Maleek Huggins|player_reception_yds|over|47.5": {
+   "v": 57.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 57.2 rec yds a game."
+  },
+  "Maleek Huggins|player_reception_yds|under|47.5": {
+   "v": 57.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 57.2 rec yds a game."
+  },
+  "Maleek Huggins|player_reception_yds|over|49.5": {
+   "v": 57.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 57.2 rec yds a game."
+  },
+  "Maleek Huggins|player_reception_yds|under|49.5": {
+   "v": 57.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 57.2 rec yds a game."
+  },
+  "Sean Wilson|player_reception_yds|over|73.5": {
+   "v": 68.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game."
+  },
+  "Sean Wilson|player_reception_yds|under|73.5": {
+   "v": 68.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game."
+  },
+  "Sean Wilson|player_reception_yds|over|82.5": {
+   "v": 68.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game."
+  },
+  "Sean Wilson|player_reception_yds|under|82.5": {
+   "v": 68.5,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game."
+  },
+  "Bryson Graves|player_receptions|over|5.5": {
+   "v": 3.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 3.5 rec a game."
+  },
+  "Bryson Graves|player_receptions|under|5.5": {
+   "v": 3.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 3.5 rec a game."
+  },
+  "Donovan Lewis|player_receptions|over|3.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Donovan Lewis|player_receptions|under|3.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Donovan Lewis|player_receptions|over|4.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Donovan Lewis|player_receptions|under|4.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Maleek Huggins|player_receptions|over|3.5": {
+   "v": 3.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 3.2 rec a game."
+  },
+  "Maleek Huggins|player_receptions|under|3.5": {
+   "v": 3.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 3.2 rec a game."
+  },
+  "Sean Wilson|player_receptions|over|6.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 5.5 rec a game."
+  },
+  "Sean Wilson|player_receptions|under|6.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 5.5 rec a game."
+  },
+  "D'Shawntae Jones|player_rush_yds|over|56.5": {
+   "v": 35.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 35.0 rush yds a game."
+  },
+  "D'Shawntae Jones|player_rush_yds|under|56.5": {
+   "v": 35.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 35.0 rush yds a game."
+  },
+  "D'Shawntae Jones|player_rush_yds|over|65.5": {
+   "v": 35.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 35.0 rush yds a game."
+  },
+  "D'Shawntae Jones|player_rush_yds|under|65.5": {
+   "v": 35.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 35.0 rush yds a game."
+  },
+  "Rodney Nelson|player_rush_yds|over|42.5": {
+   "v": 48.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 48.2 rush yds a game."
+  },
+  "Rodney Nelson|player_rush_yds|under|42.5": {
+   "v": 48.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 48.2 rush yds a game."
+  },
+  "Adjatay Dabbs|player_anytime_td|yes|None": {
+   "v": 0.8,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.8 TD a game."
+  },
+  "Alex Taylor|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Andre Greene Jr.|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Autavius Ison|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Bryson Hammer|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.2 TD a game."
+  },
+  "CJ Miller|player_anytime_td|yes|None": {
+   "v": 0.8,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.8 TD a game."
+  },
+  "Connor Walendzak|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.6 TD a game."
+  },
+  "David Mbadinga|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Jamarian Samuel|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Josh Dallas|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Max Johnson|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 0.1 TD a game."
+  },
+  "River Helms|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Sam Lee|player_anytime_td|yes|None": {
+   "v": 0.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 0.0 TD a game."
+  },
+  "Taeo Todd|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Terrell Crosby Jr.|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Tyrese Woodgett|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 9 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Weston Bryan|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Max Johnson|player_pass_yds|over|240.5": {
+   "v": 208.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 208.9 pass yds a game."
+  },
+  "Max Johnson|player_pass_yds|under|240.5": {
+   "v": 208.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 208.9 pass yds a game."
+  },
+  "Adjatay Dabbs|player_reception_yds|over|58.5": {
+   "v": 76.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 76.9 rec yds a game."
+  },
+  "Adjatay Dabbs|player_reception_yds|under|58.5": {
+   "v": 76.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 76.9 rec yds a game."
+  },
+  "Alex Taylor|player_reception_yds|over|83.5": {
+   "v": 55.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 55.7 rec yds a game."
+  },
+  "Alex Taylor|player_reception_yds|under|83.5": {
+   "v": 55.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 55.7 rec yds a game."
+  },
+  "Andre Greene Jr.|player_reception_yds|over|34.5": {
+   "v": 28.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 28.6 rec yds a game."
+  },
+  "Andre Greene Jr.|player_reception_yds|under|34.5": {
+   "v": 28.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 28.6 rec yds a game."
+  },
+  "Bryson Hammer|player_reception_yds|over|25.5": {
+   "v": 48.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 48.2 rec yds a game."
+  },
+  "Bryson Hammer|player_reception_yds|under|25.5": {
+   "v": 48.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 48.2 rec yds a game."
+  },
+  "Josh Dallas|player_reception_yds|over|55.5": {
+   "v": 48.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 48.6 rec yds a game."
+  },
+  "Josh Dallas|player_reception_yds|under|55.5": {
+   "v": 48.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 48.6 rec yds a game."
+  },
+  "River Helms|player_reception_yds|over|33.5": {
+   "v": 36.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 36.9 rec yds a game."
+  },
+  "River Helms|player_reception_yds|under|33.5": {
+   "v": 36.9,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 36.9 rec yds a game."
+  },
+  "Adjatay Dabbs|player_receptions|over|4.5": {
+   "v": 5.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 5.2 rec a game."
+  },
+  "Adjatay Dabbs|player_receptions|under|4.5": {
+   "v": 5.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 5.2 rec a game."
+  },
+  "Alex Taylor|player_receptions|over|5.5": {
+   "v": 4.0,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 4.0 rec a game."
+  },
+  "Alex Taylor|player_receptions|under|5.5": {
+   "v": 4.0,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 4.0 rec a game."
+  },
+  "Josh Dallas|player_receptions|over|5.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 5.5 rec a game."
+  },
+  "Josh Dallas|player_receptions|under|5.5": {
+   "v": 5.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 5.5 rec a game."
+  },
+  "River Helms|player_receptions|over|3.5": {
+   "v": 3.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.1 rec a game."
+  },
+  "River Helms|player_receptions|under|3.5": {
+   "v": 3.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.1 rec a game."
+  },
+  "David Mbadinga|player_rush_yds|over|24.5": {
+   "v": 30.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 30.6 rush yds a game."
+  },
+  "David Mbadinga|player_rush_yds|under|24.5": {
+   "v": 30.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 30.6 rush yds a game."
+  },
+  "Taeo Todd|player_rush_yds|over|21.5": {
+   "v": 19.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 19.2 rush yds a game."
+  },
+  "Taeo Todd|player_rush_yds|under|21.5": {
+   "v": 19.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 19.2 rush yds a game."
+  },
+  "Weston Bryan|player_rush_yds|over|28.5": {
+   "v": 20.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 20.4 rush yds a game."
+  },
+  "Weston Bryan|player_rush_yds|under|28.5": {
+   "v": 20.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 20.4 rush yds a game."
+  },
+  "Brian Bonner Jr.|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Cardae Mack|player_anytime_td|yes|None": {
+   "v": 0.8,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.8 TD a game."
+  },
+  "Chris Lawson|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Demond Williams Jr.|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Derek Eusebio|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Dezmen Roebuck|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Jake Fette|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Jayden Limar|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Kyson Brown|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Marquis Gillis|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 9 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Rashid Williams|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Demond Williams Jr.|player_pass_yds|over|248.5": {
+   "v": 229.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 229.9 pass yds a game."
+  },
+  "Demond Williams Jr.|player_pass_yds|under|248.5": {
+   "v": 229.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 229.9 pass yds a game."
+  },
+  "Demond Williams Jr.|player_pass_yds|over|250.5": {
+   "v": 229.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 229.9 pass yds a game."
+  },
+  "Demond Williams Jr.|player_pass_yds|under|250.5": {
+   "v": 229.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 229.9 pass yds a game."
+  },
+  "Jake Fette|player_pass_yds|over|205.5": {
+   "v": 172.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 172.6 pass yds a game."
+  },
+  "Jake Fette|player_pass_yds|under|205.5": {
+   "v": 172.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 172.6 pass yds a game."
+  },
+  "Jake Fette|player_pass_yds|over|213.5": {
+   "v": 172.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 172.6 pass yds a game."
+  },
+  "Jake Fette|player_pass_yds|under|213.5": {
+   "v": 172.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 172.6 pass yds a game."
+  },
+  "Cardae Mack|player_reception_yds|over|16.5": {
+   "v": 16.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 16.1 rec yds a game."
+  },
+  "Cardae Mack|player_reception_yds|under|16.5": {
+   "v": 16.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 16.1 rec yds a game."
+  },
+  "Chris Lawson|player_reception_yds|over|82.5": {
+   "v": 61.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 61.7 rec yds a game."
+  },
+  "Chris Lawson|player_reception_yds|under|82.5": {
+   "v": 61.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 61.7 rec yds a game."
+  },
+  "Chris Lawson|player_reception_yds|over|85.5": {
+   "v": 61.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 61.7 rec yds a game."
+  },
+  "Chris Lawson|player_reception_yds|under|85.5": {
+   "v": 61.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 61.7 rec yds a game."
+  },
+  "Derek Eusebio|player_reception_yds|over|48.5": {
+   "v": 35.4,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 35.4 rec yds a game."
+  },
+  "Derek Eusebio|player_reception_yds|under|48.5": {
+   "v": 35.4,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 35.4 rec yds a game."
+  },
+  "Dezmen Roebuck|player_reception_yds|over|67.5": {
+   "v": 53.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 53.7 rec yds a game."
+  },
+  "Dezmen Roebuck|player_reception_yds|under|67.5": {
+   "v": 53.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 53.7 rec yds a game."
+  },
+  "Dezmen Roebuck|player_reception_yds|over|68.5": {
+   "v": 53.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 53.7 rec yds a game."
+  },
+  "Dezmen Roebuck|player_reception_yds|under|68.5": {
+   "v": 53.7,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 53.7 rec yds a game."
+  },
+  "Jayden Limar|player_reception_yds|over|10.5": {
+   "v": 9.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 9.8 rec yds a game."
+  },
+  "Jayden Limar|player_reception_yds|under|10.5": {
+   "v": 9.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 9.8 rec yds a game."
+  },
+  "Jayden Limar|player_reception_yds|over|11.5": {
+   "v": 9.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 9.8 rec yds a game."
+  },
+  "Jayden Limar|player_reception_yds|under|11.5": {
+   "v": 9.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 9.8 rec yds a game."
+  },
+  "Rashid Williams|player_reception_yds|over|26.5": {
+   "v": 35.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 35.2 rec yds a game."
+  },
+  "Rashid Williams|player_reception_yds|under|26.5": {
+   "v": 35.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 35.2 rec yds a game."
+  },
+  "Rashid Williams|player_reception_yds|over|27.5": {
+   "v": 35.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 35.2 rec yds a game."
+  },
+  "Rashid Williams|player_reception_yds|under|27.5": {
+   "v": 35.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 35.2 rec yds a game."
+  },
+  "Chris Lawson|player_receptions|over|5.5": {
+   "v": 4.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 4.1 rec a game."
+  },
+  "Chris Lawson|player_receptions|under|5.5": {
+   "v": 4.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 4.1 rec a game."
+  },
+  "Derek Eusebio|player_receptions|over|4.5": {
+   "v": 3.0,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 3.0 rec a game."
+  },
+  "Derek Eusebio|player_receptions|under|4.5": {
+   "v": 3.0,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 16 games this record is built from \u2014 3.0 rec a game."
+  },
+  "Dezmen Roebuck|player_receptions|over|6.5": {
+   "v": 5.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 5.1 rec a game."
+  },
+  "Dezmen Roebuck|player_receptions|under|6.5": {
+   "v": 5.1,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 5.1 rec a game."
+  },
+  "Cardae Mack|player_rush_yds|over|68.5": {
+   "v": 75.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 75.7 rush yds a game."
+  },
+  "Cardae Mack|player_rush_yds|under|68.5": {
+   "v": 75.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 75.7 rush yds a game."
+  },
+  "Cardae Mack|player_rush_yds|over|69.5": {
+   "v": 75.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 75.7 rush yds a game."
+  },
+  "Cardae Mack|player_rush_yds|under|69.5": {
+   "v": 75.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 75.7 rush yds a game."
+  },
+  "Demond Williams Jr.|player_rush_yds|over|32.5": {
+   "v": 41.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 41.7 rush yds a game."
+  },
+  "Demond Williams Jr.|player_rush_yds|under|32.5": {
+   "v": 41.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 41.7 rush yds a game."
+  },
+  "Jake Fette|player_rush_yds|over|23.5": {
+   "v": 12.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 12.4 rush yds a game."
+  },
+  "Jake Fette|player_rush_yds|under|23.5": {
+   "v": 12.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 12.4 rush yds a game."
+  },
+  "Jake Fette|player_rush_yds|over|24.5": {
+   "v": 12.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 12.4 rush yds a game."
+  },
+  "Jake Fette|player_rush_yds|under|24.5": {
+   "v": 12.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 12.4 rush yds a game."
+  },
+  "Jayden Limar|player_rush_yds|over|44.5": {
+   "v": 35.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 35.9 rush yds a game."
+  },
+  "Jayden Limar|player_rush_yds|under|44.5": {
+   "v": 35.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 35.9 rush yds a game."
+  },
+  "Jayden Limar|player_rush_yds|over|45.5": {
+   "v": 35.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 35.9 rush yds a game."
+  },
+  "Jayden Limar|player_rush_yds|under|45.5": {
+   "v": 35.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 35.9 rush yds a game."
+  }
+ },
+ "name_match_rate": 0.97,
+ "n_priced": 79,
  "single_day": true,
  "slate_date": "2026-12-22",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 0,
+ "n_on_slate_day": 79,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2026-12-22 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
- "empty_reason": "No College Football picks for 2026-12-22. Nothing is priced for this day yet. An empty board on a day with no games is the correct result, not a failure \u2014 the card was built and it found nothing to show.",
+ "empty_reason": null,
  "short_reason": null,
- "coverage": "0 priced football rows for 2026-12-22 across 0 board games; 0 shown.",
+ "coverage": "79 priced football rows for 2026-12-22 across 3 board games; 25 shown.",
  "calibration_warning": "This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 70-80%, those plays hit 33.3% (12 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 52.8% against a claimed 55% (-2.2 pts, n=178); 60-70 hit 52.2% against a claimed 62.2% (-10 pts, n=67). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 245 graded College Football plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": "College records are counted over the games a player appears in. College box scores list him only when he did something, so a game he played quietly can be missing \u2014 which nudges an over slightly high. That gap was measured against the NFL, where the true figure is known: a median of 0.2 percentage points and 3.8 at the 90th percentile. Short reception lines, where the gap is biggest, carry no record at all.",
- "picks": [],
- "liked": [],
- "n_longshots_excluded": 0,
+ "picks": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Sean Wilson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 82.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7143554643461800370",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 85,
+   "raw": "20 of 25",
+   "record": "20 of 25",
+   "rate": 85,
+   "break_even": 53.5,
+   "edge": 31.5,
+   "season_detail": {
+    "h25": 10,
+    "n25": 13,
+    "h26": 10,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.881,
+    "weighted_n": 15.25,
+    "mean_all": 68.52
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 10 of 12 in 2026, with his 2025 record (10 of 13) counting 0.25 per game, pulled toward the 88% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 65.38,
+   "projection": 68.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game.",
+   "why": [
+    "<b>Sean Wilson</b> went under 82.5 rec yds in <b>10 of 12 games</b> in 2026 and 10 of 13 in 2025, in the games he appears in."
+   ],
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Sean Wilson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 6.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635955286&selectionId=103830719",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 75,
+   "raw": "17 of 25",
+   "record": "17 of 25",
+   "rate": 75,
+   "break_even": 50.5,
+   "edge": 24.5,
+   "season_detail": {
+    "h25": 10,
+    "n25": 13,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.921,
+    "weighted_n": 15.25,
+    "mean_all": 5.48
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 7 of 12 in 2026, with his 2025 record (10 of 13) counting 0.25 per game, pulled toward the 92% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 5.08,
+   "projection": 5.5,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 5.5 rec a game.",
+   "why": [
+    "<b>Sean Wilson</b> went under 6.5 rec in <b>7 of 12 games</b> in 2026 and 10 of 13 in 2025, in the games he appears in."
+   ],
+   "rank": 2
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Chris Lawson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059410&selectionId=102682821",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 75,
+   "raw": "14 of 19",
+   "record": "14 of 19",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": 21.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 7,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.87,
+    "weighted_n": 13.75,
+    "mean_all": 4.105
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 7 of 12 in 2026, with his 2025 record (7 of 7) counting 0.25 per game, pulled toward the 87% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 1.43,
+   "projection": 4.1,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 19 games this record is built from \u2014 4.1 rec a game.",
+   "why": [
+    "<b>Chris Lawson</b> went under 5.5 rec in <b>7 of 12 games</b> in 2026 and 7 of 7 in 2025, in the games he appears in."
+   ],
+   "rank": 3
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Chris Lawson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 85.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/294876973822509488",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 68,
+   "raw": "12 of 19",
+   "record": "12 of 19",
+   "rate": 68,
+   "break_even": 53.5,
+   "edge": 14.5,
+   "season_detail": {
+    "h25": 7,
+    "n25": 7,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.891,
+    "weighted_n": 13.75,
+    "mean_all": 61.684
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 5 of 12 in 2026, with his 2025 record (7 of 7) counting 0.25 per game, pulled toward the 89% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 16.43,
+   "projection": 61.7,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 19 games this record is built from \u2014 61.7 rec yds a game.",
+   "why": [
+    "<b>Chris Lawson</b> went under 85.5 rec yds in <b>5 of 12 games</b> in 2026 and 7 of 7 in 2025, in the games he appears in."
+   ],
+   "rank": 4
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Derek Eusebio",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 48.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8928059481311543720",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 62,
+   "raw": "12 of 16",
+   "record": "12 of 16",
+   "rate": 74,
+   "break_even": 52.4,
+   "edge": 9.6,
+   "season_detail": {
+    "h25": 6,
+    "n25": 9,
+    "h26": 6,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.694,
+    "weighted_n": 10.27,
+    "mean_all": 35.438
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 37.89,
+   "projection": 35.4,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 35.4 rec yds a game.",
+   "why": [
+    "<b>Derek Eusebio</b> went under 48.5 rec yds in <b>6 of 7 games</b> in 2026 and 6 of 9 in 2025, in the games he appears in."
+   ],
+   "model_p": 61.5,
+   "rank": 5
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Raiden Vines-Bright",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -155,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/3556188440747966894",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 62,
+   "model_p": 62.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 60.8,
+   "edge": 1.2,
+   "rank": 6
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Raiden Vines-Bright",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 45.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -118,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059397&selectionId=102861733",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 61,
+   "model_p": 61.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.1,
+   "edge": 6.9,
+   "rank": 7
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Alex Taylor",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 83.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942307&selectionId=103916361",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 59,
+   "raw": "11 of 16",
+   "record": "11 of 16",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": 5.7,
+   "season_detail": {
+    "h25": 3,
+    "n25": 3,
+    "h26": 8,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.885,
+    "weighted_n": 13.71,
+    "mean_all": 55.688
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 9.0,
+   "projection": 55.7,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 55.7 rec yds a game.",
+   "why": [
+    "<b>Alex Taylor</b> went under 83.5 rec yds in <b>8 of 13 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 59.0,
+   "rank": 8
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Derek Eusebio",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 4.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/4211654051309420968",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "11 of 16",
+   "record": "11 of 16",
+   "rate": 69,
+   "break_even": 47.6,
+   "edge": 10.4,
+   "season_detail": {
+    "h25": 8,
+    "n25": 9,
+    "h26": 3,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.793,
+    "weighted_n": 10.27,
+    "mean_all": 3.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.44,
+   "projection": 3.0,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 3.0 rec a game.",
+   "why": [
+    "<b>Derek Eusebio</b> went under 4.5 rec in <b>3 of 7 games</b> in 2026 and 8 of 9 in 2025, in the games he appears in."
+   ],
+   "model_p": 58.0,
+   "rank": 9
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Alex Taylor",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": 112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942311&selectionId=103916361",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "9 of 16",
+   "record": "9 of 16",
+   "rate": 67,
+   "break_even": 47.2,
+   "edge": 9.8,
+   "season_detail": {
+    "h25": 3,
+    "n25": 3,
+    "h26": 6,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.87,
+    "weighted_n": 13.71,
+    "mean_all": 4.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.0,
+   "projection": 4.0,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 4.0 rec a game.",
+   "why": [
+    "<b>Alex Taylor</b> went under 5.5 rec in <b>6 of 13 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 56.7,
+   "rank": 10
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Rashid Williams",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8783511360532251041",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 56,
+   "model_p": 56.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 45.5,
+   "edge": 10.5,
+   "rank": 11
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Hammer",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 25.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -118,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942662&selectionId=104634805",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "8 of 14",
+   "record": "8 of 14",
+   "rate": 59,
+   "break_even": 54.1,
+   "edge": 1.9,
+   "season_detail": {
+    "h25": 0,
+    "n25": 2,
+    "h26": 8,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.547,
+    "weighted_n": 12.5,
+    "mean_all": 48.214
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 20.5,
+   "projection": 48.2,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 48.2 rec yds a game.",
+   "why": [
+    "<b>Bryson Hammer</b> went over 25.5 rec yds in <b>8 of 12 games</b> in 2026 and 0 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 56.0,
+   "rank": 12
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "River Helms",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -140,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635943113&selectionId=103916387",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "8 of 14",
+   "record": "8 of 14",
+   "rate": 69,
+   "break_even": 58.3,
+   "edge": -2.3,
+   "season_detail": {
+    "h25": 1,
+    "n25": 1,
+    "h26": 7,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.847,
+    "weighted_n": 13.24,
+    "mean_all": 3.071
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.0,
+   "projection": 3.1,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 3.1 rec a game.",
+   "why": [
+    "<b>River Helms</b> went under 3.5 rec in <b>7 of 13 games</b> in 2026 and 1 of 1 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.6,
+   "rank": 13,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Hammer",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942666&selectionId=104634805",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 55,
+   "model_p": 55.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 50.5,
+   "edge": 4.5,
+   "rank": 14
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Maleek Huggins",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 49.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635955687&selectionId=104565620",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "6 of 11",
+   "record": "6 of 11",
+   "rate": 63,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 6,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.702,
+    "weighted_n": 11.0,
+    "mean_all": 57.182
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 57.18,
+   "projection": 57.2,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 57.2 rec yds a game.",
+   "why": [
+    "<b>Maleek Huggins</b> went under 49.5 rec yds in <b>6 of 11 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 54.9,
+   "rank": 15
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Graves",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 63.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6018163604344406449",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "19 of 24",
+   "record": "19 of 24",
+   "rate": 75,
+   "break_even": 53.5,
+   "edge": 1.5,
+   "season_detail": {
+    "h25": 11,
+    "n25": 12,
+    "h26": 8,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.797,
+    "weighted_n": 15.0,
+    "mean_all": 38.5
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 27.5,
+   "projection": 38.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game.",
+   "why": [
+    "<b>Bryson Graves</b> went under 63.5 rec yds in <b>8 of 12 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.8,
+   "rank": 16
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Donovan Lewis",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 50.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7250655872100204978",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "12 of 20",
+   "record": "12 of 20",
+   "rate": 62,
+   "break_even": 53.5,
+   "edge": 1.5,
+   "season_detail": {
+    "h25": 6,
+    "n25": 8,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.71,
+    "weighted_n": 14.0,
+    "mean_all": 36.55
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 27.38,
+   "projection": 36.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game.",
+   "why": [
+    "<b>Donovan Lewis</b> went under 50.5 rec yds in <b>6 of 12 games</b> in 2026 and 6 of 8 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.7,
+   "rank": 17
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Rashid Williams",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 26.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6467939872435995051",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "8 of 13",
+   "record": "8 of 13",
+   "rate": 55,
+   "break_even": 54.5,
+   "edge": 0.5,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 6,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.532,
+    "weighted_n": 11.53,
+    "mean_all": 35.154
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 27.0,
+   "projection": 35.2,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 13 games this record is built from \u2014 35.2 rec yds a game.",
+   "why": [
+    "<b>Rashid Williams</b> went over 26.5 rec yds in <b>6 of 11 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.9,
+   "rank": 18
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Graves",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "fanduel",
+   "price": -140,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635955288&selectionId=103880066",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "20 of 24",
+   "record": "20 of 24",
+   "rate": 82,
+   "break_even": 58.3,
+   "edge": -3.3,
+   "season_detail": {
+    "h25": 11,
+    "n25": 12,
+    "h26": 9,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.87,
+    "weighted_n": 15.0,
+    "mean_all": 3.458
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.92,
+   "projection": 3.5,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 3.5 rec a game.",
+   "why": [
+    "<b>Bryson Graves</b> went under 5.5 rec in <b>9 of 12 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.9,
+   "rank": 19,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Maleek Huggins",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -140,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/3408582706980848049",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "8 of 11",
+   "record": "8 of 11",
+   "rate": 71,
+   "break_even": 58.3,
+   "edge": -3.3,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 8,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.686,
+    "weighted_n": 11.0,
+    "mean_all": 3.182
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 3.18,
+   "projection": 3.2,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 3.2 rec a game.",
+   "why": [
+    "<b>Maleek Huggins</b> went under 3.5 rec in <b>8 of 11 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 55.4,
+   "rank": 20,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jayden Limar",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 1.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 145,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7769884785025089953",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 54,
+   "model_p": 54.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 40.8,
+   "edge": 13.2,
+   "rank": 21
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Decker DeGraaf",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6786164925793436077",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 54,
+   "model_p": 54.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 47.6,
+   "edge": 6.4,
+   "rank": 22
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Adjatay Dabbs",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 58.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942526&selectionId=102475885",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "4 of 12",
+   "record": "4 of 12",
+   "rate": 55,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 4,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.768,
+    "weighted_n": 12.0,
+    "mean_all": 76.917
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 76.92,
+   "projection": 76.9,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 76.9 rec yds a game.",
+   "why": [
+    "<b>Adjatay Dabbs</b> went under 58.5 rec yds in <b>4 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 53.9,
+   "rank": 23
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Cardae Mack",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 69.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059386&selectionId=104179146",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "6 of 11",
+   "record": "6 of 11",
+   "rate": 68,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 6,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.809,
+    "weighted_n": 11.0,
+    "mean_all": 75.727
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 75.73,
+   "projection": 75.7,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 75.7 rush yds a game.",
+   "why": [
+    "<b>Cardae Mack</b> went under 69.5 rush yds in <b>6 of 11 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 54.4,
+   "rank": 24
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jayden Limar",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 45.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/3960631148641649060",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "9 of 14",
+   "record": "9 of 14",
+   "rate": 63,
+   "break_even": 53.5,
+   "edge": 0.5,
+   "season_detail": {
+    "h25": 6,
+    "n25": 8,
+    "h26": 3,
+    "n26": 6,
+    "w25": 0.4,
+    "p0": 0.663,
+    "weighted_n": 9.2,
+    "mean_all": 35.857
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 32.75,
+   "projection": 35.9,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 35.9 rush yds a game.",
+   "why": [
+    "<b>Jayden Limar</b> went under 45.5 rush yds in <b>3 of 6 games</b> in 2026 and 6 of 8 in 2025, in the games he appears in."
+   ],
+   "model_p": 53.9,
+   "rank": 25
+  }
+ ],
+ "liked": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Sean Wilson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 82.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7143554643461800370",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 85,
+   "raw": "20 of 25",
+   "record": "20 of 25",
+   "rate": 85,
+   "break_even": 53.5,
+   "edge": 31.5,
+   "season_detail": {
+    "h25": 10,
+    "n25": 13,
+    "h26": 10,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.881,
+    "weighted_n": 15.25,
+    "mean_all": 68.52
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 10 of 12 in 2026, with his 2025 record (10 of 13) counting 0.25 per game, pulled toward the 88% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 65.38,
+   "projection": 68.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 68.5 rec yds a game.",
+   "why": [
+    "<b>Sean Wilson</b> went under 82.5 rec yds in <b>10 of 12 games</b> in 2026 and 10 of 13 in 2025, in the games he appears in.",
+    "The Miami (OH) RedHawks allow 194.1 receiving yards a game to wide receivers (14th most of 138).",
+    "His record at this line makes it <b>85%</b>; at -115 it needs 53.5% to pay."
+   ],
+   "rank": 1,
+   "why_card": [
+    "<b>Sean Wilson</b> went under 82.5 rec yds in <b>10 of 12 games</b> in 2026 and 10 of 13 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "RECORD + MARKET \u2014 his own rate",
+   "player": "Chris Lawson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059410&selectionId=102682821",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "RECORD",
+   "confidence": 75,
+   "raw": "14 of 19",
+   "record": "14 of 19",
+   "rate": 75,
+   "break_even": 53.3,
+   "edge": 21.7,
+   "season_detail": {
+    "h25": 7,
+    "n25": 7,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.87,
+    "weighted_n": 13.75,
+    "mean_all": 4.105
+   },
+   "confidence_note": "His record at this exact line, reading this season first: 7 of 12 in 2026, with his 2025 record (7 of 7) counting 0.25 per game, pulled toward the 87% of games in which players at his position clear this line. Fewer than 10 games' worth never shows 90% or more.",
+   "own_mean": 1.43,
+   "projection": 4.1,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 19 games this record is built from \u2014 4.1 rec a game.",
+   "why": [
+    "<b>Chris Lawson</b> went under 5.5 rec in <b>7 of 12 games</b> in 2026 and 7 of 7 in 2025, in the games he appears in.",
+    "The Arizona State Sun Devils allow 15.5 catches a game to wide receivers (4th most of 138).",
+    "His record at this line makes it <b>75%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "rank": 2,
+   "why_card": [
+    "<b>Chris Lawson</b> went under 5.5 rec in <b>7 of 12 games</b> in 2026 and 7 of 7 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Raiden Vines-Bright",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 45.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -118,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059397&selectionId=102861733",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Washington Huskies allow 163.1 receiving yards a game to wide receivers (63rd most of 138).",
+    "The model gives it <b>61%</b>; at -118 it needs 54.1% to pay."
+   ],
+   "confidence": 61,
+   "model_p": 61.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.1,
+   "edge": 6.9,
+   "rank": 3,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Derek Eusebio",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 4.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/4211654051309420968",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "11 of 16",
+   "record": "11 of 16",
+   "rate": 69,
+   "break_even": 47.6,
+   "edge": 10.4,
+   "season_detail": {
+    "h25": 8,
+    "n25": 9,
+    "h26": 3,
+    "n26": 7,
+    "w25": 0.364,
+    "p0": 0.793,
+    "weighted_n": 10.27,
+    "mean_all": 3.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.44,
+   "projection": 3.0,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 3.0 rec a game.",
+   "why": [
+    "<b>Derek Eusebio</b> went under 4.5 rec in <b>3 of 7 games</b> in 2026 and 8 of 9 in 2025, in the games he appears in.",
+    "The Washington Huskies allow 11.8 catches a game to wide receivers (62nd fewest of 138).",
+    "The model gives it <b>58%</b>; at +110 it needs 47.6% to pay."
+   ],
+   "model_p": 58.0,
+   "rank": 4,
+   "why_card": [
+    "<b>Derek Eusebio</b> went under 4.5 rec in <b>3 of 7 games</b> in 2026 and 8 of 9 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Alex Taylor",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 5.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": 112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942311&selectionId=103916361",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "9 of 16",
+   "record": "9 of 16",
+   "rate": 67,
+   "break_even": 47.2,
+   "edge": 9.8,
+   "season_detail": {
+    "h25": 3,
+    "n25": 3,
+    "h26": 6,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.87,
+    "weighted_n": 13.71,
+    "mean_all": 4.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.0,
+   "projection": 4.0,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 16 games this record is built from \u2014 4.0 rec a game.",
+   "why": [
+    "<b>Alex Taylor</b> went under 5.5 rec in <b>6 of 13 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in.",
+    "The Toledo Rockets allow 11.7 catches a game to wide receivers (55th fewest of 138).",
+    "The model gives it <b>57%</b>; at +112 it needs 47.2% to pay."
+   ],
+   "model_p": 56.7,
+   "rank": 5,
+   "why_card": [
+    "<b>Alex Taylor</b> went under 5.5 rec in <b>6 of 13 games</b> in 2026 and 3 of 3 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Rashid Williams",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/8783511360532251041",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Arizona State Sun Devils allow 15.5 catches a game to wide receivers (4th most of 138).",
+    "The model gives it <b>56%</b>; at +120 it needs 45.5% to pay."
+   ],
+   "confidence": 56,
+   "model_p": 56.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 45.5,
+   "edge": 10.5,
+   "rank": 6,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Hammer",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942666&selectionId=104634805",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Georgia Southern Eagles allow 10.7 catches a game to wide receivers (25th fewest of 138).",
+    "The model gives it <b>55%</b>; at -102 it needs 50.5% to pay."
+   ],
+   "confidence": 55,
+   "model_p": 55.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 50.5,
+   "edge": 4.5,
+   "rank": 7,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Bryson Graves",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 63.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6018163604344406449",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "19 of 24",
+   "record": "19 of 24",
+   "rate": 75,
+   "break_even": 53.5,
+   "edge": 1.5,
+   "season_detail": {
+    "h25": 11,
+    "n25": 12,
+    "h26": 8,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.797,
+    "weighted_n": 15.0,
+    "mean_all": 38.5
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 27.5,
+   "projection": 38.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 38.5 rec yds a game.",
+   "why": [
+    "<b>Bryson Graves</b> went under 63.5 rec yds in <b>8 of 12 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in.",
+    "The Miami (OH) RedHawks allow 194.1 receiving yards a game to wide receivers (14th most of 138).",
+    "The model gives it <b>55%</b>; at -115 it needs 53.5% to pay."
+   ],
+   "model_p": 54.8,
+   "rank": 8,
+   "why_card": [
+    "<b>Bryson Graves</b> went under 63.5 rec yds in <b>8 of 12 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Donovan Lewis",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 50.5,
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "game_id": "f009fa70a49dbbb086cac6fd37683994",
+   "away": "Delaware Blue Hens",
+   "home": "Miami (OH) RedHawks",
+   "commence": "2026-12-22T18:30:00Z",
+   "book": "hardrockbet",
+   "price": -115,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7250655872100204978",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "12 of 20",
+   "record": "12 of 20",
+   "rate": 62,
+   "break_even": 53.5,
+   "edge": 1.5,
+   "season_detail": {
+    "h25": 6,
+    "n25": 8,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.71,
+    "weighted_n": 14.0,
+    "mean_all": 36.55
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 27.38,
+   "projection": 36.5,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 20 games this record is built from \u2014 36.5 rec yds a game.",
+   "why": [
+    "<b>Donovan Lewis</b> went under 50.5 rec yds in <b>6 of 12 games</b> in 2026 and 6 of 8 in 2025, in the games he appears in.",
+    "The Miami (OH) RedHawks allow 194.1 receiving yards a game to wide receivers (14th most of 138).",
+    "The model gives it <b>55%</b>; at -115 it needs 53.5% to pay."
+   ],
+   "model_p": 54.7,
+   "rank": 9,
+   "why_card": [
+    "<b>Donovan Lewis</b> went under 50.5 rec yds in <b>6 of 12 games</b> in 2026 and 6 of 8 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jayden Limar",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 1.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 145,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/7769884785025089953",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Arizona State Sun Devils allow 2.6 catches a game to running backs (45th fewest of 138).",
+    "The model gives it <b>54%</b>; at +145 it needs 40.8% to pay."
+   ],
+   "confidence": 54,
+   "model_p": 54.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 40.8,
+   "edge": 13.2,
+   "rank": 10,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Decker DeGraaf",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": 110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6786164925793436077",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Arizona State Sun Devils allow 3 catches a game to tight ends (48th fewest of 138).",
+    "The model gives it <b>54%</b>; at +110 it needs 47.6% to pay."
+   ],
+   "confidence": 54,
+   "model_p": 54.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 47.6,
+   "edge": 6.4,
+   "rank": 11,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Cardae Mack",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635059412&selectionId=104179146",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Washington Huskies allow 3.8 catches a game to running backs (21st most of 138).",
+    "The model gives it <b>53%</b>; at -102 it needs 50.5% to pay."
+   ],
+   "confidence": 53,
+   "model_p": 52.9,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 50.5,
+   "edge": 2.5,
+   "rank": 12,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Demond Williams Jr.",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 32.5,
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "game_id": "d677fdea16b36a6b8db435d9decff508",
+   "away": "Arizona State Sun Devils",
+   "home": "Washington Huskies",
+   "commence": "2026-12-23T01:30:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/3292409553930551724",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "13 of 24",
+   "record": "13 of 24",
+   "rate": 39,
+   "break_even": 52.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 8,
+    "n25": 13,
+    "h26": 5,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.259,
+    "weighted_n": 14.47,
+    "mean_all": 41.708
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 47.08,
+   "projection": 41.7,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 41.7 rush yds a game.",
+   "why": [
+    "<b>Demond Williams Jr.</b> went over 32.5 rush yds in <b>5 of 11 games</b> in 2026 and 8 of 13 in 2025, in the games he appears in.",
+    "The Arizona State Sun Devils allow 9 rushing yards a game to quarterbacks (9th fewest of 138).",
+    "The model gives it <b>53%</b>; at -110 it needs 52.4% to pay."
+   ],
+   "model_p": 53.0,
+   "rank": 13,
+   "why_card": [
+    "<b>Demond Williams Jr.</b> went over 32.5 rush yds in <b>5 of 11 games</b> in 2026 and 8 of 13 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Daryl Barnett Jr.",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 3.5,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "game_id": "ebb4c46adec63fa370e60207b51e0400",
+   "away": "Toledo Rockets",
+   "home": "Georgia Southern Eagles",
+   "commence": "2026-12-22T22:00:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635942667&selectionId=104634771",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Georgia Southern Eagles allow 10.7 catches a game to wide receivers (25th fewest of 138).",
+    "The model gives it <b>52%</b>; at -102 it needs 50.5% to pay."
+   ],
+   "confidence": 52,
+   "model_p": 51.8,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 50.5,
+   "edge": 1.5,
+   "rank": 14,
+   "why_card": []
+  }
+ ],
+ "n_longshots_excluded": 12,
  "price_ceiling": 400,
- "market_max_share": 0.34,
- "board_mixed": true,
+ "market_max_share": null,
+ "board_mixed": false,
  "below_price_floor": [],
  "price_floor": -400,
  "schema_note": "Renders through the same pickCard component as the MLB board. confidence_basis is MODEL (the props model's chance), RECORD (his own rate) or MARKET."
