@@ -1,23 +1,30 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-22T16:25:37Z",
+ "checked_at": "2026-12-22T17:15:49Z",
  "et_date": "2026-12-22",
  "healthy": false,
  "broken": 0,
- "degraded": 2,
+ "degraded": 3,
  "findings": [
   {
    "key": "late:lineups:mlb",
    "severity": "DEGRADED",
-   "what": "mlb lineups was built 82 minutes after it was due",
-   "why": "due 2026-12-21T14:00Z, built 2026-12-21T15:21Z. GitHub started the run late; there is nothing to repair, and this clears when the next lineups build is on time (within 60 minutes).",
+   "what": "mlb lineups was built 184 minutes after it was due",
+   "why": "due 2026-12-22T14:00Z, built 2026-12-22T17:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next lineups build is on time (within 60 minutes).",
    "repair": null
   },
   {
    "key": "late:weather:mlb",
    "severity": "DEGRADED",
-   "what": "mlb weather was built 82 minutes after it was due",
-   "why": "due 2026-12-21T14:00Z, built 2026-12-21T15:21Z. GitHub started the run late; there is nothing to repair, and this clears when the next weather build is on time (within 60 minutes).",
+   "what": "mlb weather was built 184 minutes after it was due",
+   "why": "due 2026-12-22T14:00Z, built 2026-12-22T17:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next weather build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -30,7 +37,7 @@
   "pulled_at": "2026-12-22T15:13:04Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 1.2,
+  "reading_age_hours": 2.0,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-22T15:13:04Z",
   "source": "data/nfl/2026-12-22/props-player/1513.json.gz",
@@ -69,6 +76,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 4 hours old"
+  "jobs_measured": 446,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00)"
  }
 }
