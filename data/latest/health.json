@@ -1,30 +1,16 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-23T12:42:39Z",
+ "checked_at": "2026-12-23T15:15:20Z",
  "et_date": "2026-12-23",
  "healthy": false,
  "broken": 0,
- "degraded": 3,
+ "degraded": 1,
  "findings": [
-  {
-   "key": "late:lineups:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb lineups was built 184 minutes after it was due",
-   "why": "due 2026-12-22T14:00Z, built 2026-12-22T17:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next lineups build is on time (within 60 minutes).",
-   "repair": null
-  },
-  {
-   "key": "late:weather:mlb",
-   "severity": "DEGRADED",
-   "what": "mlb weather was built 184 minutes after it was due",
-   "why": "due 2026-12-22T14:00Z, built 2026-12-22T17:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next weather build is on time (within 60 minutes).",
-   "repair": null
-  },
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
-   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "what": "collect's collect used 82% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1490s past its 320-minute hold, 82% of the 1800s its 350-minute clock leaves after it (run 5229, 2026-12-21T04:57). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 82%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -33,15 +19,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 16892,
-  "pulled_at": "2026-12-23T12:38:42Z",
+  "balance": 16886,
+  "pulled_at": "2026-12-23T15:07:03Z",
   "reserve": 750,
   "warn_at": 2250,
   "reading_age_hours": 0.1,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-23T12:38:37Z",
-  "source": "data/ncaaf/2026-12-23/alt-lines/1238.json.gz",
-  "readings_on_disk": 2332,
+  "newest_paid_pull": "2026-12-23T15:07:03Z",
+  "source": "data/nfl/2026-12-23/props-player/1507.json.gz",
+  "readings_on_disk": 2334,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -76,9 +62,9 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 442,
+  "jobs_measured": 441,
   "days": 7,
   "warn_at": 0.75,
-  "slowest": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00)"
+  "slowest": "collect's collect ran 1490s past its 320-minute hold, 82% of the 1800s its 350-minute clock leaves after it (run 5229, 2026-12-21T04:57)"
  }
 }
