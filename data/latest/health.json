@@ -1,10 +1,10 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-23T04:02:00Z",
+ "checked_at": "2026-12-23T05:50:39Z",
  "et_date": "2026-12-23",
  "healthy": false,
  "broken": 0,
- "degraded": 2,
+ "degraded": 3,
  "findings": [
   {
    "key": "late:lineups:mlb",
@@ -19,6 +19,13 @@
    "what": "mlb weather was built 184 minutes after it was due",
    "why": "due 2026-12-22T14:00Z, built 2026-12-22T17:04Z. GitHub started the run late; there is nothing to repair, and this clears when the next weather build is on time (within 60 minutes).",
    "repair": null
+  },
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "repair": null
   }
  ],
  "repairs": [],
@@ -30,7 +37,7 @@
   "pulled_at": "2026-12-22T20:15:46Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 7.8,
+  "reading_age_hours": 9.6,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-22T20:15:46Z",
   "source": "data/2026-12-22/props-pitcher/2015.json.gz",
@@ -69,6 +76,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 2 hours old"
+  "jobs_measured": 462,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1832s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5024, 2026-12-16T15:00)"
  }
 }
