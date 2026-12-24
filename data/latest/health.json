@@ -1,6 +1,6 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-24T17:33:59Z",
+ "checked_at": "2026-12-24T18:10:37Z",
  "et_date": "2026-12-24",
  "healthy": false,
  "broken": 0,
@@ -9,8 +9,8 @@
   {
    "key": "clock:collect",
    "severity": "DEGRADED",
-   "what": "collect's collect used 82% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1490s past its 320-minute hold, 82% of the 1800s its 350-minute clock leaves after it (run 5229, 2026-12-21T04:57). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 82%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -19,15 +19,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 16789,
-  "pulled_at": "2026-12-24T15:05:25Z",
+  "balance": 16782,
+  "pulled_at": "2026-12-24T18:05:51Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 2.5,
+  "reading_age_hours": 0.1,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-24T15:05:19Z",
-  "source": "data/nfl/2026-12-24/alt-lines/1505.json.gz",
-  "readings_on_disk": 2352,
+  "newest_paid_pull": "2026-12-24T18:05:51Z",
+  "source": "data/nfl/2026-12-24/gamelines/1805.json.gz",
+  "readings_on_disk": 2353,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -62,9 +62,9 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 435,
+  "jobs_measured": 439,
   "days": 7,
   "warn_at": 0.75,
-  "slowest": "collect's collect ran 1490s past its 320-minute hold, 82% of the 1800s its 350-minute clock leaves after it (run 5229, 2026-12-21T04:57)"
+  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59)"
  }
 }
