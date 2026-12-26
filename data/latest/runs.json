@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T11:14:16Z",
+ "generated_at": "2026-12-26T13:00:14Z",
  "kind": "DESCRIPTIVE",
  "note": "Every workflow run of the last 48 hours, read from the GitHub Actions API by the hourly runs watcher. A failed run lists the step(s) that failed and its error annotations. Evidence only: whether a workflow is broken is decided in the runs watcher's issue.",
  "window_hours": 48,
- "window_from": "2026-12-24T11:14:16Z",
+ "window_from": "2026-12-24T13:00:14Z",
  "covered": true,
  "pages_read": 6,
- "n_runs": 519,
+ "n_runs": 515,
  "n_failed": 1,
  "by_workflow": {
   "browser": {
@@ -63,7 +63,7 @@
   },
   "collect": {
    "file": ".github/workflows/collect.yml",
-   "runs": 77,
+   "runs": 75,
    "failed": 1,
    "cancelled": 14,
    "latest": {
@@ -89,13 +89,13 @@
   },
   "pages build and deployment": {
    "file": "dynamic/pages/pages-build-deployment",
-   "runs": 418,
+   "runs": 416,
    "failed": 0,
-   "cancelled": 72,
+   "cancelled": 70,
    "latest": {
-    "run_number": 19928,
+    "run_number": 19942,
     "trigger": "dynamic",
-    "started": "2026-12-26T10:59:02Z",
+    "started": "2026-12-26T12:55:31Z",
     "status": "completed",
     "conclusion": "success"
    }
@@ -513,10 +513,23 @@
   {"run_id": 50493687621, "attempt": 1, "run_number": 507, "workflow": "runs", "file": ".github/workflows/runs.yml", "at": "2026-12-19T13:34:57Z", "jobs": [{"job": "publish", "secs": 42, "limit": 600}, {"job": "watch", "secs": 26, "limit": 300}]},
   {"run_id": 50490948288, "attempt": 1, "run_number": 5146, "workflow": "collect", "file": ".github/workflows/collect.yml", "at": "2026-12-19T13:32:23Z", "jobs": [{"job": "collect", "clock": "hold 320", "secs": 0, "limit": 1800}]},
   {"run_id": 50489347607, "attempt": 1, "run_number": 96, "workflow": "vacuity", "file": ".github/workflows/vacuity.yml", "at": "2026-12-19T13:28:31Z", "jobs": [{"job": "sweep (2)", "secs": 1426, "limit": 7200}, {"job": "sweep (4)", "secs": 1933, "limit": 7200}, {"job": "sweep (3)", "secs": 2347, "limit": 7200}, {"job": "sweep (1)", "secs": 1486, "limit": 7200}, {"job": "watch", "secs": 22, "limit": 600}]},
-  {"run_id": 50488776883, "attempt": 1, "run_number": 5145, "workflow": "collect", "file": ".github/workflows/collect.yml", "at": "2026-12-19T13:14:33Z", "jobs": [{"job": "collect", "clock": "hold 320", "secs": 0, "limit": 1800}]},
-  {"run_id": 50451535529, "attempt": 1, "run_number": 5141, "workflow": "collect", "file": ".github/workflows/collect.yml", "at": "2026-12-19T11:41:31Z", "jobs": [{"job": "collect", "clock": "hold 320", "secs": 1461, "limit": 1800}]}
+  {"run_id": 50488776883, "attempt": 1, "run_number": 5145, "workflow": "collect", "file": ".github/workflows/collect.yml", "at": "2026-12-19T13:14:33Z", "jobs": [{"job": "collect", "clock": "hold 320", "secs": 0, "limit": 1800}]}
  ],
  "runs": [
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19942, "run_id": 51950731673, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:55:31Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51950731673"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19941, "run_id": 51949574221, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:44:59Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51949574221"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19940, "run_id": 51949078679, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:40:24Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51949078679"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19939, "run_id": 51947903766, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:29:55Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51947903766"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19938, "run_id": 51947317269, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:24:37Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51947317269"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19937, "run_id": 51946212639, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:14:51Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51946212639"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19936, "run_id": 51945627783, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T12:09:30Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51945627783"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19935, "run_id": 51944529385, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:59:47Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51944529385"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19934, "run_id": 51943919505, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:53:49Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51943919505"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19933, "run_id": 51942947167, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:44:42Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51942947167"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19932, "run_id": 51942305532, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:38:43Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51942305532"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19931, "run_id": 51941309398, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:29:38Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51941309398"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19930, "run_id": 51940565760, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:22:28Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51940565760"},
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19929, "run_id": 51939695090, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T11:14:34Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51939695090"},
   {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19928, "run_id": 51937973020, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T10:59:02Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51937973020"},
   {"workflow": "collect", "file": ".github/workflows/collect.yml", "run_number": 5428, "run_id": 51937357112, "attempt": 1, "trigger": "workflow_dispatch", "started": "2026-12-26T10:53:00Z", "status": "in_progress", "conclusion": null, "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51937357112"},
   {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19927, "run_id": 51937350885, "attempt": 1, "trigger": "dynamic", "started": "2026-12-26T10:52:57Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51937350885"},
@@ -1017,24 +1030,6 @@
   {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19530, "run_id": 51598988375, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T13:54:04Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51598988375"},
   {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19529, "run_id": 51596540809, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T13:38:59Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51596540809"},
   {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19528, "run_id": 51594075942, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T13:23:53Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51594075942"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19527, "run_id": 51591581353, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T13:08:47Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51591581353"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19526, "run_id": 51590042432, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:59:32Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51590042432"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19525, "run_id": 51589057056, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:53:10Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51589057056"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19524, "run_id": 51587646444, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:44:23Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51587646444"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19523, "run_id": 51586623111, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:38:03Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51586623111"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19522, "run_id": 51584163833, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:22:58Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51584163833"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19521, "run_id": 51581745388, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:08:00Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51581745388"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19520, "run_id": 51581724287, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:07:52Z", "status": "completed", "conclusion": "cancelled", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51581724287"},
-  {"workflow": "collect", "file": ".github/workflows/collect.yml", "run_number": 5353, "run_id": 51581412289, "attempt": 1, "trigger": "workflow_dispatch", "started": "2026-12-24T12:05:56Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51581412289"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19519, "run_id": 51581395557, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:05:50Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51581395557"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19518, "run_id": 51581356869, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:05:36Z", "status": "completed", "conclusion": "cancelled", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51581356869"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19517, "run_id": 51580706073, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T12:01:32Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51580706073"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19516, "run_id": 51579325967, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:52:46Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51579325967"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19515, "run_id": 51578243912, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:45:51Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51578243912"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19514, "run_id": 51576945011, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:37:40Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51576945011"},
-  {"workflow": "collect", "file": ".github/workflows/collect.yml", "run_number": 5352, "run_id": 51576477803, "attempt": 1, "trigger": "schedule", "started": "2026-12-24T11:34:44Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51576477803", "cron": "20 * * * *"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19513, "run_id": 51575621241, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:29:30Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51575621241"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19512, "run_id": 51574532463, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:22:34Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51574532463"},
-  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19511, "run_id": 51573207895, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T11:14:23Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51573207895"}
+  {"workflow": "pages build and deployment", "file": "dynamic/pages/pages-build-deployment", "run_number": 19527, "run_id": 51591581353, "attempt": 1, "trigger": "dynamic", "started": "2026-12-24T13:08:47Z", "status": "completed", "conclusion": "success", "url": "https://github.com/smh0602/gizmos-picks/actions/runs/51591581353"}
  ]
 }
