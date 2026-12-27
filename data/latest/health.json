@@ -1,6 +1,6 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-27T15:09:46Z",
+ "checked_at": "2026-12-27T15:45:38Z",
  "et_date": "2026-12-27",
  "healthy": false,
  "broken": 0,
@@ -19,15 +19,15 @@
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 16375,
-  "pulled_at": "2026-12-27T12:09:10Z",
+  "balance": 16303,
+  "pulled_at": "2026-12-27T15:27:16Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 3.0,
+  "reading_age_hours": 0.3,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-27T12:09:10Z",
-  "source": "data/nfl/2026-12-27/gamelines/1209.json.gz",
-  "readings_on_disk": 2398,
+  "newest_paid_pull": "2026-12-27T15:27:09Z",
+  "source": "data/nfl/2026-12-27/alt-lines/1527.json.gz",
+  "readings_on_disk": 2400,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -62,7 +62,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 422,
+  "jobs_measured": 421,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59)"
