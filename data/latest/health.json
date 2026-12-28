@@ -1,25 +1,68 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-28T19:44:44Z",
+ "checked_at": "2026-12-28T21:22:38Z",
  "et_date": "2026-12-28",
- "healthy": true,
+ "healthy": false,
  "broken": 0,
- "degraded": 0,
- "findings": [],
+ "degraded": 6,
+ "findings": [
+  {
+   "key": "late:gamelines:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb gamelines was built 62 minutes after it was due",
+   "why": "due 2026-12-28T20:00Z, built 2026-12-28T21:02Z. GitHub started the run late; there is nothing to repair, and this clears when the next gamelines build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:news:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb news was built 117 minutes after it was due",
+   "why": "due 2026-12-28T19:05Z, built 2026-12-28T21:02Z. GitHub started the run late; there is nothing to repair, and this clears when the next news build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-batter:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb props-batter was built 62 minutes after it was due",
+   "why": "due 2026-12-28T20:00Z, built 2026-12-28T21:02Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-batter build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-board:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb props-board was built 62 minutes after it was due",
+   "why": "due 2026-12-28T20:00Z, built 2026-12-28T21:02Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-board build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "late:props-pitcher:mlb",
+   "severity": "DEGRADED",
+   "what": "mlb props-pitcher was built 62 minutes after it was due",
+   "why": "due 2026-12-28T20:00Z, built 2026-12-28T21:02Z. GitHub started the run late; there is nothing to repair, and this clears when the next props-pitcher build is on time (within 60 minutes).",
+   "repair": null
+  },
+  {
+   "key": "clock:collect",
+   "severity": "DEGRADED",
+   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
+   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "repair": null
+  }
+ ],
  "repairs": [],
  "unrepairable": [],
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
   "balance": 16198,
-  "pulled_at": "2026-12-28T19:06:52Z",
+  "pulled_at": "2026-12-28T21:02:26Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 0.6,
+  "reading_age_hours": 0.3,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-28T19:06:48Z",
-  "source": "data/ncaaf/2026-12-28/alt-lines/1906.json.gz",
-  "readings_on_disk": 2420,
+  "newest_paid_pull": "2026-12-28T21:02:26Z",
+  "source": "data/2026-12-28/props-pitcher/2102.json.gz",
+  "readings_on_disk": 2423,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -54,6 +97,9 @@
   }
  },
  "job_clocks": {
-  "could_not_look": "the run list is 5 hours old"
+  "jobs_measured": 423,
+  "days": 7,
+  "warn_at": 0.75,
+  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59)"
  }
 }
