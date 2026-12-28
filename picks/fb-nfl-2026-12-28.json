@@ -1,10 +1,10 @@
 {
  "date": "2026-12-28",
  "league": "nfl",
- "generated_at": "2026-12-28T14:29:18Z",
+ "generated_at": "2026-12-28T15:07:44Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
- "odds_pulled_at": "2026-12-28T11:15:08Z",
+ "odds_pulled_at": "2026-12-28T15:07:29Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own",
  "props_model_used": true,
@@ -46,6 +46,36 @@
   {
    "kind": "fb-line",
    "league": "nfl",
+   "basis": "MODEL \u2014 the game model's chance at this line",
+   "player": "New York Giants",
+   "market": "alternate_spread",
+   "market_label": "Alternate spread",
+   "side": "away",
+   "line": 3.5,
+   "game": "New York Giants @ Detroit Lions",
+   "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "away": "New York Giants",
+   "home": "Detroit Lions",
+   "commence": "2026-12-29T01:15:00Z",
+   "book": "fanduel",
+   "price": 144,
+   "link": null,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 51,
+   "break_even": 41.0,
+   "edge": 10.0,
+   "why": [
+    "The game model gives New York Giants 51% to cover +3.5; the best price, +144 at FanDuel, needs 41.0%."
+   ],
+   "priced_at": "2026-12-28T12:03:02Z",
+   "main_line": 6.5,
+   "sched_id": "2026_16_NYG_DET",
+   "rank": 2
+  },
+  {
+   "kind": "fb-line",
+   "league": "nfl",
    "basis": "MODEL \u2014 the game model's probability",
    "player": "Over",
    "market": "total",
@@ -69,43 +99,45 @@
     "The game model gives Over 52% at 50.5; the price -105 needs 51.2%."
    ],
    "priced_at": "2026-12-28T12:03:02Z",
-   "rank": 2
+   "rank": 3
   }
  ],
  "game_lines_liked": [
   {
    "kind": "fb-line",
    "league": "nfl",
-   "basis": "MODEL \u2014 the game model's probability",
+   "basis": "MODEL \u2014 the game model's chance at this line",
    "player": "New York Giants",
-   "market": "spread",
-   "market_label": "Spread",
+   "market": "alternate_spread",
+   "market_label": "Alternate spread",
    "side": "away",
-   "line": 6.5,
+   "line": 3.5,
    "game": "New York Giants @ Detroit Lions",
    "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "away": "New York Giants",
    "home": "Detroit Lions",
    "commence": "2026-12-29T01:15:00Z",
-   "book": "draftkings",
-   "price": -103,
+   "book": "fanduel",
+   "price": 144,
    "link": null,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
-   "confidence": 60,
-   "break_even": 50.7,
-   "edge": 9.5,
+   "confidence": 51,
+   "break_even": 41.0,
+   "edge": 10.0,
    "why": [
-    "The game model gives New York Giants 60% to cover +6.5; the price -103 needs 50.7%.",
+    "The game model gives New York Giants 51% to cover +3.5; the best price, +144 at FanDuel, needs 41.0%.",
     "The model's predicted score: New York Giants 24, Detroit Lions 27 (total 51).",
     "The New York Giants score 22.4 and allow 23.4 points a game this season (14 games).",
     "The Detroit Lions score 28.6 and allow 22.8 points a game this season (14 games).",
     "Against teams the model rates above average this season: New York Giants 2-3, Detroit Lions 4-3."
    ],
    "priced_at": "2026-12-28T12:03:02Z",
+   "main_line": 6.5,
+   "sched_id": "2026_16_NYG_DET",
    "rank": 1,
    "why_card": [
-    "The game model gives New York Giants 60% to cover +6.5; the price -103 needs 50.7%."
+    "The game model gives New York Giants 51% to cover +3.5; the best price, +144 at FanDuel, needs 41.0%."
    ]
   }
  ],
@@ -118,8 +150,8 @@
   "min_confidence": 50,
   "model_cap": 25,
   "model_built_at": "2026-12-28T14:28:56Z",
-  "ladder_built_at": "2026-12-28T14:29:00Z",
-  "alt_spreads": 0
+  "ladder_built_at": "2026-12-28T15:07:33Z",
+  "alt_spreads": 1
  },
  "scores_shown": [
   {
@@ -259,7 +291,7 @@
    }
   }
  ],
- "game_lines_rule": "The game model's own 2 pick(s) for 2026-12-28 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
+ "game_lines_rule": "The game model's own 2 pick(s) for 2026-12-28 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (1 listed).",
  "top_plays": [
   {
    "kind": "fb",
@@ -318,17 +350,17 @@
  ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 4,
+  "same_player_already_listed": 5,
   "same_game_already_listed": 39,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 44,
+  "pool_after_price_gate": 45,
   "cap": 10,
   "distinct_games": 1,
   "shared_with_board_head": 1,
   "board_head_size": 10
  },
- "top_plays_rule": "The 1 most likely to hit for 2026-12-28 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 39 row(s) were held back because their game was already represented and 4 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
+ "top_plays_rule": "The 1 most likely to hit for 2026-12-28 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 1 game(s). 39 row(s) were held back because their game was already represented and 5 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
   "2": [],
   "3": [],
@@ -336,7 +368,7 @@
  },
  "parlay_meta": {
   "pool": 16,
-  "rated_legs": 44,
+  "rated_legs": 45,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -350,7 +382,7 @@
    },
    {
     "decimal": "1.6-2",
-    "available": 40,
+    "available": 41,
     "taken": 12
    },
    {
@@ -370,7 +402,7 @@
    "mixed_book": 0,
    "out_of_band": 0
   },
-  "note": "44 rated legs, 16 in the stratified pool. Rejected: 2500 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "45 rated legs, 16 in the stratified pool. Rejected: 2500 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
@@ -514,8 +546,8 @@
   "games_used": 1,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 58,
-   "mixed_book": 92,
+   "same_player": 66,
+   "mixed_book": 93,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -672,6 +704,18 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 31 games this record is built from \u2014 267.9 pass yds a game."
   },
+  "Jared Goff|player_pass_yds|over|258.5": {
+   "v": 267.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 267.9 pass yds a game."
+  },
+  "Jared Goff|player_pass_yds|under|258.5": {
+   "v": 267.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 267.9 pass yds a game."
+  },
   "Jared Goff|player_pass_yds|over|260.5": {
    "v": 267.9,
    "u": "pass yds",
@@ -691,18 +735,6 @@
    "n": "His own average over the 29 games this record is built from \u2014 85.9 rec yds a game."
   },
   "Amon-Ra St. Brown|player_reception_yds|under|67.5": {
-   "v": 85.9,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 29 games this record is built from \u2014 85.9 rec yds a game."
-  },
-  "Amon-Ra St. Brown|player_reception_yds|over|68.5": {
-   "v": 85.9,
-   "u": "rec yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 29 games this record is built from \u2014 85.9 rec yds a game."
-  },
-  "Amon-Ra St. Brown|player_reception_yds|under|68.5": {
    "v": 85.9,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -792,6 +824,18 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 31 games this record is built from \u2014 65.6 rec yds a game."
   },
+  "Jameson Williams|player_reception_yds|over|65.5": {
+   "v": 65.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 65.6 rec yds a game."
+  },
+  "Jameson Williams|player_reception_yds|under|65.5": {
+   "v": 65.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 31 games this record is built from \u2014 65.6 rec yds a game."
+  },
   "Malachi Fields|player_reception_yds|over|38.5": {
    "v": 38.9,
    "u": "rec yds",
@@ -835,6 +879,18 @@
    "n": "His own average over the 17 games this record is built from \u2014 74.2 rec yds a game."
   },
   "Malik Nabers|player_reception_yds|under|71.5": {
+   "v": 74.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 74.2 rec yds a game."
+  },
+  "Malik Nabers|player_reception_yds|over|72.5": {
+   "v": 74.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 74.2 rec yds a game."
+  },
+  "Malik Nabers|player_reception_yds|under|72.5": {
    "v": 74.2,
    "u": "rec yds",
    "b": "DESCRIPTIVE",
@@ -1092,18 +1148,6 @@
    "b": "DESCRIPTIVE",
    "n": "His own average over the 30 games this record is built from \u2014 89.8 rush yds a game."
   },
-  "Jahmyr Gibbs|player_rush_yds|over|104.5": {
-   "v": 89.8,
-   "u": "rush yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 30 games this record is built from \u2014 89.8 rush yds a game."
-  },
-  "Jahmyr Gibbs|player_rush_yds|under|104.5": {
-   "v": 89.8,
-   "u": "rush yds",
-   "b": "DESCRIPTIVE",
-   "n": "His own average over the 30 games this record is built from \u2014 89.8 rush yds a game."
-  },
   "Jared Goff|player_rush_yds|over|2.5": {
    "v": 3.3,
    "u": "rush yds",
@@ -1154,19 +1198,19 @@
   }
  },
  "name_match_rate": 1.0,
- "n_priced": 44,
+ "n_priced": 45,
  "single_day": true,
  "slate_date": "2026-12-28",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 44,
+ "n_on_slate_day": 45,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2026-12-28 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
  "empty_reason": null,
  "short_reason": null,
- "coverage": "44 priced football rows for 2026-12-28 across 1 board games; 25 shown.",
+ "coverage": "45 priced football rows for 2026-12-28 across 1 board games; 25 shown.",
  "calibration_warning": "This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 80-90%, those plays hit 40.8% (49 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 47.7% against a claimed 54.2% (-6.5 pts, n=365); 60-70 hit 49.1% against a claimed 63.2% (-14.1 pts, n=53). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 418 graded NFL plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": null,
@@ -1351,7 +1395,7 @@
    "book": "fanduel",
    "price": -113,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636301820&selectionId=42258643",
-   "n_books": 2,
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 55,
@@ -1459,7 +1503,7 @@
    "book": "draftkings",
    "price": -113,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA399476151%232414724660_13L88808Q1-809050881Q20",
-   "n_books": 3,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
@@ -1513,7 +1557,7 @@
    "book": "fanduel",
    "price": -113,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636299577&selectionId=41179953",
-   "n_books": 1,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
@@ -1677,7 +1721,7 @@
    "book": "draftkings",
    "price": -110,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA399476248%232418909155_13L88808Q1-1470625124Q20",
-   "n_books": 2,
+   "n_books": 3,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 53,
@@ -1786,7 +1830,7 @@
    "book": "draftkings",
    "price": -115,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA399475633%232414251811_13L88808Q1362015947Q20",
-   "n_books": 1,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 53,
@@ -2114,7 +2158,7 @@
    "book": "draftkings",
    "price": -112,
    "link": "https://sportsbook.draftkings.com/?outcomes=0QA399476201%232414374312_13L88808Q11311968915Q20",
-   "n_books": 2,
+   "n_books": 1,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 52,
@@ -2616,7 +2660,7 @@
    "book": "fanduel",
    "price": -113,
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636299577&selectionId=41179953",
-   "n_books": 1,
+   "n_books": 2,
    "clears_price_floor": true,
    "confidence_basis": "MODEL",
    "confidence": 54,
