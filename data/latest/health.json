@@ -1,33 +1,25 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-29T13:57:14Z",
+ "checked_at": "2026-12-29T16:07:33Z",
  "et_date": "2026-12-29",
- "healthy": false,
+ "healthy": true,
  "broken": 0,
- "degraded": 1,
- "findings": [
-  {
-   "key": "clock:collect",
-   "severity": "DEGRADED",
-   "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
-   "repair": null
-  }
- ],
+ "degraded": 0,
+ "findings": [],
  "repairs": [],
  "unrepairable": [],
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 16140,
-  "pulled_at": "2026-12-29T12:42:22Z",
+  "balance": 16134,
+  "pulled_at": "2026-12-29T15:15:32Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 1.2,
+  "reading_age_hours": 0.9,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2026-12-29T12:42:18Z",
-  "source": "data/ncaaf/2026-12-29/alt-lines/1242.json.gz",
-  "readings_on_disk": 2432,
+  "newest_paid_pull": "2026-12-29T15:15:32Z",
+  "source": "data/nfl/2026-12-29/props-player/1515.json.gz",
+  "readings_on_disk": 2434,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -62,9 +54,6 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 427,
-  "days": 7,
-  "warn_at": 0.75,
-  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59)"
+  "could_not_look": "the run list is 2 hours old"
  }
 }
