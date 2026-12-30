@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "league": "ncaaf",
- "generated_at": "2026-12-30T14:23:04Z",
+ "generated_at": "2026-12-30T17:15:17Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
  "odds_pulled_at": "2026-12-30T12:40:18Z",
@@ -311,19 +311,11 @@
   "price_floor": -400,
   "min_confidence": 50,
   "model_cap": 25,
-  "model_built_at": "2026-12-30T14:22:44Z",
-  "ladder_built_at": "2026-12-30T14:22:47Z",
-  "alt_spreads": 1
+  "model_built_at": "2026-12-30T17:14:55Z",
+  "ladder_built_at": "2026-12-30T17:15:00Z",
+  "alt_spreads": 0
  },
  "scores_shown": [
-  {
-   "away": "Louisville Cardinals",
-   "home": "Auburn Tigers",
-   "score": {
-    "home": 24,
-    "away": 27
-   }
-  },
   {
    "away": "Penn State Nittany Lions",
    "home": "Kentucky Wildcats",
@@ -429,7 +421,7 @@
    }
   }
  ],
- "game_lines_rule": "The game model's own 5 pick(s) for 2026-12-30 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (1 listed).",
+ "game_lines_rule": "The game model's own 3 pick(s) for 2026-12-30 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
  "top_plays": [
   {
    "kind": "fb",
@@ -573,22 +565,22 @@
     "<b>Carson Hansen</b> went over 52.5 rush yds in <b>4 of 10 games</b> in 2026 and 8 of 11 in 2025, in the games he appears in."
    ],
    "model_p": 57.2,
-   "rank": 13
+   "rank": 14
   }
  ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 3,
-  "same_game_already_listed": 60,
+  "same_player_already_listed": 2,
+  "same_game_already_listed": 44,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 66,
+  "pool_after_price_gate": 48,
   "cap": 10,
-  "distinct_games": 3,
-  "shared_with_board_head": 2,
+  "distinct_games": 2,
+  "shared_with_board_head": 1,
   "board_head_size": 10
  },
- "top_plays_rule": "The 3 most likely to hit for 2026-12-30 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 2 of 10, over 3 game(s). 60 row(s) were held back because their game was already represented and 3 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
+ "top_plays_rule": "The 2 most likely to hit for 2026-12-30 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 1 of 10, over 2 game(s). 44 row(s) were held back because their game was already represented and 2 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
   "2": [
    {
@@ -1150,7 +1142,7 @@
  },
  "parlay_meta": {
   "pool": 22,
-  "rated_legs": 66,
+  "rated_legs": 48,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -1164,7 +1156,7 @@
    },
    {
     "decimal": "1.6-2",
-    "available": 56,
+    "available": 38,
     "taken": 12
    },
    {
@@ -1179,12 +1171,12 @@
    }
   ],
   "rejected": {
-   "same_game": 8929,
+   "same_game": 9065,
    "same_player": 0,
-   "mixed_book": 36,
+   "mixed_book": 4,
    "out_of_band": 0
   },
-  "note": "66 rated legs, 22 in the stratified pool. Rejected: 8929 same game, 0 same player, 36 would need two books, 0 outside Sam's bands."
+  "note": "48 rated legs, 22 in the stratified pool. Rejected: 9065 same game, 0 same player, 4 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
@@ -1217,6 +1209,38 @@
     "leg_confidences": [
      69,
      62
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Byrum Brown u87.5 rush yds",
+     "TreyShun Hurry u4.5 rec"
+    ],
+    "game": "Louisville Cardinals @ Auburn Tigers",
+    "game_id": "bf2ce709283431569460ec0071bc947b",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -166
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 2,
+    "n_line_legs": 0,
+    "multiplier": 3.008,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     69,
+     57
     ],
     "band_floor": 1.8
    },
@@ -1281,38 +1305,6 @@
     "leg_confidences": [
      63,
      60
-    ],
-    "band_floor": 1.8
-   },
-   {
-    "legs": [
-     "Byrum Brown u87.5 rush yds",
-     "TreyShun Hurry u4.5 rec"
-    ],
-    "game": "Louisville Cardinals @ Auburn Tigers",
-    "game_id": "bf2ce709283431569460ec0071bc947b",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -114,
-     -166
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 2,
-    "n_line_legs": 0,
-    "multiplier": 3.008,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 57,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     69,
-     57
     ],
     "band_floor": 1.8
    },
@@ -1384,76 +1376,6 @@
   "3": [
    {
     "legs": [
-     "Hunter Andrews o6.5 rec yds",
-     "Daniel Bray o11.5 rush yds",
-     "Daylyn Upshaw o24.5 rec yds"
-    ],
-    "game": "Miami Hurricanes @ Utah Utes",
-    "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -114,
-     -114,
-     -118
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 3,
-    "n_line_legs": 0,
-    "multiplier": 6.51,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 60,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     63,
-     60,
-     60
-    ],
-    "band_floor": 3.0
-   },
-   {
-    "legs": [
-     "Hunter Andrews o6.5 rec yds",
-     "Daylyn Upshaw o2.5 rec",
-     "Daniel Bray o1.5 rec"
-    ],
-    "game": "Miami Hurricanes @ Utah Utes",
-    "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -114,
-     122,
-     116
-    ],
-    "line_best_book": null,
-    "line_best_price": null,
-    "n_legs": 3,
-    "n_line_legs": 0,
-    "multiplier": 9.002,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 58,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     63,
-     58,
-     58
-    ],
-    "band_floor": 3.0
-   },
-   {
-    "legs": [
      "Byrum Brown u87.5 rush yds",
      "Jackson Voth u2.5 rec",
      "TreyShun Hurry u4.5 rec"
@@ -1519,6 +1441,76 @@
      69,
      56,
      56
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Hunter Andrews o6.5 rec yds",
+     "Daniel Bray o11.5 rush yds",
+     "Daylyn Upshaw o24.5 rec yds"
+    ],
+    "game": "Miami Hurricanes @ Utah Utes",
+    "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -118
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 6.51,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 60,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     63,
+     60,
+     60
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Hunter Andrews o6.5 rec yds",
+     "Daylyn Upshaw o2.5 rec",
+     "Daniel Bray o1.5 rec"
+    ],
+    "game": "Miami Hurricanes @ Utah Utes",
+    "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     122,
+     116
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 9.002,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 58,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     63,
+     58,
+     58
     ],
     "band_floor": 3.0
    },
@@ -1595,12 +1587,12 @@
   ]
  },
  "sgp_meta": {
-  "games_with_rated_legs": 3,
+  "games_with_rated_legs": 2,
   "games_with_a_line_row": 0,
-  "games_used": 3,
+  "games_used": 2,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 54,
+   "same_player": 27,
    "mixed_book": 96,
    "below_floor": 0,
    "no_rated_leg": 0,
@@ -1609,7 +1601,7 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "3 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "2 game(s) on this card carry a rated leg and 0 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
@@ -2408,19 +2400,19 @@
   }
  },
  "name_match_rate": 0.973,
- "n_priced": 71,
+ "n_priced": 52,
  "single_day": true,
  "slate_date": "2026-12-30",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 71,
+ "n_on_slate_day": 52,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2026-12-30 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
  "empty_reason": null,
  "short_reason": null,
- "coverage": "71 priced football rows for 2026-12-30 across 3 board games; 25 shown.",
+ "coverage": "52 priced football rows for 2026-12-30 across 3 board games; 25 shown.",
  "calibration_warning": "\u26a0\ufe0f These confidence numbers are running high. On this card's own record, when it said 70-80%, those plays hit 30% (10 graded). Treat every confidence below as overstated. This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 70-80%, those plays hit 33.3% (12 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 53.2% against a claimed 54.9% (-1.7 pts, n=252); 60-70 hit 57.1% against a claimed 62.6% (-5.5 pts, n=91). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 343 graded College Football plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": "College records are counted over the games a player appears in. College box scores list him only when he did something, so a game he played quietly can be missing \u2014 which nudges an over slightly high. That gap was measured against the NFL, where the true figure is known: a median of 0.2 percentage points and 3.8 at the 90th percentile. Short reception lines, where the gap is biggest, carry no record at all.",
@@ -2790,6 +2782,55 @@
    "kind": "fb",
    "league": "ncaaf",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "TreyShun Hurry",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 4.5,
+   "game": "Louisville Cardinals @ Auburn Tigers",
+   "game_id": "bf2ce709283431569460ec0071bc947b",
+   "away": "Louisville Cardinals",
+   "home": "Auburn Tigers",
+   "commence": "2026-12-30T16:30:00Z",
+   "book": "fanduel",
+   "price": -166,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637386962&selectionId=102553855",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "18 of 21",
+   "record": "18 of 21",
+   "rate": 79,
+   "break_even": 62.4,
+   "edge": -5.4,
+   "season_detail": {
+    "h25": 9,
+    "n25": 9,
+    "h26": 9,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.794,
+    "weighted_n": 14.25,
+    "mean_all": 3.048
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.67,
+   "projection": 3.0,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 21 games this record is built from \u2014 3.0 rec a game.",
+   "why": [
+    "<b>TreyShun Hurry</b> went under 4.5 rec in <b>9 of 12 games</b> in 2026 and 9 of 9 in 2025, in the games he appears in."
+   ],
+   "model_p": 56.6,
+   "rank": 11,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Hunter Andrews",
    "market": "player_receptions",
    "market_label": "Receptions",
@@ -2812,7 +2853,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 35.5,
    "edge": 21.5,
-   "rank": 11
+   "rank": 12
   },
   {
    "kind": "fb",
@@ -2860,7 +2901,7 @@
     "<b>Malachi Toney</b> went under 130.5 rec yds in <b>6 of 10 games</b> in 2026 and 14 of 16 in 2025, in the games he appears in."
    ],
    "model_p": 57.1,
-   "rank": 12
+   "rank": 13
   },
   {
    "kind": "fb",
@@ -2908,104 +2949,7 @@
     "<b>Carson Hansen</b> went over 52.5 rush yds in <b>4 of 10 games</b> in 2026 and 8 of 11 in 2025, in the games he appears in."
    ],
    "model_p": 57.2,
-   "rank": 13
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "TreyShun Hurry",
-   "market": "player_receptions",
-   "market_label": "Receptions",
-   "side": "under",
-   "line": 4.5,
-   "game": "Louisville Cardinals @ Auburn Tigers",
-   "game_id": "bf2ce709283431569460ec0071bc947b",
-   "away": "Louisville Cardinals",
-   "home": "Auburn Tigers",
-   "commence": "2026-12-30T16:30:00Z",
-   "book": "fanduel",
-   "price": -166,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637386962&selectionId=102553855",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 57,
-   "raw": "18 of 21",
-   "record": "18 of 21",
-   "rate": 79,
-   "break_even": 62.4,
-   "edge": -5.4,
-   "season_detail": {
-    "h25": 9,
-    "n25": 9,
-    "h26": 9,
-    "n26": 12,
-    "w25": 0.25,
-    "p0": 0.794,
-    "weighted_n": 14.25,
-    "mean_all": 3.048
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 1.67,
-   "projection": 3.0,
-   "projection_unit": "rec",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 21 games this record is built from \u2014 3.0 rec a game.",
-   "why": [
-    "<b>TreyShun Hurry</b> went under 4.5 rec in <b>9 of 12 games</b> in 2026 and 9 of 9 in 2025, in the games he appears in."
-   ],
-   "model_p": 56.6,
-   "rank": 14,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Devon Dampier",
-   "market": "player_rush_yds",
-   "market_label": "Rushing yards",
-   "side": "under",
-   "line": 72.5,
-   "game": "Miami Hurricanes @ Utah Utes",
-   "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
-   "away": "Miami Hurricanes",
-   "home": "Utah Utes",
-   "commence": "2026-12-31T00:30:00Z",
-   "book": "hardrockbet",
-   "price": -110,
-   "link": "https://app.hardrock.bet/?deep_link_value=betslip/992864382199398805",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 56,
-   "raw": "15 of 25",
-   "record": "15 of 25",
-   "rate": 77,
-   "break_even": 52.4,
-   "edge": 3.6,
-   "season_detail": {
-    "h25": 6,
-    "n25": 12,
-    "h26": 9,
-    "n26": 13,
-    "w25": 0.235,
-    "p0": 0.915,
-    "weighted_n": 15.82,
-    "mean_all": 64.12
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 69.58,
-   "projection": 64.1,
-   "projection_unit": "rush yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 25 games this record is built from \u2014 64.1 rush yds a game.",
-   "why": [
-    "<b>Devon Dampier</b> went under 72.5 rush yds in <b>9 of 13 games</b> in 2026 and 6 of 12 in 2025, in the games he appears in."
-   ],
-   "model_p": 55.6,
-   "rank": 15
+   "rank": 14
   },
   {
    "kind": "fb",
@@ -3033,7 +2977,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 53.3,
    "edge": 2.7,
-   "rank": 16
+   "rank": 15
   },
   {
    "kind": "fb",
@@ -3081,6 +3025,54 @@
     "<b>Marquise Davis</b> went under 25.5 rush yds in <b>3 of 6 games</b> in 2026 and 1 of 3 in 2025, in the games he appears in."
    ],
    "model_p": 56.0,
+   "rank": 16
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Devon Dampier",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 72.5,
+   "game": "Miami Hurricanes @ Utah Utes",
+   "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+   "away": "Miami Hurricanes",
+   "home": "Utah Utes",
+   "commence": "2026-12-31T00:30:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/992864382199398805",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "15 of 25",
+   "record": "15 of 25",
+   "rate": 77,
+   "break_even": 52.4,
+   "edge": 3.6,
+   "season_detail": {
+    "h25": 6,
+    "n25": 12,
+    "h26": 9,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.915,
+    "weighted_n": 15.82,
+    "mean_all": 64.12
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 69.58,
+   "projection": 64.1,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 25 games this record is built from \u2014 64.1 rush yds a game.",
+   "why": [
+    "<b>Devon Dampier</b> went under 72.5 rush yds in <b>9 of 13 games</b> in 2026 and 6 of 12 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.6,
    "rank": 17
   },
   {
@@ -3260,54 +3252,6 @@
    "kind": "fb",
    "league": "ncaaf",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Javian Mallory",
-   "market": "player_rush_yds",
-   "market_label": "Rushing yards",
-   "side": "over",
-   "line": 12.5,
-   "game": "Miami Hurricanes @ Utah Utes",
-   "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
-   "away": "Miami Hurricanes",
-   "home": "Utah Utes",
-   "commence": "2026-12-31T00:30:00Z",
-   "book": "fanduel",
-   "price": -114,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637508897&selectionId=103845393",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "confidence": 55,
-   "raw": "13 of 14",
-   "record": "13 of 14",
-   "rate": 83,
-   "break_even": 53.3,
-   "edge": 1.7,
-   "season_detail": {
-    "h25": 0,
-    "n25": 0,
-    "h26": 13,
-    "n26": 14,
-    "w25": 0.222,
-    "p0": 0.709,
-    "weighted_n": 14.0,
-    "mean_all": 48.214
-   },
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "own_mean": 48.21,
-   "projection": 48.2,
-   "projection_unit": "rush yds",
-   "projection_basis": "DESCRIPTIVE",
-   "projection_note": "His own average over the 14 games this record is built from \u2014 48.2 rush yds a game.",
-   "why": [
-    "<b>Javian Mallory</b> went over 12.5 rush yds in <b>13 of 14 games</b> in 2026, in the games he appears in."
-   ],
-   "model_p": 55.0,
-   "rank": 22
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Keshaun Singleton",
    "market": "player_receptions",
    "market_label": "Receptions",
@@ -3350,8 +3294,56 @@
     "<b>Keshaun Singleton</b> went under 5.5 rec in <b>6 of 12 games</b> in 2026 and 9 of 12 in 2025, in the games he appears in."
    ],
    "model_p": 55.3,
-   "rank": 23,
+   "rank": 22,
    "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Javian Mallory",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 12.5,
+   "game": "Miami Hurricanes @ Utah Utes",
+   "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+   "away": "Miami Hurricanes",
+   "home": "Utah Utes",
+   "commence": "2026-12-31T00:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637508897&selectionId=103845393",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "13 of 14",
+   "record": "13 of 14",
+   "rate": 83,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 13,
+    "n26": 14,
+    "w25": 0.222,
+    "p0": 0.709,
+    "weighted_n": 14.0,
+    "mean_all": 48.214
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 48.21,
+   "projection": 48.2,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 48.2 rush yds a game.",
+   "why": [
+    "<b>Javian Mallory</b> went over 12.5 rush yds in <b>13 of 14 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 55.0,
+   "rank": 23
   },
   {
    "kind": "fb",
@@ -4058,7 +4050,7 @@
    "why_card": []
   }
  ],
- "n_longshots_excluded": 11,
+ "n_longshots_excluded": 7,
  "price_ceiling": 400,
  "market_max_share": null,
  "board_mixed": false,
