@@ -1,6 +1,6 @@
-# MLB pitcher table — through 2026-12-29
+# MLB pitcher table — through 2026-12-30
 
-Built 2026-12-30T10:09:32Z from `data/latest/pitchers.json.gz` (pulled 2026-12-30T10:09:31Z). DESCRIPTIVE. Starts only; n >= 8 published: **208 pitchers, 4405 starts** (population 4858 starts).
+Built 2026-12-31T10:04:33Z from `data/latest/pitchers.json.gz` (pulled 2026-12-31T10:04:33Z). DESCRIPTIVE. Starts only; n >= 8 published: **208 pitchers, 4405 starts** (population 4858 starts).
 
 name|hand|n|mK|mK8|mO|mO8|cvK|cvO|mNP|tail
 ---|---|---|---|---|---|---|---|---|---|---
