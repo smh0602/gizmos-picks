@@ -1,6 +1,6 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2026-12-31T15:57:47Z",
+ "checked_at": "2026-12-31T16:56:07Z",
  "et_date": "2026-12-31",
  "healthy": false,
  "broken": 0,
@@ -10,7 +10,7 @@
    "key": "clock:collect",
    "severity": "DEGRADED",
    "what": "collect's collect used 101% of the room its clock leaves past its hold in the last 7 days",
-   "why": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
+   "why": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5595, 2026-12-30T13:31). 1 job(s) of this workflow were at 75% or more: collect (hold 320) 101%. \u26d4 Count the hold from the job's start, or shorten what runs outside it (the steps before it, its last pass); do not raise the clock: a clock this close is one slow runner from killing the job.",
    "repair": null
   }
  ],
@@ -23,7 +23,7 @@
   "pulled_at": "2026-12-31T15:14:08Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 0.7,
+  "reading_age_hours": 1.7,
   "behind_newest_pull_hours": 0.0,
   "newest_paid_pull": "2026-12-31T15:14:03Z",
   "source": "data/nfl/2026-12-31/alt-lines/1514.json.gz",
@@ -62,9 +62,9 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 425,
+  "jobs_measured": 422,
   "days": 7,
   "warn_at": 0.75,
-  "slowest": "collect's collect ran 1835s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5351, 2026-12-24T15:59)"
+  "slowest": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5595, 2026-12-30T13:31)"
  }
 }
