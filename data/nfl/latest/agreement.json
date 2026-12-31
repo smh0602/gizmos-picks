@@ -2,7 +2,7 @@
  "league": "nfl",
  "kind": "DESCRIPTIVE",
  "spec": "research/fb_agreement_spec.md",
- "built_at": "2026-12-31T14:27:38Z",
+ "built_at": "2026-12-31T15:45:29Z",
  "bases": {
   "label": "DESCRIPTIVE",
   "model_p": "MODEL",
@@ -65,7 +65,7 @@
   {
    "key": "be268ce293cf4fad1c0c867a3ca4c257|Chase Brown|player_receptions|over|3.5",
    "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "game": "Baltimore Ravens at Cincinnati Bengals",
    "commence": "2027-01-01T01:16:00Z",
    "player": "Chase Brown",
    "market": "player_receptions",
@@ -73,11 +73,28 @@
    "line": 3.5,
    "price": 124,
    "break_even": 44.6,
-   "card_p": 46,
-   "card_basis": "RECORD",
+   "card_p": null,
+   "card_basis": null,
    "model_p": 50.6,
+   "on_card": false,
+   "label": "ONE SOURCE"
+  },
+  {
+   "key": "be268ce293cf4fad1c0c867a3ca4c257|Chase Brown|player_rush_yds|over|42.5",
+   "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "commence": "2027-01-01T01:16:00Z",
+   "player": "Chase Brown",
+   "market": "player_rush_yds",
+   "side": "over",
+   "line": 42.5,
+   "price": -115,
+   "break_even": 53.5,
+   "card_p": 64,
+   "card_basis": "RECORD",
+   "model_p": 51.8,
    "on_card": true,
-   "label": "AGREE"
+   "label": "SPLIT"
   },
   {
    "key": "be268ce293cf4fad1c0c867a3ca4c257|Derrick Henry|player_rush_yds|over|43.5",
@@ -506,9 +523,9 @@
   }
  ],
  "counts": {
-  "AGREE": 15,
-  "SPLIT": 6,
-  "ONE SOURCE": 8
+  "AGREE": 14,
+  "SPLIT": 7,
+  "ONE SOURCE": 9
  },
  "not_frozen": 0,
  "record": {
