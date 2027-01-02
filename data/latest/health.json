@@ -1,20 +1,11 @@
 {
  "kind": "WATCHDOG",
- "checked_at": "2027-01-02T11:36:54Z",
+ "checked_at": "2027-01-02T13:24:56Z",
  "et_date": "2027-01-02",
  "healthy": false,
- "broken": 1,
+ "broken": 0,
  "degraded": 3,
  "findings": [
-  {
-   "key": "day:ncaaf:game_lines_liked",
-   "severity": "BROKEN",
-   "what": "the ncaaf game lines liked say 2027-01-01 and carry rows on 2027-01-02",
-   "why": "the single-day filter (ledger rule 101) is not reaching this list \u26d4 `card-fb` was withdrawn after 3 failed attempt(s) and stays withdrawn while this finding persists.",
-   "repair": null,
-   "repair_attempts": 3,
-   "repair_withdrawn": "card-fb"
-  },
   {
    "key": "late:lineups:mlb",
    "severity": "DEGRADED",
@@ -38,21 +29,19 @@
   }
  ],
  "repairs": [],
- "unrepairable": [
-  "day"
- ],
+ "unrepairable": [],
  "sam_only": [],
  "credits": {
   "state": "HEALTHY",
-  "balance": 19857,
-  "pulled_at": "2027-01-02T11:11:32Z",
+  "balance": 19799,
+  "pulled_at": "2027-01-02T12:38:28Z",
   "reserve": 750,
   "warn_at": 2250,
-  "reading_age_hours": 0.4,
+  "reading_age_hours": 0.8,
   "behind_newest_pull_hours": 0.0,
-  "newest_paid_pull": "2027-01-02T11:11:32Z",
-  "source": "data/nfl/2027-01-02/props-player/1111.json.gz",
-  "readings_on_disk": 2501,
+  "newest_paid_pull": "2027-01-02T12:38:23Z",
+  "source": "data/ncaaf/2027-01-02/alt-lines/1238.json.gz",
+  "readings_on_disk": 2504,
   "basis": "The API's own remaining-quota header, recorded on a paid pull as `credits_remaining`. \u26d4 NOT a plan size and NOT budget.py's projection.",
   "stands_down_first": "A props pull is priced per game, so it is the first thing that cannot afford to run; the bulk game-lines pull is the cheapest and stands down last."
  },
@@ -87,7 +76,7 @@
   }
  },
  "job_clocks": {
-  "jobs_measured": 423,
+  "jobs_measured": 424,
   "days": 7,
   "warn_at": 0.75,
   "slowest": "collect's collect ran 1834s past its 320-minute hold, 101% of the 1800s its 350-minute clock leaves after it (run 5595, 2026-12-30T13:31)"
