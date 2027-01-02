@@ -1,10 +1,10 @@
 {
  "date": "2027-01-02",
  "league": "ncaaf",
- "generated_at": "2027-01-02T01:15:05Z",
+ "generated_at": "2027-01-02T12:38:45Z",
  "generated_by": "card_fb.py",
- "kind": "RECORD + MARKET",
- "odds_pulled_at": "2027-01-01T19:12:35Z",
+ "kind": "MODEL + RECORD + MARKET",
+ "odds_pulled_at": "2027-01-02T12:38:23Z",
  "logs_season": 2025,
  "card_method": "season-blend+props-own+game-HC",
  "props_model_used": true,
@@ -12,7 +12,7 @@
  "snap_floor": null,
  "denominator": "every game he appears in (union denominator)",
  "min_games": 6,
- "n_gated_by_measurement": 0,
+ "n_gated_by_measurement": 28,
  "rate_gates": {
   "min_reception_line": 3.5,
   "measured_markets": [
@@ -463,8 +463,8 @@
   "price_floor": -400,
   "min_confidence": 50,
   "model_cap": 25,
-  "model_built_at": "2027-01-02T01:14:50Z",
-  "ladder_built_at": "2027-01-02T01:14:52Z",
+  "model_built_at": "2027-01-02T01:07:16Z",
+  "ladder_built_at": "2027-01-02T12:38:28Z",
   "alt_spreads": 0
  },
  "scores_shown": [
@@ -510,28 +510,1101 @@
   }
  ],
  "game_lines_rule": "The game model's own 9 pick(s) for 2027-01-02 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
- "top_plays": [],
+ "top_plays": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Air Noland",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 230.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638200703&selectionId=106892476",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 82,
+   "model_p": 82.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 28.7,
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Emaree Winston",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 0.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -275,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638065769&selectionId=102881563",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 68,
+   "model_p": 67.6,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 73.3,
+   "edge": -5.3,
+   "rank": 4,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "John Mateer",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 29.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "hardrockbet",
+   "price": -135,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/1894081661598040463",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "10 of 24",
+   "record": "10 of 24",
+   "rate": 38,
+   "break_even": 57.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 4,
+    "n25": 12,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.281,
+    "weighted_n": 15.0,
+    "mean_all": 34.458
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 35.92,
+   "projection": 34.5,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game.",
+   "why": [
+    "<b>John Mateer</b> went over 29.5 rush yds in <b>6 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in."
+   ],
+   "model_p": 57.7,
+   "rank": 15
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Preston Bowman",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 50.5,
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+   "away": "Ohio Bobcats",
+   "home": "North Dakota State Bison",
+   "commence": "2027-01-02T21:30:00Z",
+   "book": "fanduel",
+   "price": -112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638091172&selectionId=104555487",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 56.8,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 52.8,
+   "edge": 4.2,
+   "rank": 16
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Aiden Flora",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 12.5,
+   "game": "Iowa State Cyclones @ LSU Tigers",
+   "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+   "away": "Iowa State Cyclones",
+   "home": "LSU Tigers",
+   "commence": "2027-01-03T00:50:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637790092&selectionId=102681426",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "6 of 15",
+   "record": "6 of 15",
+   "rate": 41,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 1,
+    "n25": 3,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.418,
+    "weighted_n": 12.75,
+    "mean_all": 16.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 8.33,
+   "projection": 16.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 16.0 rec yds a game.",
+   "why": [
+    "<b>Aiden Flora</b> went over 12.5 rec yds in <b>5 of 12 games</b> in 2026 and 1 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 56.5,
+   "rank": 21
+  }
+ ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 0,
-  "same_game_already_listed": 0,
+  "same_player_already_listed": 8,
+  "same_game_already_listed": 73,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 0,
+  "pool_after_price_gate": 86,
   "cap": 10,
-  "distinct_games": 0,
-  "shared_with_board_head": 0,
-  "board_head_size": 0
+  "distinct_games": 5,
+  "shared_with_board_head": 2,
+  "board_head_size": 10
  },
- "top_plays_rule": "No top plays for 2027-01-02. Nothing is priced for this day yet, so there was nothing to rank. \u26a0\ufe0f When rows do arrive, only those carrying a record are ranked \u2014 ranking by price would be ranking by which bet pays worst while calling it 'most likely to hit'.",
+ "top_plays_rule": "The 5 most likely to hit for 2027-01-02 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 2 of 10, over 5 game(s). 73 row(s) were held back because their game was already represented and 8 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
-  "2": [],
-  "3": [],
-  "4": []
+  "2": [
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114
+    ],
+    "multiplier": 2.56,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 55.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82
+    ],
+    "break_even": 39.1,
+    "edge": 16.7,
+    "ev_30": 12.82
+   },
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds"
+    ],
+    "games": [
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons"
+    ],
+    "game_ids": [
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -112
+    ],
+    "multiplier": 3.553,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 54.9,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     82,
+     67
+    ],
+    "break_even": 28.1,
+    "edge": 26.8,
+    "ev_30": 28.56
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Dedrick Latulas u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     118
+    ],
+    "multiplier": 2.973,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 50.3,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     74
+    ],
+    "break_even": 33.6,
+    "edge": 16.7,
+    "ev_30": 14.88
+   },
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Emaree Winston o7.5 rec yds"
+    ],
+    "games": [
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons"
+    ],
+    "game_ids": [
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -120
+    ],
+    "multiplier": 3.442,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 50.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     82,
+     61
+    ],
+    "break_even": 29.1,
+    "edge": 21.0,
+    "ev_30": 21.64
+   },
+   {
+    "legs": [
+     "Derrek Cooper u60.5 rush yds",
+     "Dedrick Latulas u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -112,
+     118
+    ],
+    "multiplier": 4.126,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 49.6,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     67,
+     74
+    ],
+    "break_even": 24.2,
+    "edge": 25.3,
+    "ev_30": 31.38
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Dedrick Latulas u42.5 rec yds"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114
+    ],
+    "multiplier": 2.56,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 49.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     72
+    ],
+    "break_even": 39.1,
+    "edge": 9.9,
+    "ev_30": 7.6
+   },
+   {
+    "legs": [
+     "Dedrick Latulas u42.5 rec yds",
+     "Derrek Cooper u60.5 rush yds"
+    ],
+    "games": [
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons"
+    ],
+    "game_ids": [
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -112
+    ],
+    "multiplier": 3.553,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 48.2,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     72,
+     67
+    ],
+    "break_even": 28.1,
+    "edge": 20.1,
+    "ev_30": 21.42
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114
+    ],
+    "multiplier": 2.956,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 46.7,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82
+    ],
+    "break_even": 33.8,
+    "edge": 12.9,
+    "ev_30": 11.45
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -174,
+     -114
+    ],
+    "multiplier": 4.031,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     57,
+     82
+    ],
+    "break_even": 24.8,
+    "edge": 7.0,
+    "ev_30": 8.44
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114,
+     -112
+    ],
+    "multiplier": 5.595,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.3,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82,
+     67
+    ],
+    "break_even": 17.9,
+    "edge": 13.4,
+    "ev_30": 22.57
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114,
+     126
+    ],
+    "multiplier": 5.785,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 29.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82,
+     52
+    ],
+    "break_even": 17.3,
+    "edge": 11.7,
+    "ev_30": 20.32
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Lloyd Avant u2.5 rec",
+     "Dedrick Latulas u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -174,
+     118
+    ],
+    "multiplier": 4.681,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 28.7,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     57,
+     74
+    ],
+    "break_even": 21.4,
+    "edge": 7.3,
+    "ev_30": 10.28
+   },
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -112,
+     126
+    ],
+    "multiplier": 8.03,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 28.6,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     82,
+     67,
+     52
+    ],
+    "break_even": 12.5,
+    "edge": 16.1,
+    "ev_30": 38.83
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Emaree Winston o7.5 rec yds"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114,
+     -120
+    ],
+    "multiplier": 5.419,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 28.5,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82,
+     61
+    ],
+    "break_even": 18.5,
+    "edge": 10.1,
+    "ev_30": 16.35
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Jacob Harris u2.5 rec",
+     "Air Noland u230.5 pass yds"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -188,
+     -114
+    ],
+    "multiplier": 3.921,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 28.4,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     51,
+     82
+    ],
+    "break_even": 25.5,
+    "edge": 2.9,
+    "ev_30": 3.45
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Aiden Flora o2.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Iowa State Cyclones @ LSU Tigers"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "6e7f804bac7b9e6f87abf27f6a6c065f"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114,
+     116
+    ],
+    "multiplier": 5.529,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 28.4,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82,
+     51
+    ],
+    "break_even": 18.1,
+    "edge": 10.4,
+    "ev_30": 17.17
+   }
+  ],
+  "4": [
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -174,
+     -114,
+     126
+    ],
+    "multiplier": 9.11,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 16.5,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     57,
+     82,
+     52
+    ],
+    "break_even": 11.0,
+    "edge": 5.6,
+    "ev_30": 15.17
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114,
+     -112,
+     126
+    ],
+    "multiplier": 12.646,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 16.3,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82,
+     67,
+     52
+    ],
+    "break_even": 7.9,
+    "edge": 8.4,
+    "ev_30": 31.78
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Aiden Flora o2.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Iowa State Cyclones @ LSU Tigers"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "6e7f804bac7b9e6f87abf27f6a6c065f"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -174,
+     -114,
+     116
+    ],
+    "multiplier": 8.707,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 16.2,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     57,
+     82,
+     51
+    ],
+    "break_even": 11.5,
+    "edge": 4.7,
+    "ev_30": 12.34
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds",
+     "Aiden Flora o2.5 rec"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Iowa State Cyclones @ LSU Tigers"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992",
+     "6e7f804bac7b9e6f87abf27f6a6c065f"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114,
+     -112,
+     116
+    ],
+    "multiplier": 12.086,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 16.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82,
+     67,
+     51
+    ],
+    "break_even": 8.3,
+    "edge": 7.7,
+    "ev_30": 27.91
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Lloyd Avant u2.5 rec",
+     "Dedrick Latulas u3.5 rec",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -174,
+     118,
+     126
+    ],
+    "multiplier": 10.579,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 14.9,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     57,
+     74,
+     52
+    ],
+    "break_even": 9.5,
+    "edge": 5.5,
+    "ev_30": 17.34
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Jacob Harris u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -188,
+     -114,
+     126
+    ],
+    "multiplier": 8.862,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 14.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     51,
+     82,
+     52
+    ],
+    "break_even": 11.3,
+    "edge": 3.5,
+    "ev_30": 9.32
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u3.5 rec",
+     "Aiden Flora o2.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison",
+     "Iowa State Cyclones @ LSU Tigers"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd",
+     "6e7f804bac7b9e6f87abf27f6a6c065f"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114,
+     126,
+     116
+    ],
+    "multiplier": 12.496,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 14.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82,
+     52,
+     51
+    ],
+    "break_even": 8.0,
+    "edge": 6.8,
+    "ev_30": 25.44
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Emaree Winston o7.5 rec yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114,
+     -120,
+     126
+    ],
+    "multiplier": 12.248,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 14.8,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82,
+     61,
+     52
+    ],
+    "break_even": 8.2,
+    "edge": 6.7,
+    "ev_30": 24.48
+   }
+  ]
  },
  "parlay_meta": {
-  "pool": 0,
-  "rated_legs": 0,
+  "pool": 23,
+  "rated_legs": 86,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -540,18 +1613,18 @@
    },
    {
     "decimal": "1.3-1.6",
-    "available": 0,
-    "taken": 0
+    "available": 3,
+    "taken": 3
    },
    {
     "decimal": "1.6-2",
-    "available": 0,
-    "taken": 0
+    "available": 75,
+    "taken": 12
    },
    {
     "decimal": "2-3",
-    "available": 0,
-    "taken": 0
+    "available": 8,
+    "taken": 8
    },
    {
     "decimal": "3-99",
@@ -560,25 +1633,419 @@
    }
   ],
   "rejected": {
-   "same_game": 0,
+   "same_game": 9559,
    "same_player": 0,
-   "mixed_book": 0,
+   "mixed_book": 535,
    "out_of_band": 0
   },
-  "note": "0 rated legs, 0 in the stratified pool. Rejected: 0 same game, 0 same player, 0 would need two books, 0 outside Sam's bands."
+  "note": "86 rated legs, 23 in the stratified pool. Rejected: 9559 same game, 0 same player, 535 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
-  "2": [],
-  "3": []
+  "2": [
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Over 54.5 total"
+    ],
+    "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+    "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -110,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.584,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 82,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     82
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Dedrick Latulas u3.5 rec",
+     "Over 54.5 total"
+    ],
+    "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+    "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     118,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -110,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 4.162,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 74,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     74
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Under 49.5 total"
+    ],
+    "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+    "game_id": "5baeead62b33b3045724e68cfa228992",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -108
+    ],
+    "line_best_book": "hardrockbet",
+    "line_best_price": -105,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 2.626,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 68,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     68
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Derrek Cooper u60.5 rush yds",
+     "Under 49.5 total"
+    ],
+    "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+    "game_id": "5baeead62b33b3045724e68cfa228992",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -112,
+     -108
+    ],
+    "line_best_book": "hardrockbet",
+    "line_best_price": -105,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.646,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 67,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     67
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "John Mateer o29.5 rush yds",
+     "Oklahoma Sooners -1.5 spread"
+    ],
+    "game": "Oklahoma Sooners @ Wisconsin Badgers",
+    "game_id": "497a309c88d6879588346836f8b74c4f",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -135,
+     -105
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -102,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.399,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 58,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Oklahoma Sooners -1.5 spread"
+    ],
+    "game": "Oklahoma Sooners @ Wisconsin Badgers",
+    "game_id": "497a309c88d6879588346836f8b74c4f",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -108
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -102,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.033,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57
+    ],
+    "band_floor": 1.8
+   }
+  ],
+  "3": [
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Dedrick Latulas u3.5 rec",
+     "Over 54.5 total"
+    ],
+    "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+    "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     118,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -110,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 7.813,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 74,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     82,
+     74
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Dedrick Latulas u42.5 rec yds",
+     "Over 54.5 total"
+    ],
+    "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+    "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -114,
+     -110
+    ],
+    "line_best_book": "fanduel",
+    "line_best_price": -110,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 6.727,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 72,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     82,
+     72
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Derrek Cooper u60.5 rush yds",
+     "Under 49.5 total"
+    ],
+    "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+    "game_id": "5baeead62b33b3045724e68cfa228992",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -112,
+     -108
+    ],
+    "line_best_book": "hardrockbet",
+    "line_best_price": -105,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 4.971,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 67,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     68,
+     67
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Derrek Cooper u60.5 rush yds",
+     "Emaree Winston o7.5 rec yds",
+     "Under 49.5 total"
+    ],
+    "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+    "game_id": "5baeead62b33b3045724e68cfa228992",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -112,
+     -120,
+     -108
+    ],
+    "line_best_book": "hardrockbet",
+    "line_best_price": -105,
+    "n_legs": 3,
+    "n_line_legs": 1,
+    "multiplier": 6.683,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 61,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     67,
+     61
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Preston Bowman u50.5 rec yds",
+     "Jackson Williams u56.5 rec yds",
+     "Mekhi Collins o2.5 rec"
+    ],
+    "game": "Ohio Bobcats @ North Dakota State Bison",
+    "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -112,
+     -114,
+     -102
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 7.037,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 54,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57,
+     55,
+     54
+    ],
+    "band_floor": 3.0
+   },
+   {
+    "legs": [
+     "Preston Bowman u50.5 rec yds",
+     "Mekhi Collins o2.5 rec",
+     "Jackson Williams u4.5 rec"
+    ],
+    "game": "Ohio Bobcats @ North Dakota State Bison",
+    "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -112,
+     -102,
+     -136
+    ],
+    "line_best_book": null,
+    "line_best_price": null,
+    "n_legs": 3,
+    "n_line_legs": 0,
+    "multiplier": 6.505,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 54,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57,
+     54,
+     54
+    ],
+    "band_floor": 3.0
+   }
+  ]
  },
  "sgp_meta": {
-  "games_with_rated_legs": 0,
-  "games_with_a_line_row": 2,
-  "games_used": 0,
+  "games_with_rated_legs": 5,
+  "games_with_a_line_row": 4,
+  "games_used": 5,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 0,
-   "mixed_book": 0,
+   "same_player": 195,
+   "mixed_book": 190,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -586,34 +2053,2919 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "0 game(s) on this card carry a rated leg and 2 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "5 game(s) on this card carry a rated leg and 4 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
- "projections": {},
- "name_match_rate": null,
- "n_priced": 0,
+ "projections": {
+  "Abu Sama III|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Bryan Jackson II|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 17 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Colton Joseph|player_anytime_td|yes|None": {
+   "v": 1.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 1.0 TD a game."
+  },
+  "Darrion Dupree|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.4 TD a game."
+  },
+  "John Mateer|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Jonathan Hatton Jr.|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Lloyd Avant|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Rocky Beers|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Tyrell Henry|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Xavier Robinson|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Colton Joseph|player_pass_yds|over|148.5": {
+   "v": 187.7,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 187.7 pass yds a game."
+  },
+  "Colton Joseph|player_pass_yds|under|148.5": {
+   "v": 187.7,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 187.7 pass yds a game."
+  },
+  "John Mateer|player_pass_yds|over|206.5": {
+   "v": 231.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 231.9 pass yds a game."
+  },
+  "John Mateer|player_pass_yds|under|206.5": {
+   "v": 231.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 231.9 pass yds a game."
+  },
+  "John Mateer|player_pass_yds|over|207.5": {
+   "v": 231.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 231.9 pass yds a game."
+  },
+  "John Mateer|player_pass_yds|under|207.5": {
+   "v": 231.9,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 231.9 pass yds a game."
+  },
+  "Darrion Dupree|player_reception_yds|over|9.5": {
+   "v": 7.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 7.1 rec yds a game."
+  },
+  "Darrion Dupree|player_reception_yds|under|9.5": {
+   "v": 7.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 7.1 rec yds a game."
+  },
+  "Lloyd Avant|player_reception_yds|over|9.5": {
+   "v": 15.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 15.0 rec yds a game."
+  },
+  "Lloyd Avant|player_reception_yds|under|9.5": {
+   "v": 15.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 15.0 rec yds a game."
+  },
+  "Colton Joseph|player_rush_yds|over|42.5": {
+   "v": 72.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 72.6 rush yds a game."
+  },
+  "Colton Joseph|player_rush_yds|under|42.5": {
+   "v": 72.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 72.6 rush yds a game."
+  },
+  "Colton Joseph|player_rush_yds|over|44.5": {
+   "v": 72.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 72.6 rush yds a game."
+  },
+  "Colton Joseph|player_rush_yds|under|44.5": {
+   "v": 72.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 72.6 rush yds a game."
+  },
+  "Darrion Dupree|player_rush_yds|over|63.5": {
+   "v": 41.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 41.6 rush yds a game."
+  },
+  "Darrion Dupree|player_rush_yds|under|63.5": {
+   "v": 41.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 41.6 rush yds a game."
+  },
+  "Darrion Dupree|player_rush_yds|over|64.5": {
+   "v": 41.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 41.6 rush yds a game."
+  },
+  "Darrion Dupree|player_rush_yds|under|64.5": {
+   "v": 41.6,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 41.6 rush yds a game."
+  },
+  "John Mateer|player_rush_yds|over|29.5": {
+   "v": 34.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game."
+  },
+  "John Mateer|player_rush_yds|under|29.5": {
+   "v": 34.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game."
+  },
+  "John Mateer|player_rush_yds|over|37.5": {
+   "v": 34.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game."
+  },
+  "John Mateer|player_rush_yds|under|37.5": {
+   "v": 34.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game."
+  },
+  "Lloyd Avant|player_rush_yds|over|39.5": {
+   "v": 38.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rush yds a game."
+  },
+  "Lloyd Avant|player_rush_yds|under|39.5": {
+   "v": 38.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 38.5 rush yds a game."
+  },
+  "Arch Manning|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Carlos Hernandez|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Derrek Cooper|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Deuce Lawrence|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Emmett Mosley V|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Jack Foley|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Jamar Searcy|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Michael Terry III|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Raleek Brown|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 26 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Ryan Wingo|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Steele Pizzella|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 10 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Arch Manning|player_pass_yds|over|236.5": {
+   "v": 231.0,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 231.0 pass yds a game."
+  },
+  "Arch Manning|player_pass_yds|under|236.5": {
+   "v": 231.0,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 231.0 pass yds a game."
+  },
+  "Arch Manning|player_pass_yds|over|237.5": {
+   "v": 231.0,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 231.0 pass yds a game."
+  },
+  "Arch Manning|player_pass_yds|under|237.5": {
+   "v": 231.0,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 231.0 pass yds a game."
+  },
+  "Carlos Hernandez|player_reception_yds|over|89.5": {
+   "v": 81.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 81.6 rec yds a game."
+  },
+  "Carlos Hernandez|player_reception_yds|under|89.5": {
+   "v": 81.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 81.6 rec yds a game."
+  },
+  "Carlos Hernandez|player_reception_yds|over|92.5": {
+   "v": 81.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 81.6 rec yds a game."
+  },
+  "Carlos Hernandez|player_reception_yds|under|92.5": {
+   "v": 81.6,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 81.6 rec yds a game."
+  },
+  "Deuce Lawrence|player_reception_yds|over|16.5": {
+   "v": 13.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 13.8 rec yds a game."
+  },
+  "Deuce Lawrence|player_reception_yds|under|16.5": {
+   "v": 13.8,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 13.8 rec yds a game."
+  },
+  "Emmett Mosley V|player_reception_yds|over|44.5": {
+   "v": 50.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.2 rec yds a game."
+  },
+  "Emmett Mosley V|player_reception_yds|under|44.5": {
+   "v": 50.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.2 rec yds a game."
+  },
+  "Emmett Mosley V|player_reception_yds|over|46.5": {
+   "v": 50.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.2 rec yds a game."
+  },
+  "Emmett Mosley V|player_reception_yds|under|46.5": {
+   "v": 50.2,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.2 rec yds a game."
+  },
+  "Jack Foley|player_reception_yds|over|35.5": {
+   "v": 73.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game."
+  },
+  "Jack Foley|player_reception_yds|under|35.5": {
+   "v": 73.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game."
+  },
+  "Jack Foley|player_reception_yds|over|37.5": {
+   "v": 73.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game."
+  },
+  "Jack Foley|player_reception_yds|under|37.5": {
+   "v": 73.3,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game."
+  },
+  "Ryan Wingo|player_reception_yds|over|69.5": {
+   "v": 64.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 64.0 rec yds a game."
+  },
+  "Ryan Wingo|player_reception_yds|under|69.5": {
+   "v": 64.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 64.0 rec yds a game."
+  },
+  "Ryan Wingo|player_reception_yds|over|72.5": {
+   "v": 64.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 64.0 rec yds a game."
+  },
+  "Ryan Wingo|player_reception_yds|under|72.5": {
+   "v": 64.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 64.0 rec yds a game."
+  },
+  "Carlos Hernandez|player_receptions|over|6.5": {
+   "v": 5.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 5.2 rec a game."
+  },
+  "Carlos Hernandez|player_receptions|under|6.5": {
+   "v": 5.2,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 5.2 rec a game."
+  },
+  "Emmett Mosley V|player_receptions|over|3.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Emmett Mosley V|player_receptions|under|3.5": {
+   "v": 3.4,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 3.4 rec a game."
+  },
+  "Ryan Wingo|player_receptions|over|6.5": {
+   "v": 4.7,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 4.7 rec a game."
+  },
+  "Ryan Wingo|player_receptions|under|6.5": {
+   "v": 4.7,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 4.7 rec a game."
+  },
+  "Arch Manning|player_rush_yds|over|19.5": {
+   "v": 22.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 22.4 rush yds a game."
+  },
+  "Arch Manning|player_rush_yds|under|19.5": {
+   "v": 22.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 22.4 rush yds a game."
+  },
+  "Arch Manning|player_rush_yds|over|20.5": {
+   "v": 22.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 22.4 rush yds a game."
+  },
+  "Arch Manning|player_rush_yds|under|20.5": {
+   "v": 22.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 27 games this record is built from \u2014 22.4 rush yds a game."
+  },
+  "Derrek Cooper|player_rush_yds|over|58.5": {
+   "v": 28.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game."
+  },
+  "Derrek Cooper|player_rush_yds|under|58.5": {
+   "v": 28.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game."
+  },
+  "Derrek Cooper|player_rush_yds|over|60.5": {
+   "v": 28.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game."
+  },
+  "Derrek Cooper|player_rush_yds|under|60.5": {
+   "v": 28.9,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game."
+  },
+  "Deuce Lawrence|player_rush_yds|over|46.5": {
+   "v": 45.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 45.7 rush yds a game."
+  },
+  "Deuce Lawrence|player_rush_yds|under|46.5": {
+   "v": 45.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 45.7 rush yds a game."
+  },
+  "Deuce Lawrence|player_rush_yds|over|48.5": {
+   "v": 45.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 45.7 rush yds a game."
+  },
+  "Deuce Lawrence|player_rush_yds|under|48.5": {
+   "v": 45.7,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 45.7 rush yds a game."
+  },
+  "Jamar Searcy|player_rush_yds|over|17.5": {
+   "v": 26.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 26.2 rush yds a game."
+  },
+  "Jamar Searcy|player_rush_yds|under|17.5": {
+   "v": 26.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 26.2 rush yds a game."
+  },
+  "Andrew Burnette|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Dylone Brooks|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Hunter Tipton|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Jaylin Carter|player_anytime_td|yes|None": {
+   "v": 0.9,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 22 games this record is built from \u2014 0.9 TD a game."
+  },
+  "Jemyri Davis|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Jermane Hayes|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Manny Covey|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Hunter Tipton|player_reception_yds|over|38.5": {
+   "v": 40.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 40.0 rec yds a game."
+  },
+  "Hunter Tipton|player_reception_yds|under|38.5": {
+   "v": 40.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 40.0 rec yds a game."
+  },
+  "Jemyri Davis|player_reception_yds|over|52.5": {
+   "v": 53.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 53.1 rec yds a game."
+  },
+  "Jemyri Davis|player_reception_yds|under|52.5": {
+   "v": 53.1,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 53.1 rec yds a game."
+  },
+  "Jermane Hayes|player_reception_yds|over|56.5": {
+   "v": 49.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 49.0 rec yds a game."
+  },
+  "Jermane Hayes|player_reception_yds|under|56.5": {
+   "v": 49.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 49.0 rec yds a game."
+  },
+  "Hunter Tipton|player_receptions|over|3.5": {
+   "v": 3.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 3.3 rec a game."
+  },
+  "Hunter Tipton|player_receptions|under|3.5": {
+   "v": 3.3,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 3.3 rec a game."
+  },
+  "Jemyri Davis|player_receptions|over|3.5": {
+   "v": 2.8,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 2.8 rec a game."
+  },
+  "Jemyri Davis|player_receptions|under|3.5": {
+   "v": 2.8,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 2.8 rec a game."
+  },
+  "Jermane Hayes|player_receptions|over|4.5": {
+   "v": 3.6,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.6 rec a game."
+  },
+  "Jermane Hayes|player_receptions|under|4.5": {
+   "v": 3.6,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 14 games this record is built from \u2014 3.6 rec a game."
+  },
+  "Andrew Burnette|player_rush_yds|over|41.5": {
+   "v": 39.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 39.0 rush yds a game."
+  },
+  "Andrew Burnette|player_rush_yds|under|41.5": {
+   "v": 39.0,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 39.0 rush yds a game."
+  },
+  "Dylone Brooks|player_rush_yds|over|35.5": {
+   "v": 30.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 30.2 rush yds a game."
+  },
+  "Dylone Brooks|player_rush_yds|under|35.5": {
+   "v": 30.2,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 30.2 rush yds a game."
+  },
+  "Jaylin Carter|player_rush_yds|over|108.5": {
+   "v": 69.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 22 games this record is built from \u2014 69.8 rush yds a game."
+  },
+  "Jaylin Carter|player_rush_yds|under|108.5": {
+   "v": 69.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 22 games this record is built from \u2014 69.8 rush yds a game."
+  },
+  "Manny Covey|player_rush_yds|over|39.5": {
+   "v": 39.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 39.4 rush yds a game."
+  },
+  "Manny Covey|player_rush_yds|under|39.5": {
+   "v": 39.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 39.4 rush yds a game."
+  },
+  "Barry Kpeenu|player_anytime_td|yes|None": {
+   "v": 0.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 10 games this record is built from \u2014 0.0 TD a game."
+  },
+  "DJ Scott|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Duncan Brune|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Irving Brown|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 7 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Jackson Williams|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Levi Davis|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 9 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Myles Mitchell|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Nathan Hayes|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Nick Poulos|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 12 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Nyeoti Punni|player_anytime_td|yes|None": {
+   "v": 0.0,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 11 games this record is built from \u2014 0.0 TD a game."
+  },
+  "Victor Rosa|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 24 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Jackson Williams|player_reception_yds|over|56.5": {
+   "v": 65.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 65.0 rec yds a game."
+  },
+  "Jackson Williams|player_reception_yds|under|56.5": {
+   "v": 65.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 65.0 rec yds a game."
+  },
+  "Jackson Williams|player_receptions|over|4.5": {
+   "v": 4.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 4.5 rec a game."
+  },
+  "Jackson Williams|player_receptions|under|4.5": {
+   "v": 4.5,
+   "u": "rec",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 13 games this record is built from \u2014 4.5 rec a game."
+  },
+  "Duncan Brune|player_rush_yds|over|43.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.8 rush yds a game."
+  },
+  "Duncan Brune|player_rush_yds|under|43.5": {
+   "v": 50.8,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 23 games this record is built from \u2014 50.8 rush yds a game."
+  },
+  "Aiden Flora|player_anytime_td|yes|None": {
+   "v": 1.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 1.2 TD a game."
+  },
+  "Arnold Barnes III|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 22 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Cameron Pettaway|player_anytime_td|yes|None": {
+   "v": 0.3,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.3 TD a game."
+  },
+  "Dilin Jones|player_anytime_td|yes|None": {
+   "v": 0.6,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.6 TD a game."
+  },
+  "Eugene Wilson III|player_anytime_td|yes|None": {
+   "v": 0.2,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 18 games this record is built from \u2014 0.2 TD a game."
+  },
+  "Harlem Berry|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 20 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Jaylen Raynor|player_anytime_td|yes|None": {
+   "v": 0.5,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 0.5 TD a game."
+  },
+  "Sam Leavitt|player_anytime_td|yes|None": {
+   "v": 0.7,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 0.7 TD a game."
+  },
+  "Stacy Gage|player_anytime_td|yes|None": {
+   "v": 0.4,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 8 games this record is built from \u2014 0.4 TD a game."
+  },
+  "Winston Watkins Jr.|player_anytime_td|yes|None": {
+   "v": 0.1,
+   "u": "TD",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 21 games this record is built from \u2014 0.1 TD a game."
+  },
+  "Jaylen Raynor|player_pass_yds|over|177.5": {
+   "v": 224.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 224.1 pass yds a game."
+  },
+  "Jaylen Raynor|player_pass_yds|under|177.5": {
+   "v": 224.1,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 224.1 pass yds a game."
+  },
+  "Sam Leavitt|player_pass_yds|over|240.5": {
+   "v": 256.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 256.6 pass yds a game."
+  },
+  "Sam Leavitt|player_pass_yds|under|240.5": {
+   "v": 256.6,
+   "u": "pass yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 256.6 pass yds a game."
+  },
+  "Aiden Flora|player_reception_yds|over|12.5": {
+   "v": 16.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 16.0 rec yds a game."
+  },
+  "Aiden Flora|player_reception_yds|under|12.5": {
+   "v": 16.0,
+   "u": "rec yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 16.0 rec yds a game."
+  },
+  "Aiden Flora|player_rush_yds|over|105.5": {
+   "v": 118.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 118.1 rush yds a game."
+  },
+  "Aiden Flora|player_rush_yds|under|105.5": {
+   "v": 118.1,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 15 games this record is built from \u2014 118.1 rush yds a game."
+  },
+  "Jaylen Raynor|player_rush_yds|over|22.5": {
+   "v": 28.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 28.4 rush yds a game."
+  },
+  "Jaylen Raynor|player_rush_yds|under|22.5": {
+   "v": 28.4,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 25 games this record is built from \u2014 28.4 rush yds a game."
+  },
+  "Sam Leavitt|player_rush_yds|over|22.5": {
+   "v": 35.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 35.5 rush yds a game."
+  },
+  "Sam Leavitt|player_rush_yds|under|22.5": {
+   "v": 35.5,
+   "u": "rush yds",
+   "b": "DESCRIPTIVE",
+   "n": "His own average over the 19 games this record is built from \u2014 35.5 rush yds a game."
+  }
+ },
+ "name_match_rate": 0.973,
+ "n_priced": 97,
  "single_day": true,
  "slate_date": "2027-01-02",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 0,
+ "n_on_slate_day": 97,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2027-01-02 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
- "empty_reason": "No College Football picks for 2027-01-02. Nothing is priced for this day yet. An empty board on a day with no games is the correct result, not a failure \u2014 the card was built and it found nothing to show.",
+ "empty_reason": null,
  "short_reason": null,
- "coverage": "0 priced football rows for 2027-01-02 across 0 board games; 0 shown.",
+ "coverage": "97 priced football rows for 2027-01-02 across 5 board games; 25 shown.",
  "calibration_warning": "\u26a0\ufe0f These confidence numbers are running high. On this card's own record, when it said 70-80%, those plays hit 30.8% (13 graded). Treat every confidence below as overstated. This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 70-80%, those plays hit 33.3% (12 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 53.7% against a claimed 54.9% (-1.2 pts, n=281); 60-70 hit 54.6% against a claimed 62.7% (-8.1 pts, n=97). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 378 graded College Football plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": "College records are counted over the games a player appears in. College box scores list him only when he did something, so a game he played quietly can be missing \u2014 which nudges an over slightly high. That gap was measured against the NFL, where the true figure is known: a median of 0.2 percentage points and 3.8 at the 90th percentile. Short reception lines, where the gap is biggest, carry no record at all.",
- "picks": [],
- "liked": [],
- "n_longshots_excluded": 0,
+ "picks": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Air Noland",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 230.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638200703&selectionId=106892476",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 82,
+   "model_p": 82.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 28.7,
+   "rank": 1
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dedrick Latulas",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 118,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638207209&selectionId=106892691",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 74,
+   "model_p": 73.9,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 45.9,
+   "edge": 28.1,
+   "rank": 2
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dedrick Latulas",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 42.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202742&selectionId=106892691",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 72,
+   "model_p": 71.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 18.7,
+   "rank": 3
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Emaree Winston",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 0.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -275,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638065769&selectionId=102881563",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 68,
+   "model_p": 67.6,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 73.3,
+   "edge": -5.3,
+   "rank": 4,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Derrek Cooper",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 60.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636103687&selectionId=104246443",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 67,
+   "raw": "10 of 12",
+   "record": "10 of 12",
+   "rate": 80,
+   "break_even": 52.8,
+   "edge": 14.2,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 10,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.762,
+    "weighted_n": 12.0,
+    "mean_all": 28.917
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 28.92,
+   "projection": 28.9,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game.",
+   "why": [
+    "<b>Derrek Cooper</b> went under 60.5 rush yds in <b>10 of 12 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 66.7,
+   "rank": 5
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Luke Watkins",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 33.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202743&selectionId=106892723",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 63,
+   "model_p": 62.7,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 9.7,
+   "rank": 6
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Air Noland",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 18.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638203270&selectionId=106892476",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 63,
+   "model_p": 62.8,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 9.7,
+   "rank": 7
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dylone Brooks",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 35.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202451&selectionId=106892650",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 63,
+   "raw": "5 of 8",
+   "record": "5 of 8",
+   "rate": 60,
+   "break_even": 53.3,
+   "edge": 9.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 5,
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.58,
+    "weighted_n": 8.0,
+    "mean_all": 30.25
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 30.25,
+   "projection": 30.2,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 8 games this record is built from \u2014 30.2 rush yds a game.",
+   "why": [
+    "<b>Dylone Brooks</b> went under 35.5 rush yds in <b>5 of 8 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 62.8,
+   "rank": 8
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jay Wilkerson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638209133&selectionId=106892745",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 62,
+   "model_p": 62.1,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 49.5,
+   "edge": 12.5,
+   "rank": 9
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Luke Watkins",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 136,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638207210&selectionId=106892723",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 61,
+   "model_p": 61.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 42.4,
+   "edge": 18.6,
+   "rank": 10
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Emaree Winston",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 7.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -120,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638065767&selectionId=102881563",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 61,
+   "model_p": 61.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.5,
+   "edge": 6.5,
+   "rank": 11
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jay Wilkerson",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 29.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202741&selectionId=106892745",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 60,
+   "model_p": 59.8,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 6.7,
+   "rank": 12
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Andrew Burnette",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 41.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202452&selectionId=106892611",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 59,
+   "raw": "17 of 24",
+   "record": "17 of 24",
+   "rate": 67,
+   "break_even": 53.3,
+   "edge": 5.7,
+   "season_detail": {
+    "h25": 8,
+    "n25": 11,
+    "h26": 9,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.631,
+    "weighted_n": 15.59,
+    "mean_all": 39.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 44.18,
+   "projection": 39.0,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 39.0 rush yds a game.",
+   "why": [
+    "<b>Andrew Burnette</b> went under 41.5 rush yds in <b>9 of 13 games</b> in 2026 and 8 of 11 in 2025, in the games he appears in."
+   ],
+   "model_p": 59.4,
+   "rank": 13
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Antonio Meeks",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 20.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "hardrockbet",
+   "price": -120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/5373480689735958925",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 59,
+   "model_p": 59.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.5,
+   "edge": 4.5,
+   "rank": 14
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "John Mateer",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 29.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "hardrockbet",
+   "price": -135,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/1894081661598040463",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "10 of 24",
+   "record": "10 of 24",
+   "rate": 38,
+   "break_even": 57.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 4,
+    "n25": 12,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.281,
+    "weighted_n": 15.0,
+    "mean_all": 34.458
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 35.92,
+   "projection": 34.5,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game.",
+   "why": [
+    "<b>John Mateer</b> went over 29.5 rush yds in <b>6 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in."
+   ],
+   "model_p": 57.7,
+   "rank": 15
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Preston Bowman",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 50.5,
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+   "away": "Ohio Bobcats",
+   "home": "North Dakota State Bison",
+   "commence": "2027-01-02T21:30:00Z",
+   "book": "fanduel",
+   "price": -112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638091172&selectionId=104555487",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 56.8,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 52.8,
+   "edge": 4.2,
+   "rank": 16
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jermane Hayes",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 4.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -136,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638206893&selectionId=102690489",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 57,
+   "raw": "10 of 14",
+   "record": "10 of 14",
+   "rate": 74,
+   "break_even": 57.6,
+   "edge": -0.6,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 8,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.793,
+    "weighted_n": 12.5,
+    "mean_all": 3.643
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 2.0,
+   "projection": 3.6,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 3.6 rec a game.",
+   "why": [
+    "<b>Jermane Hayes</b> went under 4.5 rec in <b>8 of 12 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 57.3,
+   "rank": 17,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Lloyd Avant",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "fanduel",
+   "price": -174,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637888825&selectionId=102401559",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 57.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 63.5,
+   "edge": -6.5,
+   "rank": 18,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Ryan Wingo",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 6.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635915333&selectionId=102191202",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "22 of 27",
+   "record": "22 of 27",
+   "rate": 82,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 12,
+    "n25": 13,
+    "h26": 10,
+    "n26": 14,
+    "w25": 0.222,
+    "p0": 0.921,
+    "weighted_n": 16.89,
+    "mean_all": 4.741
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 4.15,
+   "projection": 4.7,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 27 games this record is built from \u2014 4.7 rec a game.",
+   "why": [
+    "<b>Ryan Wingo</b> went under 6.5 rec in <b>10 of 14 games</b> in 2026 and 12 of 13 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.7,
+   "rank": 19
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jermane Hayes",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 56.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638203401&selectionId=102690489",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "8 of 14",
+   "record": "8 of 14",
+   "rate": 63,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.753,
+    "weighted_n": 12.5,
+    "mean_all": 49.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 18.0,
+   "projection": 49.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 49.0 rec yds a game.",
+   "why": [
+    "<b>Jermane Hayes</b> went under 56.5 rec yds in <b>6 of 12 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.9,
+   "rank": 20
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Aiden Flora",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 12.5,
+   "game": "Iowa State Cyclones @ LSU Tigers",
+   "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+   "away": "Iowa State Cyclones",
+   "home": "LSU Tigers",
+   "commence": "2027-01-03T00:50:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637790092&selectionId=102681426",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "6 of 15",
+   "record": "6 of 15",
+   "rate": 41,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 1,
+    "n25": 3,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.418,
+    "weighted_n": 12.75,
+    "mean_all": 16.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 8.33,
+   "projection": 16.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 15 games this record is built from \u2014 16.0 rec yds a game.",
+   "why": [
+    "<b>Aiden Flora</b> went over 12.5 rec yds in <b>5 of 12 games</b> in 2026 and 1 of 3 in 2025, in the games he appears in."
+   ],
+   "model_p": 56.5,
+   "rank": 21
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Cam Coleman",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 39.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635915569&selectionId=102191299",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 55,
+   "model_p": 55.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 1.7,
+   "rank": 22
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jaylin Carter",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 108.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638203271&selectionId=102135842",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "17 of 22",
+   "record": "17 of 22",
+   "rate": 78,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 10,
+    "n25": 10,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.928,
+    "weighted_n": 14.5,
+    "mean_all": 69.818
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 16.6,
+   "projection": 69.8,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 22 games this record is built from \u2014 69.8 rush yds a game.",
+   "why": [
+    "<b>Jaylin Carter</b> went under 108.5 rush yds in <b>7 of 12 games</b> in 2026 and 10 of 10 in 2025, in the games he appears in."
+   ],
+   "model_p": 55.3,
+   "rank": 23
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jackson Williams",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 56.5,
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+   "away": "Ohio Bobcats",
+   "home": "North Dakota State Bison",
+   "commence": "2027-01-02T21:30:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638091171&selectionId=102242505",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "5 of 13",
+   "record": "5 of 13",
+   "rate": 56,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 5,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.753,
+    "weighted_n": 13.0,
+    "mean_all": 65.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 65.0,
+   "projection": 65.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 13 games this record is built from \u2014 65.0 rec yds a game.",
+   "why": [
+    "<b>Jackson Williams</b> went under 56.5 rec yds in <b>5 of 13 games</b> in 2026, in the games he appears in."
+   ],
+   "model_p": 54.9,
+   "rank": 24
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jack Foley",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 35.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "hardrockbet",
+   "price": -120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/6727604575888605576",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "9 of 11",
+   "record": "9 of 11",
+   "rate": 60,
+   "break_even": 54.5,
+   "edge": 0.5,
+   "season_detail": {
+    "h25": 1,
+    "n25": 1,
+    "h26": 8,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.426,
+    "weighted_n": 10.29,
+    "mean_all": 73.273
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 64.0,
+   "projection": 73.3,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game.",
+   "why": [
+    "<b>Jack Foley</b> went over 35.5 rec yds in <b>8 of 10 games</b> in 2026 and 1 of 1 in 2025, in the games he appears in."
+   ],
+   "model_p": 54.6,
+   "rank": 25
+  }
+ ],
+ "liked": [
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Air Noland",
+   "market": "player_pass_yds",
+   "market_label": "Passing yards",
+   "side": "under",
+   "line": 230.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638200703&selectionId=106892476",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Louisiana Tech Bulldogs allow 226.6 passing yards a game to quarterbacks (55th most of 138).",
+    "The model gives it <b>82%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "confidence": 82,
+   "model_p": 82.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 53.3,
+   "edge": 28.7,
+   "rank": 1,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dedrick Latulas",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 118,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638207209&selectionId=106892691",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Memphis Tigers allow 9.5 catches a game to wide receivers (10th fewest of 138).",
+    "The model gives it <b>74%</b>; at +118 it needs 45.9% to pay."
+   ],
+   "confidence": 74,
+   "model_p": 73.9,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 45.9,
+   "edge": 28.1,
+   "rank": 2,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Derrek Cooper",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 60.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -112,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636103687&selectionId=104246443",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 67,
+   "raw": "10 of 12",
+   "record": "10 of 12",
+   "rate": 80,
+   "break_even": 52.8,
+   "edge": 14.2,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 10,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.762,
+    "weighted_n": 12.0,
+    "mean_all": 28.917
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 28.92,
+   "projection": 28.9,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 28.9 rush yds a game.",
+   "why": [
+    "<b>Derrek Cooper</b> went under 60.5 rush yds in <b>10 of 12 games</b> in 2026, in the games he appears in.",
+    "The Wake Forest Demon Deacons allow 82.9 rushing yards a game to running backs (18th fewest of 138).",
+    "The model gives it <b>67%</b>; at -112 it needs 52.8% to pay."
+   ],
+   "model_p": 66.7,
+   "rank": 3,
+   "why_card": [
+    "<b>Derrek Cooper</b> went under 60.5 rush yds in <b>10 of 12 games</b> in 2026, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Dylone Brooks",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 35.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202451&selectionId=106892650",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 63,
+   "raw": "5 of 8",
+   "record": "5 of 8",
+   "rate": 60,
+   "break_even": 53.3,
+   "edge": 9.7,
+   "season_detail": {
+    "h25": 0,
+    "n25": 0,
+    "h26": 5,
+    "n26": 8,
+    "w25": 0.333,
+    "p0": 0.58,
+    "weighted_n": 8.0,
+    "mean_all": 30.25
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 30.25,
+   "projection": 30.2,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 8 games this record is built from \u2014 30.2 rush yds a game.",
+   "why": [
+    "<b>Dylone Brooks</b> went under 35.5 rush yds in <b>5 of 8 games</b> in 2026, in the games he appears in.",
+    "The Memphis Tigers allow 134.4 rushing yards a game to running backs (40th most of 138).",
+    "The model gives it <b>63%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 62.8,
+   "rank": 4,
+   "why_card": [
+    "<b>Dylone Brooks</b> went under 35.5 rush yds in <b>5 of 8 games</b> in 2026, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jay Wilkerson",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638209133&selectionId=106892745",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Memphis Tigers allow 9.5 catches a game to wide receivers (10th fewest of 138).",
+    "The model gives it <b>62%</b>; at +102 it needs 49.5% to pay."
+   ],
+   "confidence": 62,
+   "model_p": 62.1,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 49.5,
+   "edge": 12.5,
+   "rank": 5,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Luke Watkins",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 136,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638207210&selectionId=106892723",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Memphis Tigers allow 9.5 catches a game to wide receivers (10th fewest of 138).",
+    "The model gives it <b>61%</b>; at +136 it needs 42.4% to pay."
+   ],
+   "confidence": 61,
+   "model_p": 61.3,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 42.4,
+   "edge": 18.6,
+   "rank": 6,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Emaree Winston",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 7.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -120,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638065767&selectionId=102881563",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Wake Forest Demon Deacons allow 43.5 receiving yards a game to tight ends (25th most of 138).",
+    "The model gives it <b>61%</b>; at -120 it needs 54.5% to pay."
+   ],
+   "confidence": 61,
+   "model_p": 61.4,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.5,
+   "edge": 6.5,
+   "rank": 7,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Andrew Burnette",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 41.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638202452&selectionId=106892611",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 59,
+   "raw": "17 of 24",
+   "record": "17 of 24",
+   "rate": 67,
+   "break_even": 53.3,
+   "edge": 5.7,
+   "season_detail": {
+    "h25": 8,
+    "n25": 11,
+    "h26": 9,
+    "n26": 13,
+    "w25": 0.235,
+    "p0": 0.631,
+    "weighted_n": 15.59,
+    "mean_all": 39.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 44.18,
+   "projection": 39.0,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 39.0 rush yds a game.",
+   "why": [
+    "<b>Andrew Burnette</b> went under 41.5 rush yds in <b>9 of 13 games</b> in 2026 and 8 of 11 in 2025, in the games he appears in.",
+    "The Memphis Tigers allow 134.4 rushing yards a game to running backs (40th most of 138).",
+    "The model gives it <b>59%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 59.4,
+   "rank": 8,
+   "why_card": [
+    "<b>Andrew Burnette</b> went under 41.5 rush yds in <b>9 of 13 games</b> in 2026 and 8 of 11 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Antonio Meeks",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 20.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "hardrockbet",
+   "price": -120,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/5373480689735958925",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Texas Longhorns allow 151.6 receiving yards a game to wide receivers (49th fewest of 138).",
+    "The model gives it <b>59%</b>; at -120 it needs 54.5% to pay."
+   ],
+   "confidence": 59,
+   "model_p": 59.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 54.5,
+   "edge": 4.5,
+   "rank": 9,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "John Mateer",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 29.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "hardrockbet",
+   "price": -135,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/1894081661598040463",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 58,
+   "raw": "10 of 24",
+   "record": "10 of 24",
+   "rate": 38,
+   "break_even": 57.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 4,
+    "n25": 12,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.281,
+    "weighted_n": 15.0,
+    "mean_all": 34.458
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 35.92,
+   "projection": 34.5,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 34.5 rush yds a game.",
+   "why": [
+    "<b>John Mateer</b> went over 29.5 rush yds in <b>6 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in.",
+    "The Wisconsin Badgers allow -3.8 rushing yards a game to quarterbacks (1st fewest of 138).",
+    "The model gives it <b>58%</b>; at -135 it needs 57.4% to pay."
+   ],
+   "model_p": 57.7,
+   "rank": 10,
+   "why_card": [
+    "<b>John Mateer</b> went over 29.5 rush yds in <b>6 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Ryan Wingo",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 6.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635915333&selectionId=102191202",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "22 of 27",
+   "record": "22 of 27",
+   "rate": 82,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 12,
+    "n25": 13,
+    "h26": 10,
+    "n26": 14,
+    "w25": 0.222,
+    "p0": 0.921,
+    "weighted_n": 16.89,
+    "mean_all": 4.741
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 4.15,
+   "projection": 4.7,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 27 games this record is built from \u2014 4.7 rec a game.",
+   "why": [
+    "<b>Ryan Wingo</b> went under 6.5 rec in <b>10 of 14 games</b> in 2026 and 12 of 13 in 2025, in the games he appears in.",
+    "The Wake Forest Demon Deacons allow 14.8 catches a game to wide receivers (11th most of 138).",
+    "The model gives it <b>56%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 55.7,
+   "rank": 11,
+   "why_card": [
+    "<b>Ryan Wingo</b> went under 6.5 rec in <b>10 of 14 games</b> in 2026 and 12 of 13 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jermane Hayes",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 56.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638203401&selectionId=102690489",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 56,
+   "raw": "8 of 14",
+   "record": "8 of 14",
+   "rate": 63,
+   "break_even": 53.3,
+   "edge": 2.7,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.753,
+    "weighted_n": 12.5,
+    "mean_all": 49.0
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 18.0,
+   "projection": 49.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 49.0 rec yds a game.",
+   "why": [
+    "<b>Jermane Hayes</b> went under 56.5 rec yds in <b>6 of 12 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in.",
+    "The Louisiana Tech Bulldogs allow 171.4 receiving yards a game to wide receivers (41st most of 138).",
+    "The model gives it <b>56%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 55.9,
+   "rank": 12,
+   "why_card": [
+    "<b>Jermane Hayes</b> went under 56.5 rec yds in <b>6 of 12 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jaylin Carter",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "under",
+   "line": 108.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638203271&selectionId=102135842",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 55,
+   "raw": "17 of 22",
+   "record": "17 of 22",
+   "rate": 78,
+   "break_even": 53.3,
+   "edge": 1.7,
+   "season_detail": {
+    "h25": 10,
+    "n25": 10,
+    "h26": 7,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.928,
+    "weighted_n": 14.5,
+    "mean_all": 69.818
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 16.6,
+   "projection": 69.8,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 22 games this record is built from \u2014 69.8 rush yds a game.",
+   "why": [
+    "<b>Jaylin Carter</b> went under 108.5 rush yds in <b>7 of 12 games</b> in 2026 and 10 of 10 in 2025, in the games he appears in.",
+    "The Louisiana Tech Bulldogs allow 93.1 rushing yards a game to running backs (28th fewest of 138).",
+    "The model gives it <b>55%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 55.3,
+   "rank": 13,
+   "why_card": [
+    "<b>Jaylin Carter</b> went under 108.5 rush yds in <b>7 of 12 games</b> in 2026 and 10 of 10 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Cam Coleman",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635915571&selectionId=102191214",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Wake Forest Demon Deacons allow 14.8 catches a game to wide receivers (11th most of 138).",
+    "The model gives it <b>54%</b>; at +102 it needs 49.5% to pay."
+   ],
+   "confidence": 54,
+   "model_p": 54.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 49.5,
+   "edge": 4.5,
+   "rank": 14,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Mekhi Collins",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+   "away": "Ohio Bobcats",
+   "home": "North Dakota State Bison",
+   "commence": "2027-01-02T21:30:00Z",
+   "book": "fanduel",
+   "price": -102,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638091178&selectionId=102242443",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Ohio Bobcats allow 11.6 catches a game to wide receivers (56th fewest of 138).",
+    "The model gives it <b>54%</b>; at -102 it needs 50.5% to pay."
+   ],
+   "confidence": 54,
+   "model_p": 54.1,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 50.5,
+   "edge": 3.5,
+   "rank": 15,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jemyri Davis",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+   "away": "Memphis Tigers",
+   "home": "Louisiana Tech Bulldogs",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -108,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638206891&selectionId=104211972",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "8 of 12",
+   "record": "8 of 12",
+   "rate": 66,
+   "break_even": 51.9,
+   "edge": 2.1,
+   "season_detail": {
+    "h25": 2,
+    "n25": 2,
+    "h26": 6,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.686,
+    "weighted_n": 10.57,
+    "mean_all": 2.833
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 1.0,
+   "projection": 2.8,
+   "projection_unit": "rec",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 12 games this record is built from \u2014 2.8 rec a game.",
+   "why": [
+    "<b>Jemyri Davis</b> went under 3.5 rec in <b>6 of 10 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in.",
+    "The Louisiana Tech Bulldogs allow 12.6 catches a game to wide receivers (58th most of 138).",
+    "The model gives it <b>54%</b>; at -108 it needs 51.9% to pay."
+   ],
+   "model_p": 54.5,
+   "rank": 16,
+   "why_card": [
+    "<b>Jemyri Davis</b> went under 3.5 rec in <b>6 of 10 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jamar Searcy",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 17.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "hardrockbet",
+   "price": -110,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/859454723976200626",
+   "n_books": 2,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "7 of 14",
+   "record": "7 of 14",
+   "rate": 58,
+   "break_even": 52.4,
+   "edge": 1.6,
+   "season_detail": {
+    "h25": 1,
+    "n25": 3,
+    "h26": 6,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.632,
+    "weighted_n": 11.8,
+    "mean_all": 26.214
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 13.0,
+   "projection": 26.2,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 14 games this record is built from \u2014 26.2 rush yds a game.",
+   "why": [
+    "<b>Jamar Searcy</b> went over 17.5 rush yds in <b>6 of 11 games</b> in 2026 and 1 of 3 in 2025, in the games he appears in.",
+    "The Texas Longhorns allow 84.5 rushing yards a game to running backs (21st fewest of 138).",
+    "The model gives it <b>54%</b>; at -110 it needs 52.4% to pay."
+   ],
+   "model_p": 53.6,
+   "rank": 17,
+   "why_card": [
+    "<b>Jamar Searcy</b> went over 17.5 rush yds in <b>6 of 11 games</b> in 2026 and 1 of 3 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Colton Joseph",
+   "market": "player_rush_yds",
+   "market_label": "Rushing yards",
+   "side": "over",
+   "line": 42.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637888338&selectionId=102381301",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "16 of 23",
+   "record": "16 of 23",
+   "rate": 39,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 11,
+    "n25": 12,
+    "h26": 5,
+    "n26": 11,
+    "w25": 0.267,
+    "p0": 0.196,
+    "weighted_n": 14.2,
+    "mean_all": 72.609
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 84.25,
+   "projection": 72.6,
+   "projection_unit": "rush yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 23 games this record is built from \u2014 72.6 rush yds a game.",
+   "why": [
+    "<b>Colton Joseph</b> went over 42.5 rush yds in <b>5 of 11 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in.",
+    "The Oklahoma Sooners allow 32 rushing yards a game to quarterbacks (60th most of 138).",
+    "The model gives it <b>54%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 53.7,
+   "rank": 18,
+   "why_card": [
+    "<b>Colton Joseph</b> went over 42.5 rush yds in <b>5 of 11 games</b> in 2026 and 11 of 12 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jack Foley",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 37.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": -114,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635910990&selectionId=103754362",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 54,
+   "raw": "9 of 11",
+   "record": "9 of 11",
+   "rate": 59,
+   "break_even": 53.3,
+   "edge": 0.7,
+   "season_detail": {
+    "h25": 1,
+    "n25": 1,
+    "h26": 8,
+    "n26": 10,
+    "w25": 0.286,
+    "p0": 0.404,
+    "weighted_n": 10.29,
+    "mean_all": 73.273
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 64.0,
+   "projection": 73.3,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 11 games this record is built from \u2014 73.3 rec yds a game.",
+   "why": [
+    "<b>Jack Foley</b> went over 37.5 rec yds in <b>8 of 10 games</b> in 2026 and 1 of 1 in 2025, in the games he appears in.",
+    "The Texas Longhorns allow 151.6 receiving yards a game to wide receivers (49th fewest of 138).",
+    "The model gives it <b>54%</b>; at -114 it needs 53.3% to pay."
+   ],
+   "model_p": 53.7,
+   "rank": 19,
+   "why_card": [
+    "<b>Jack Foley</b> went over 37.5 rec yds in <b>8 of 10 games</b> in 2026 and 1 of 1 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Carlos Hernandez",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "under",
+   "line": 92.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "hardrockbet",
+   "price": -105,
+   "link": "https://app.hardrock.bet/?deep_link_value=betslip/585231245829603720",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "15 of 24",
+   "record": "15 of 24",
+   "rate": 71,
+   "break_even": 51.2,
+   "edge": 1.8,
+   "season_detail": {
+    "h25": 9,
+    "n25": 12,
+    "h26": 6,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.911,
+    "weighted_n": 15.0,
+    "mean_all": 81.583
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 50.92,
+   "projection": 81.6,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 81.6 rec yds a game.",
+   "why": [
+    "<b>Carlos Hernandez</b> went under 92.5 rec yds in <b>6 of 12 games</b> in 2026 and 9 of 12 in 2025, in the games he appears in.",
+    "The Texas Longhorns allow 151.6 receiving yards a game to wide receivers (49th fewest of 138).",
+    "The model gives it <b>53%</b>; at -105 it needs 51.2% to pay."
+   ],
+   "model_p": 52.9,
+   "rank": 20,
+   "why_card": [
+    "<b>Carlos Hernandez</b> went under 92.5 rec yds in <b>6 of 12 games</b> in 2026 and 9 of 12 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Lloyd Avant",
+   "market": "player_reception_yds",
+   "market_label": "Receiving yards",
+   "side": "over",
+   "line": 9.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "fanduel",
+   "price": -110,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637888821&selectionId=102401766",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "confidence": 53,
+   "raw": "9 of 24",
+   "record": "9 of 24",
+   "rate": 45,
+   "break_even": 52.4,
+   "edge": 0.6,
+   "season_detail": {
+    "h25": 4,
+    "n25": 12,
+    "h26": 5,
+    "n26": 12,
+    "w25": 0.25,
+    "p0": 0.524,
+    "weighted_n": 15.0,
+    "mean_all": 14.958
+   },
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "own_mean": 21.75,
+   "projection": 15.0,
+   "projection_unit": "rec yds",
+   "projection_basis": "DESCRIPTIVE",
+   "projection_note": "His own average over the 24 games this record is built from \u2014 15.0 rec yds a game.",
+   "why": [
+    "<b>Lloyd Avant</b> went over 9.5 rec yds in <b>5 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in.",
+    "The Wisconsin Badgers allow 25.3 receiving yards a game to running backs (60th most of 138).",
+    "The model gives it <b>53%</b>; at -110 it needs 52.4% to pay."
+   ],
+   "model_p": 52.7,
+   "rank": 21,
+   "why_card": [
+    "<b>Lloyd Avant</b> went over 9.5 rec yds in <b>5 of 12 games</b> in 2026 and 4 of 12 in 2025, in the games he appears in."
+   ]
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Preston Bowman",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 3.5,
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "game_id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+   "away": "Ohio Bobcats",
+   "home": "North Dakota State Bison",
+   "commence": "2027-01-02T21:30:00Z",
+   "book": "fanduel",
+   "price": 126,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638091180&selectionId=104555487",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The North Dakota State Bison allow 11.4 catches a game to wide receivers (50th fewest of 138).",
+    "The model gives it <b>52%</b>; at +126 it needs 44.2% to pay."
+   ],
+   "confidence": 52,
+   "model_p": 52.5,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 44.2,
+   "edge": 7.8,
+   "rank": 22,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Aiden Flora",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Iowa State Cyclones @ LSU Tigers",
+   "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+   "away": "Iowa State Cyclones",
+   "home": "LSU Tigers",
+   "commence": "2027-01-03T00:50:00Z",
+   "book": "fanduel",
+   "price": 116,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637790094&selectionId=102681426",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The LSU Tigers allow 2.4 catches a game to running backs (26th fewest of 138).",
+    "The model gives it <b>51%</b>; at +116 it needs 46.3% to pay."
+   ],
+   "confidence": 51,
+   "model_p": 51.2,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 46.3,
+   "edge": 4.7,
+   "rank": 23,
+   "why_card": []
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Jermaine Bishop Jr.",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "over",
+   "line": 2.5,
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "game_id": "5baeead62b33b3045724e68cfa228992",
+   "away": "Texas Longhorns",
+   "home": "Wake Forest Demon Deacons",
+   "commence": "2027-01-02T21:00:00Z",
+   "book": "fanduel",
+   "price": 106,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635916372&selectionId=104246466",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [
+    "The Wake Forest Demon Deacons allow 14.8 catches a game to wide receivers (11th most of 138).",
+    "The model gives it <b>51%</b>; at +106 it needs 48.5% to pay."
+   ],
+   "confidence": 51,
+   "model_p": 50.6,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 48.5,
+   "edge": 2.5,
+   "rank": 24,
+   "why_card": []
+  }
+ ],
+ "n_longshots_excluded": 17,
  "price_ceiling": 400,
- "market_max_share": 0.34,
- "board_mixed": true,
+ "market_max_share": null,
+ "board_mixed": false,
  "below_price_floor": [],
  "price_floor": -400,
  "schema_note": "Renders through the same pickCard component as the MLB board. confidence_basis is MODEL (the props model's chance), RECORD (his own rate) or MARKET."
