@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "league": "ncaaf",
- "generated_at": "2027-01-02T14:20:17Z",
+ "generated_at": "2027-01-02T17:19:30Z",
  "generated_by": "card_fb.py",
  "kind": "MODEL + RECORD + MARKET",
  "odds_pulled_at": "2027-01-02T12:38:23Z",
@@ -464,19 +464,11 @@
   "price_floor": -400,
   "min_confidence": 50,
   "model_cap": 25,
-  "model_built_at": "2027-01-02T14:19:56Z",
-  "ladder_built_at": "2027-01-02T14:20:00Z",
+  "model_built_at": "2027-01-02T17:19:13Z",
+  "ladder_built_at": "2027-01-02T17:19:16Z",
   "alt_spreads": 0
  },
  "scores_shown": [
-  {
-   "away": "Oklahoma Sooners",
-   "home": "Wisconsin Badgers",
-   "score": {
-    "home": 18,
-    "away": 20
-   }
-  },
   {
    "away": "Texas Longhorns",
    "home": "Wake Forest Demon Deacons",
@@ -510,7 +502,7 @@
    }
   }
  ],
- "game_lines_rule": "The game model's own 9 pick(s) for 2027-01-02 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
+ "game_lines_rule": "The game model's own 7 pick(s) for 2027-01-02 it gives 50% or more, at -400 or longer, by its chance to win (at most 25, like the props board); each spread pick is followed by its alternate spread when the books have one -400 or longer, priced at their own chance (0 listed).",
  "top_plays": [
   {
    "kind": "fb",
@@ -643,7 +635,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 52.8,
    "edge": 4.2,
-   "rank": 16
+   "rank": 17
   },
   {
    "kind": "fb",
@@ -696,19 +688,51 @@
  ],
  "top_plays_excluded": {
   "below_payable_floor": 0,
-  "same_player_already_listed": 8,
-  "same_game_already_listed": 73,
+  "same_player_already_listed": 5,
+  "same_game_already_listed": 58,
   "one_per_game": true,
   "price_floor": -400,
-  "pool_after_price_gate": 86,
+  "pool_after_price_gate": 67,
   "cap": 10,
-  "distinct_games": 5,
+  "distinct_games": 4,
   "shared_with_board_head": 2,
   "board_head_size": 10
  },
- "top_plays_rule": "The 5 most likely to hit for 2027-01-02 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 2 of 10, over 5 game(s). 73 row(s) were held back because their game was already represented and 8 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
+ "top_plays_rule": "The 4 most likely to hit for 2027-01-02 \u2014 ONE PLAY PER GAME and one per player, among rows priced at -400 or longer. Sam's rule for the MLB list is likely AND payable; he added one-per-game on 2026-09-06 after the list was measured at 18 of 20 players shared with the board's own first rows. \u26a0\ufe0f It is now 2 of 10, over 4 game(s). 58 row(s) were held back because their game was already represented and 5 because the player was. \u26d4 Nothing is padded back to 10: fewer, more independent rows is the point.",
  "parlays": {
   "2": [
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Air Noland u230.5 pass yds"
+    ],
+    "games": [
+     "Oklahoma Sooners @ Wisconsin Badgers",
+     "Memphis Tigers @ Louisiana Tech Bulldogs"
+    ],
+    "game_ids": [
+     "497a309c88d6879588346836f8b74c4f",
+     "500a7e732e1d2743b1e412c987f7a7be"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -114
+    ],
+    "multiplier": 2.956,
+    "n_legs": 2,
+    "band": "1.8x+",
+    "joint": 46.7,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     57,
+     82
+    ],
+    "break_even": 33.8,
+    "edge": 12.9,
+    "ev_30": 11.45
+   },
    {
     "legs": [
      "Emaree Winston o0.5 rec",
@@ -932,38 +956,6 @@
     "break_even": 28.1,
     "edge": 20.1,
     "ev_30": 21.42
-   },
-   {
-    "legs": [
-     "Lloyd Avant u2.5 rec",
-     "Air Noland u230.5 pass yds"
-    ],
-    "games": [
-     "Oklahoma Sooners @ Wisconsin Badgers",
-     "Memphis Tigers @ Louisiana Tech Bulldogs"
-    ],
-    "game_ids": [
-     "497a309c88d6879588346836f8b74c4f",
-     "500a7e732e1d2743b1e412c987f7a7be"
-    ],
-    "book": "fanduel",
-    "prices": [
-     -174,
-     -114
-    ],
-    "multiplier": 2.956,
-    "n_legs": 2,
-    "band": "1.8x+",
-    "joint": 46.7,
-    "joint_basis": "MODEL",
-    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
-    "leg_confidences": [
-     57,
-     82
-    ],
-    "break_even": 33.8,
-    "edge": 12.9,
-    "ev_30": 11.45
    }
   ],
   "3": [
@@ -1044,43 +1036,6 @@
    {
     "legs": [
      "Emaree Winston o0.5 rec",
-     "Air Noland u230.5 pass yds",
-     "Preston Bowman u3.5 rec"
-    ],
-    "games": [
-     "Texas Longhorns @ Wake Forest Demon Deacons",
-     "Memphis Tigers @ Louisiana Tech Bulldogs",
-     "Ohio Bobcats @ North Dakota State Bison"
-    ],
-    "game_ids": [
-     "5baeead62b33b3045724e68cfa228992",
-     "500a7e732e1d2743b1e412c987f7a7be",
-     "93abbd32f55bb5a1000a9fb5cb0081dd"
-    ],
-    "book": "fanduel",
-    "prices": [
-     -275,
-     -114,
-     126
-    ],
-    "multiplier": 5.785,
-    "n_legs": 3,
-    "band": "3x+",
-    "joint": 29.0,
-    "joint_basis": "MODEL",
-    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
-    "leg_confidences": [
-     68,
-     82,
-     52
-    ],
-    "break_even": 17.3,
-    "edge": 11.7,
-    "ev_30": 20.32
-   },
-   {
-    "legs": [
-     "Emaree Winston o0.5 rec",
      "Lloyd Avant u2.5 rec",
      "Dedrick Latulas u3.5 rec"
     ],
@@ -1114,43 +1069,6 @@
     "break_even": 21.4,
     "edge": 7.3,
     "ev_30": 10.28
-   },
-   {
-    "legs": [
-     "Air Noland u230.5 pass yds",
-     "Derrek Cooper u60.5 rush yds",
-     "Preston Bowman u3.5 rec"
-    ],
-    "games": [
-     "Memphis Tigers @ Louisiana Tech Bulldogs",
-     "Texas Longhorns @ Wake Forest Demon Deacons",
-     "Ohio Bobcats @ North Dakota State Bison"
-    ],
-    "game_ids": [
-     "500a7e732e1d2743b1e412c987f7a7be",
-     "5baeead62b33b3045724e68cfa228992",
-     "93abbd32f55bb5a1000a9fb5cb0081dd"
-    ],
-    "book": "fanduel",
-    "prices": [
-     -114,
-     -112,
-     126
-    ],
-    "multiplier": 8.03,
-    "n_legs": 3,
-    "band": "3x+",
-    "joint": 28.6,
-    "joint_basis": "MODEL",
-    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
-    "leg_confidences": [
-     82,
-     67,
-     52
-    ],
-    "break_even": 12.5,
-    "edge": 16.1,
-    "ev_30": 38.83
    },
    {
     "legs": [
@@ -1230,38 +1148,112 @@
     "legs": [
      "Emaree Winston o0.5 rec",
      "Air Noland u230.5 pass yds",
-     "Aiden Flora o2.5 rec"
+     "Preston Bowman u50.5 rec yds"
     ],
     "games": [
      "Texas Longhorns @ Wake Forest Demon Deacons",
      "Memphis Tigers @ Louisiana Tech Bulldogs",
-     "Iowa State Cyclones @ LSU Tigers"
+     "Ohio Bobcats @ North Dakota State Bison"
     ],
     "game_ids": [
      "5baeead62b33b3045724e68cfa228992",
      "500a7e732e1d2743b1e412c987f7a7be",
-     "6e7f804bac7b9e6f87abf27f6a6c065f"
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
     ],
     "book": "fanduel",
     "prices": [
      -275,
      -114,
-     116
+     -112
     ],
-    "multiplier": 5.529,
+    "multiplier": 4.845,
     "n_legs": 3,
     "band": "3x+",
-    "joint": 28.4,
+    "joint": 31.8,
     "joint_basis": "MODEL",
     "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
     "leg_confidences": [
      68,
      82,
-     51
+     57
     ],
-    "break_even": 18.1,
-    "edge": 10.4,
-    "ev_30": 17.17
+    "break_even": 20.6,
+    "edge": 11.1,
+    "ev_30": 16.2
+   },
+   {
+    "legs": [
+     "Air Noland u230.5 pass yds",
+     "Derrek Cooper u60.5 rush yds",
+     "Preston Bowman u50.5 rec yds"
+    ],
+    "games": [
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "5baeead62b33b3045724e68cfa228992",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -114,
+     -112,
+     -112
+    ],
+    "multiplier": 6.726,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 31.3,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     82,
+     67,
+     57
+    ],
+    "break_even": 14.9,
+    "edge": 16.4,
+    "ev_30": 33.19
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u3.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114,
+     126
+    ],
+    "multiplier": 5.785,
+    "n_legs": 3,
+    "band": "3x+",
+    "joint": 29.0,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82,
+     52
+    ],
+    "break_even": 17.3,
+    "edge": 11.7,
+    "ev_30": 20.32
    }
   ],
   "4": [
@@ -1519,48 +1511,6 @@
    },
    {
     "legs": [
-     "Emaree Winston o0.5 rec",
-     "Air Noland u230.5 pass yds",
-     "Preston Bowman u3.5 rec",
-     "Aiden Flora o2.5 rec"
-    ],
-    "games": [
-     "Texas Longhorns @ Wake Forest Demon Deacons",
-     "Memphis Tigers @ Louisiana Tech Bulldogs",
-     "Ohio Bobcats @ North Dakota State Bison",
-     "Iowa State Cyclones @ LSU Tigers"
-    ],
-    "game_ids": [
-     "5baeead62b33b3045724e68cfa228992",
-     "500a7e732e1d2743b1e412c987f7a7be",
-     "93abbd32f55bb5a1000a9fb5cb0081dd",
-     "6e7f804bac7b9e6f87abf27f6a6c065f"
-    ],
-    "book": "fanduel",
-    "prices": [
-     -275,
-     -114,
-     126,
-     116
-    ],
-    "multiplier": 12.496,
-    "n_legs": 4,
-    "band": "3x+",
-    "joint": 14.8,
-    "joint_basis": "MODEL",
-    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
-    "leg_confidences": [
-     68,
-     82,
-     52,
-     51
-    ],
-    "break_even": 8.0,
-    "edge": 6.8,
-    "ev_30": 25.44
-   },
-   {
-    "legs": [
      "Lloyd Avant u2.5 rec",
      "Air Noland u230.5 pass yds",
      "Emaree Winston o7.5 rec yds",
@@ -1600,12 +1550,54 @@
     "break_even": 8.2,
     "edge": 6.7,
     "ev_30": 24.48
+   },
+   {
+    "legs": [
+     "Emaree Winston o0.5 rec",
+     "Air Noland u230.5 pass yds",
+     "Preston Bowman u50.5 rec yds",
+     "Aiden Flora o2.5 rec"
+    ],
+    "games": [
+     "Texas Longhorns @ Wake Forest Demon Deacons",
+     "Memphis Tigers @ Louisiana Tech Bulldogs",
+     "Ohio Bobcats @ North Dakota State Bison",
+     "Iowa State Cyclones @ LSU Tigers"
+    ],
+    "game_ids": [
+     "5baeead62b33b3045724e68cfa228992",
+     "500a7e732e1d2743b1e412c987f7a7be",
+     "93abbd32f55bb5a1000a9fb5cb0081dd",
+     "6e7f804bac7b9e6f87abf27f6a6c065f"
+    ],
+    "book": "fanduel",
+    "prices": [
+     -275,
+     -114,
+     -112,
+     116
+    ],
+    "multiplier": 10.466,
+    "n_legs": 4,
+    "band": "3x+",
+    "joint": 16.2,
+    "joint_basis": "MODEL",
+    "joint_note": "The legs' own confidences multiplied together: each is the props model's chance where it priced that prop and the player's own rate at that exact line otherwise. Legs are in different games, so they are treated as independent; that assumption is not free and has never been tested here.",
+    "leg_confidences": [
+     68,
+     82,
+     57,
+     51
+    ],
+    "break_even": 9.6,
+    "edge": 6.7,
+    "ev_30": 20.89
    }
   ]
  },
  "parlay_meta": {
-  "pool": 23,
-  "rated_legs": 86,
+  "pool": 21,
+  "rated_legs": 67,
   "strata": [
    {
     "decimal": "1-1.3",
@@ -1614,12 +1606,12 @@
    },
    {
     "decimal": "1.3-1.6",
-    "available": 3,
-    "taken": 3
+    "available": 1,
+    "taken": 1
    },
    {
     "decimal": "1.6-2",
-    "available": 75,
+    "available": 58,
     "taken": 12
    },
    {
@@ -1634,15 +1626,77 @@
    }
   ],
   "rejected": {
-   "same_game": 9559,
+   "same_game": 6953,
    "same_player": 0,
-   "mixed_book": 535,
+   "mixed_book": 130,
    "out_of_band": 0
   },
-  "note": "86 rated legs, 23 in the stratified pool. Rejected: 9559 same game, 0 same player, 535 would need two books, 0 outside Sam's bands."
+  "note": "67 rated legs, 21 in the stratified pool. Rejected: 6953 same game, 0 same player, 130 would need two books, 0 outside Sam's bands."
  },
  "sgp": {
   "2": [
+   {
+    "legs": [
+     "John Mateer o29.5 rush yds",
+     "Oklahoma Sooners -1.5 spread"
+    ],
+    "game": "Oklahoma Sooners @ Wisconsin Badgers",
+    "game_id": "497a309c88d6879588346836f8b74c4f",
+    "same_game": true,
+    "book": "hardrockbet",
+    "prices": [
+     -135,
+     -105
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -102,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.399,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 58,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     58
+    ],
+    "band_floor": 1.8
+   },
+   {
+    "legs": [
+     "Lloyd Avant u2.5 rec",
+     "Oklahoma Sooners -1.5 spread"
+    ],
+    "game": "Oklahoma Sooners @ Wisconsin Badgers",
+    "game_id": "497a309c88d6879588346836f8b74c4f",
+    "same_game": true,
+    "book": "fanduel",
+    "prices": [
+     -174,
+     -108
+    ],
+    "line_best_book": "draftkings",
+    "line_best_price": -102,
+    "n_legs": 2,
+    "n_line_legs": 1,
+    "multiplier": 3.033,
+    "multiplier_basis": "UPPER BOUND",
+    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
+    "joint": null,
+    "joint_basis": "NOT PUBLISHED",
+    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
+    "weakest_leg": 57,
+    "weakest_leg_basis": "MODEL",
+    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
+    "leg_confidences": [
+     57
+    ],
+    "band_floor": 1.8
+   },
    {
     "legs": [
      "Air Noland u230.5 pass yds",
@@ -1764,68 +1818,6 @@
     "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
     "leg_confidences": [
      67
-    ],
-    "band_floor": 1.8
-   },
-   {
-    "legs": [
-     "John Mateer o29.5 rush yds",
-     "Oklahoma Sooners -1.5 spread"
-    ],
-    "game": "Oklahoma Sooners @ Wisconsin Badgers",
-    "game_id": "497a309c88d6879588346836f8b74c4f",
-    "same_game": true,
-    "book": "hardrockbet",
-    "prices": [
-     -135,
-     -105
-    ],
-    "line_best_book": "draftkings",
-    "line_best_price": -102,
-    "n_legs": 2,
-    "n_line_legs": 1,
-    "multiplier": 3.399,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 58,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     58
-    ],
-    "band_floor": 1.8
-   },
-   {
-    "legs": [
-     "Lloyd Avant u2.5 rec",
-     "Oklahoma Sooners -1.5 spread"
-    ],
-    "game": "Oklahoma Sooners @ Wisconsin Badgers",
-    "game_id": "497a309c88d6879588346836f8b74c4f",
-    "same_game": true,
-    "book": "fanduel",
-    "prices": [
-     -174,
-     -108
-    ],
-    "line_best_book": "draftkings",
-    "line_best_price": -102,
-    "n_legs": 2,
-    "n_line_legs": 1,
-    "multiplier": 3.033,
-    "multiplier_basis": "UPPER BOUND",
-    "multiplier_note": "The straight product of the legs' prices. \u26a0\ufe0f A sportsbook prices a same-game parlay BELOW this, because the legs are correlated \u2014 that discount is not in any price we store, so this is the MOST the slip can pay and the real one pays less.",
-    "joint": null,
-    "joint_basis": "NOT PUBLISHED",
-    "joint_note": "\u26d4 No combined chance is shown for a same-game parlay. Multiplying the legs' records would assert they are independent, and two players in one game are not \u2014 a quarterback's passing yards and his receiver's receiving yards are close to the same event.",
-    "weakest_leg": 57,
-    "weakest_leg_basis": "MODEL",
-    "weakest_leg_note": "The lowest of this slip's leg confidences \u2014 the props model's chance or the player's own rate at that exact line. \u26d4 It is NOT the chance the parlay hits; it is the leg most likely to break it.",
-    "leg_confidences": [
-     57
     ],
     "band_floor": 1.8
    }
@@ -2040,13 +2032,13 @@
   ]
  },
  "sgp_meta": {
-  "games_with_rated_legs": 5,
-  "games_with_a_line_row": 4,
-  "games_used": 5,
+  "games_with_rated_legs": 4,
+  "games_with_a_line_row": 3,
+  "games_used": 4,
   "per_game_cap": 2,
   "rejected": {
-   "same_player": 195,
-   "mixed_book": 190,
+   "same_player": 145,
+   "mixed_book": 100,
    "below_floor": 0,
    "no_rated_leg": 0,
    "line_not_at_book": 0,
@@ -2054,7 +2046,7 @@
   },
   "ceiling_applied": false,
   "line_leg_priced_at": "the props' own book, not the best book",
-  "note": "5 game(s) on this card carry a rated leg and 4 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
+  "note": "4 game(s) on this card carry a rated leg and 3 carry a shoppable line row. \u26d4 No combined chance is published for a same-game slip and no EV is either \u2014 the legs are correlated, so the product of their records would be a percentage asserting something false. The payout shown is the straight product of the prices, which is the MOST a book will pay for a correlated slip. \u26a0\ufe0f Sam's 1.8x floor is applied to that upper bound, which is sound in one direction only: a slip whose upper bound misses the floor can never reach it. The ceiling is deliberately NOT applied, because an upper bound above it may be inside it once the book discounts."
  },
  "sgp_rule": "Same-game parlays from this card's own rows, ordered by each slip's WEAKEST leg \u2014 that leg's own record at its exact line. \u26d4 No combined chance is shown and no EV is: the legs are in one game, so multiplying their records would assert they are independent when they are not. The payout is the straight product of the prices, which is the MOST a book pays for a correlated slip.",
  "parlay_rule": "Legs are in DIFFERENT GAMES and at the SAME BOOK. Each leg's number is the props model's chance where it priced that prop and the player's own record otherwise (the leg's confidence_basis); the combined figure multiplies them, which assumes the games are unrelated.",
@@ -2979,19 +2971,19 @@
   }
  },
  "name_match_rate": 0.973,
- "n_priced": 97,
+ "n_priced": 77,
  "single_day": true,
  "slate_date": "2027-01-02",
  "board_min": 5,
  "board_max": 25,
- "n_on_slate_day": 97,
+ "n_on_slate_day": 77,
  "n_off_slate_day": 0,
  "off_slate_dates": [],
  "short_of_min": false,
  "single_day_rule": "This board is 2027-01-02 only. Priced rows for another day are not shown here and neither are parlays that would cross days \u2014 a card dated one day and half-filled with the next is two facts under one label. Minimum 5, maximum 25; a day with no games is an empty board, and that is correct.",
  "empty_reason": null,
  "short_reason": null,
- "coverage": "97 priced football rows for 2027-01-02 across 5 board games; 25 shown.",
+ "coverage": "77 priced football rows for 2027-01-02 across 5 board games; 25 shown.",
  "calibration_warning": "\u26a0\ufe0f These confidence numbers are running high. On this card's own record, when it said 70-80%, those plays hit 30.8% (13 graded). Treat every confidence below as overstated. This card changed how it rates: it now reads this season first and pulls thin records toward the average; before the change, when it said 70-80%, those plays hit 33.3% (12 graded). That earlier record is kept apart and is not counted in the figures below. under-60 hit 54.3% against a claimed 54.9% (-0.6 pts, n=291); 60-70 hit 54.5% against a claimed 62.6% (-8.1 pts, n=99). The under-60 band is currently the closest to its own claim. 70-80 and 80-plus have too few graded plays to read. 390 graded College Football plays behind these figures and small samples throughout -- every one of them will move.",
  "board_rule": "Sorted by confidence, highest first \u2014 the same order the MLB board uses: the props model's chance where it priced the prop, the player's own record at that exact line otherwise. Rows with neither sit below every row that has one.",
  "college_note": "College records are counted over the games a player appears in. College box scores list him only when he did something, so a game he played quietly can be missing \u2014 which nudges an over slightly high. That gap was measured against the NFL, where the true figure is known: a median of 0.2 percentage points and 3.8 at the 90th percentile. Short reception lines, where the gap is biggest, carry no record at all.",
@@ -3501,6 +3493,35 @@
    "kind": "fb",
    "league": "ncaaf",
    "basis": "MODEL + MARKET \u2014 the props model's chance",
+   "player": "Lloyd Avant",
+   "market": "player_receptions",
+   "market_label": "Receptions",
+   "side": "under",
+   "line": 2.5,
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "game_id": "497a309c88d6879588346836f8b74c4f",
+   "away": "Oklahoma Sooners",
+   "home": "Wisconsin Badgers",
+   "commence": "2027-01-02T17:00:00Z",
+   "book": "fanduel",
+   "price": -174,
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637888825&selectionId=102401559",
+   "n_books": 1,
+   "clears_price_floor": true,
+   "confidence_basis": "MODEL",
+   "why": [],
+   "confidence": 57,
+   "model_p": 57.0,
+   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
+   "break_even": 63.5,
+   "edge": -6.5,
+   "rank": 16,
+   "below_price": true
+  },
+  {
+   "kind": "fb",
+   "league": "ncaaf",
+   "basis": "MODEL + MARKET \u2014 the props model's chance",
    "player": "Preston Bowman",
    "market": "player_reception_yds",
    "market_label": "Receiving yards",
@@ -3523,7 +3544,7 @@
    "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
    "break_even": 52.8,
    "edge": 4.2,
-   "rank": 16
+   "rank": 17
   },
   {
    "kind": "fb",
@@ -3571,35 +3592,6 @@
     "<b>Jermane Hayes</b> went under 4.5 rec in <b>8 of 12 games</b> in 2026 and 2 of 2 in 2025, in the games he appears in."
    ],
    "model_p": 57.3,
-   "rank": 17,
-   "below_price": true
-  },
-  {
-   "kind": "fb",
-   "league": "ncaaf",
-   "basis": "MODEL + MARKET \u2014 the props model's chance",
-   "player": "Lloyd Avant",
-   "market": "player_receptions",
-   "market_label": "Receptions",
-   "side": "under",
-   "line": 2.5,
-   "game": "Oklahoma Sooners @ Wisconsin Badgers",
-   "game_id": "497a309c88d6879588346836f8b74c4f",
-   "away": "Oklahoma Sooners",
-   "home": "Wisconsin Badgers",
-   "commence": "2027-01-02T17:00:00Z",
-   "book": "fanduel",
-   "price": -174,
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637888825&selectionId=102401559",
-   "n_books": 1,
-   "clears_price_floor": true,
-   "confidence_basis": "MODEL",
-   "why": [],
-   "confidence": 57,
-   "model_p": 57.0,
-   "confidence_note": "The props model's chance for this exact side and line, priced on this card's own board.",
-   "break_even": 63.5,
-   "edge": -6.5,
    "rank": 18,
    "below_price": true
   },
@@ -4963,7 +4955,7 @@
    "why_card": []
   }
  ],
- "n_longshots_excluded": 17,
+ "n_longshots_excluded": 14,
  "price_ceiling": 400,
  "market_max_share": null,
  "board_mixed": false,
